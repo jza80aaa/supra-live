@@ -1,5 +1,7 @@
-# Documentation preview only. List individual files reviewed for publication.
+# Public documentation only. Review each file before adding it to this list.
 /*
 !/.gitignore
 !/README.md
 !/CHANGELOG.md
+!/README.en.md
+!/CHANGELOG.en.md
