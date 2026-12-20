@@ -1,0 +1,220 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 2589" width="1080" height="2589" font-family="Segoe UI, Yu Gothic UI, Meiryo, sans-serif"><title>Supra Live v0.8.4 · 画面遷移図</title><rect width="1080" height="2589" fill="#eef2f7"/><rect width="1080" height="100" fill="#111e31"/><rect width="10" height="100" fill="#ec2445"/>
+<text x="37" y="62" font-size="34" fill="#ffffff" font-weight="800" text-anchor="start">SUPRA LIVE</text>
+<text x="316" y="62" font-size="24" fill="#aac6db" font-weight="500" text-anchor="start">v0.8.4</text>
+<text x="1042" y="62" font-size="29" fill="#ffffff" font-weight="700" text-anchor="end">画面遷移図</text>
+<rect x="22" y="119" width="1036" height="391" rx="13" fill="white"/>
+<text x="48" y="160" font-size="22" fill="#115785" font-weight="800" text-anchor="start">01</text>
+<text x="102" y="160" font-size="24" fill="#192739" font-weight="700" text-anchor="start">起動と終了</text>
+<rect x="45" y="179" width="300" height="55" rx="7" fill="#115785"/>
+<text x="195" y="213" font-size="19" fill="white" font-weight="600" text-anchor="middle">純正の車両情報</text>
+<path d="M354 206h24m-8 -8l8 8 -8 8" stroke="#637d91" stroke-width="2.6" fill="none"/>
+<rect x="389" y="179" width="300" height="55" rx="7" fill="#f3f6fa"/>
+<text x="539" y="213" font-size="19" fill="#152b3e" font-weight="600" text-anchor="middle">Supra Live を起動</text>
+<path d="M698 206h24m-8 -8l8 8 -8 8" stroke="#637d91" stroke-width="2.6" fill="none"/>
+<rect x="733" y="179" width="300" height="55" rx="7" fill="#e7f4f4"/>
+<text x="883" y="213" font-size="19" fill="#152b3e" font-weight="600" text-anchor="middle">DRIVE 通常表示</text>
+<rect x="45" y="248" width="300" height="55" rx="7" fill="#115785"/>
+<text x="195" y="282" font-size="19" fill="white" font-weight="600" text-anchor="middle">上部メニュー</text>
+<path d="M354 275h24m-8 -8l8 8 -8 8" stroke="#637d91" stroke-width="2.6" fill="none"/>
+<rect x="389" y="248" width="300" height="55" rx="7" fill="#f3f6fa"/>
+<text x="539" y="282" font-size="19" fill="#152b3e" font-weight="600" text-anchor="middle">回して選択 → PUSH</text>
+<path d="M698 275h24m-8 -8l8 8 -8 8" stroke="#637d91" stroke-width="2.6" fill="none"/>
+<rect x="733" y="248" width="300" height="55" rx="7" fill="#e7f4f4"/>
+<text x="883" y="282" font-size="19" fill="#152b3e" font-weight="600" text-anchor="middle">選択した画面</text>
+<rect x="45" y="317" width="300" height="55" rx="7" fill="#115785"/>
+<text x="195" y="351" font-size="19" fill="white" font-weight="600" text-anchor="middle">上部の EXIT</text>
+<path d="M354 344h24m-8 -8l8 8 -8 8" stroke="#637d91" stroke-width="2.6" fill="none"/>
+<rect x="389" y="317" width="300" height="55" rx="7" fill="#f3f6fa"/>
+<text x="539" y="351" font-size="19" fill="#152b3e" font-weight="600" text-anchor="middle">タップまたは PUSH</text>
+<path d="M698 344h24m-8 -8l8 8 -8 8" stroke="#637d91" stroke-width="2.6" fill="none"/>
+<rect x="733" y="317" width="300" height="55" rx="7" fill="#e7f4f4"/>
+<text x="883" y="351" font-size="19" fill="#152b3e" font-weight="600" text-anchor="middle">アプリを終了</text>
+<rect x="45" y="386" width="300" height="55" rx="7" fill="#115785"/>
+<text x="195" y="420" font-size="19" fill="white" font-weight="600" text-anchor="middle">上部選択中の基本画面</text>
+<path d="M354 413h24m-8 -8l8 8 -8 8" stroke="#637d91" stroke-width="2.6" fill="none"/>
+<rect x="389" y="386" width="300" height="55" rx="7" fill="#f3f6fa"/>
+<text x="539" y="420" font-size="19" fill="#152b3e" font-weight="600" text-anchor="middle">割当済み BACK ※</text>
+<path d="M698 413h24m-8 -8l8 8 -8 8" stroke="#637d91" stroke-width="2.6" fill="none"/>
+<rect x="733" y="386" width="300" height="55" rx="7" fill="#e7f4f4"/>
+<text x="883" y="420" font-size="19" fill="#152b3e" font-weight="600" text-anchor="middle">アプリを終了</text>
+<text x="48" y="489" font-size="17" fill="#435870" font-weight="500" text-anchor="start">※ ボタン入力を受信し、追加表示が閉じている場合。画面内の「戻る」とは動作が異なります。</text>
+<rect x="22" y="528" width="1036" height="460" rx="13" fill="white"/>
+<text x="48" y="569" font-size="22" fill="#115785" font-weight="800" text-anchor="start">02</text>
+<text x="102" y="569" font-size="24" fill="#192739" font-weight="700" text-anchor="start">DRIVE　表示を変える</text>
+<rect x="45" y="588" width="300" height="55" rx="7" fill="#115785"/>
+<text x="195" y="622" font-size="19" fill="white" font-weight="600" text-anchor="middle">通常表示の DRIVE</text>
+<path d="M354 615h24m-8 -8l8 8 -8 8" stroke="#637d91" stroke-width="2.6" fill="none"/>
+<rect x="389" y="588" width="300" height="55" rx="7" fill="#f3f6fa"/>
+<text x="539" y="622" font-size="19" fill="#152b3e" font-weight="600" text-anchor="middle">PUSH または再タップ</text>
+<path d="M698 615h24m-8 -8l8 8 -8 8" stroke="#637d91" stroke-width="2.6" fill="none"/>
+<rect x="733" y="588" width="300" height="55" rx="7" fill="#e7f4f4"/>
+<text x="883" y="622" font-size="19" fill="#152b3e" font-weight="600" text-anchor="middle">DRIVE MENU</text>
+<rect x="45" y="657" width="300" height="55" rx="7" fill="#115785"/>
+<text x="195" y="691" font-size="19" fill="white" font-weight="600" text-anchor="middle">通常表示の DRIVE</text>
+<path d="M354 684h24m-8 -8l8 8 -8 8" stroke="#637d91" stroke-width="2.6" fill="none"/>
+<rect x="389" y="657" width="300" height="55" rx="7" fill="#f3f6fa"/>
+<text x="539" y="691" font-size="19" fill="#152b3e" font-weight="600" text-anchor="middle">割当済み OPTION</text>
+<path d="M698 684h24m-8 -8l8 8 -8 8" stroke="#637d91" stroke-width="2.6" fill="none"/>
+<rect x="733" y="657" width="300" height="55" rx="7" fill="#e7f4f4"/>
+<text x="883" y="691" font-size="19" fill="#152b3e" font-weight="600" text-anchor="middle">メニュー開閉</text>
+<rect x="45" y="726" width="300" height="55" rx="7" fill="#115785"/>
+<text x="195" y="760" font-size="19" fill="white" font-weight="600" text-anchor="middle">レイアウト変更</text>
+<path d="M354 753h24m-8 -8l8 8 -8 8" stroke="#637d91" stroke-width="2.6" fill="none"/>
+<rect x="389" y="726" width="300" height="55" rx="7" fill="#f3f6fa"/>
+<text x="539" y="760" font-size="19" fill="#152b3e" font-weight="600" text-anchor="middle">A・B・C から選択</text>
+<path d="M698 753h24m-8 -8l8 8 -8 8" stroke="#637d91" stroke-width="2.6" fill="none"/>
+<rect x="733" y="726" width="300" height="55" rx="7" fill="#e7f4f4"/>
+<text x="883" y="760" font-size="19" fill="#152b3e" font-weight="600" text-anchor="middle">DRIVE MENU に戻る</text>
+<rect x="45" y="795" width="300" height="55" rx="7" fill="#115785"/>
+<text x="195" y="829" font-size="19" fill="white" font-weight="600" text-anchor="middle">メーター項目変更</text>
+<path d="M354 822h24m-8 -8l8 8 -8 8" stroke="#637d91" stroke-width="2.6" fill="none"/>
+<rect x="389" y="795" width="300" height="55" rx="7" fill="#f3f6fa"/>
+<text x="539" y="829" font-size="19" fill="#152b3e" font-weight="600" text-anchor="middle">枠を選択 → 項目選択</text>
+<path d="M698 822h24m-8 -8l8 8 -8 8" stroke="#637d91" stroke-width="2.6" fill="none"/>
+<rect x="733" y="795" width="300" height="55" rx="7" fill="#e7f4f4"/>
+<text x="883" y="829" font-size="19" fill="#152b3e" font-weight="600" text-anchor="middle">枠選択に戻る</text>
+<rect x="45" y="864" width="300" height="55" rx="7" fill="#115785"/>
+<text x="195" y="898" font-size="19" fill="white" font-weight="600" text-anchor="middle">メーターを直接タップ</text>
+<path d="M354 891h24m-8 -8l8 8 -8 8" stroke="#637d91" stroke-width="2.6" fill="none"/>
+<rect x="389" y="864" width="300" height="55" rx="7" fill="#f3f6fa"/>
+<text x="539" y="898" font-size="19" fill="#152b3e" font-weight="600" text-anchor="middle">項目を選択／取消</text>
+<path d="M698 891h24m-8 -8l8 8 -8 8" stroke="#637d91" stroke-width="2.6" fill="none"/>
+<rect x="733" y="864" width="300" height="55" rx="7" fill="#e7f4f4"/>
+<text x="883" y="898" font-size="19" fill="#152b3e" font-weight="600" text-anchor="middle">通常表示に戻る</text>
+<text x="48" y="967" font-size="17" fill="#435870" font-weight="500" text-anchor="start">メニューの「閉じる」で通常表示へ。枠選択の「1つ戻す」は直前の項目変更を取り消します。</text>
+<rect x="22" y="1006" width="1036" height="322" rx="13" fill="white"/>
+<text x="48" y="1047" font-size="22" fill="#b03243" font-weight="800" text-anchor="start">03</text>
+<text x="102" y="1047" font-size="24" fill="#192739" font-weight="700" text-anchor="start">WARNINGS　警告設定</text>
+<rect x="45" y="1066" width="300" height="55" rx="7" fill="#b03243"/>
+<text x="195" y="1100" font-size="19" fill="white" font-weight="600" text-anchor="middle">DRIVE MENU</text>
+<path d="M354 1093h24m-8 -8l8 8 -8 8" stroke="#637d91" stroke-width="2.6" fill="none"/>
+<rect x="389" y="1066" width="300" height="55" rx="7" fill="#f3f6fa"/>
+<text x="539" y="1100" font-size="19" fill="#152b3e" font-weight="600" text-anchor="middle">警告設定</text>
+<path d="M698 1093h24m-8 -8l8 8 -8 8" stroke="#637d91" stroke-width="2.6" fill="none"/>
+<rect x="733" y="1066" width="300" height="55" rx="7" fill="#e7f4f4"/>
+<text x="883" y="1100" font-size="19" fill="#152b3e" font-weight="600" text-anchor="middle">6項目と警告音声</text>
+<rect x="45" y="1135" width="300" height="55" rx="7" fill="#b03243"/>
+<text x="195" y="1169" font-size="19" fill="white" font-weight="600" text-anchor="middle">監視する項目</text>
+<path d="M354 1162h24m-8 -8l8 8 -8 8" stroke="#637d91" stroke-width="2.6" fill="none"/>
+<rect x="389" y="1135" width="300" height="55" rx="7" fill="#f3f6fa"/>
+<text x="539" y="1169" font-size="19" fill="#152b3e" font-weight="600" text-anchor="middle">有効・方向・黄・赤</text>
+<path d="M698 1162h24m-8 -8l8 8 -8 8" stroke="#637d91" stroke-width="2.6" fill="none"/>
+<rect x="733" y="1135" width="300" height="55" rx="7" fill="#e7f4f4"/>
+<text x="883" y="1169" font-size="19" fill="#152b3e" font-weight="600" text-anchor="middle">設定を保存 → 一覧</text>
+<rect x="45" y="1204" width="300" height="55" rx="7" fill="#b03243"/>
+<text x="195" y="1238" font-size="19" fill="white" font-weight="600" text-anchor="middle">一覧で「戻る」</text>
+<path d="M354 1231h24m-8 -8l8 8 -8 8" stroke="#637d91" stroke-width="2.6" fill="none"/>
+<rect x="389" y="1204" width="300" height="55" rx="7" fill="#f3f6fa"/>
+<text x="539" y="1238" font-size="19" fill="#152b3e" font-weight="600" text-anchor="middle">DRIVE MENU → 閉じる</text>
+<path d="M698 1231h24m-8 -8l8 8 -8 8" stroke="#637d91" stroke-width="2.6" fill="none"/>
+<rect x="733" y="1204" width="300" height="55" rx="7" fill="#e7f4f4"/>
+<text x="883" y="1238" font-size="19" fill="#152b3e" font-weight="600" text-anchor="middle">新しい値で判定再開</text>
+<text x="48" y="1307" font-size="17" fill="#435870" font-weight="500" text-anchor="start">通常表示のみで判定。黄は注意、赤は警告。警告音声を切っても画面の表示は続きます。</text>
+<rect x="22" y="1346" width="1036" height="322" rx="13" fill="white"/>
+<text x="48" y="1387" font-size="22" fill="#115785" font-weight="800" text-anchor="start">04</text>
+<text x="102" y="1387" font-size="24" fill="#192739" font-weight="700" text-anchor="start">SYSTEM　部位と並べ替え</text>
+<rect x="45" y="1406" width="300" height="55" rx="7" fill="#115785"/>
+<text x="195" y="1440" font-size="19" fill="white" font-weight="600" text-anchor="middle">部位一覧</text>
+<path d="M354 1433h24m-8 -8l8 8 -8 8" stroke="#637d91" stroke-width="2.6" fill="none"/>
+<rect x="389" y="1406" width="300" height="55" rx="7" fill="#f3f6fa"/>
+<text x="539" y="1440" font-size="19" fill="#152b3e" font-weight="600" text-anchor="middle">9部位から選択</text>
+<path d="M698 1433h24m-8 -8l8 8 -8 8" stroke="#637d91" stroke-width="2.6" fill="none"/>
+<rect x="733" y="1406" width="300" height="55" rx="7" fill="#e7f4f4"/>
+<text x="883" y="1440" font-size="19" fill="#152b3e" font-weight="600" text-anchor="middle">構造・一覧・追加・保留</text>
+<rect x="45" y="1475" width="300" height="55" rx="7" fill="#115785"/>
+<text x="195" y="1509" font-size="19" fill="white" font-weight="600" text-anchor="middle">詳細の別タブ</text>
+<path d="M354 1502h24m-8 -8l8 8 -8 8" stroke="#637d91" stroke-width="2.6" fill="none"/>
+<rect x="389" y="1475" width="300" height="55" rx="7" fill="#f3f6fa"/>
+<text x="539" y="1509" font-size="19" fill="#152b3e" font-weight="600" text-anchor="middle">戻る → 構造</text>
+<path d="M698 1502h24m-8 -8l8 8 -8 8" stroke="#637d91" stroke-width="2.6" fill="none"/>
+<rect x="733" y="1475" width="300" height="55" rx="7" fill="#e7f4f4"/>
+<text x="883" y="1509" font-size="19" fill="#152b3e" font-weight="600" text-anchor="middle">戻る → 部位一覧</text>
+<rect x="45" y="1544" width="300" height="55" rx="7" fill="#115785"/>
+<text x="195" y="1578" font-size="19" fill="white" font-weight="600" text-anchor="middle">メニューを並べ替える</text>
+<path d="M354 1571h24m-8 -8l8 8 -8 8" stroke="#637d91" stroke-width="2.6" fill="none"/>
+<rect x="389" y="1544" width="300" height="55" rx="7" fill="#f3f6fa"/>
+<text x="539" y="1578" font-size="19" fill="#152b3e" font-weight="600" text-anchor="middle">2つの部位を選択</text>
+<path d="M698 1571h24m-8 -8l8 8 -8 8" stroke="#637d91" stroke-width="2.6" fill="none"/>
+<rect x="733" y="1544" width="300" height="55" rx="7" fill="#e7f4f4"/>
+<text x="883" y="1578" font-size="19" fill="#152b3e" font-weight="600" text-anchor="middle">順序を交換</text>
+<text x="48" y="1647" font-size="17" fill="#435870" font-weight="500" text-anchor="start">並べ替えでは直前の交換を取り消すか、すべてを標準の順序に戻せます。</text>
+<rect x="22" y="1686" width="1036" height="322" rx="13" fill="white"/>
+<text x="48" y="1727" font-size="22" fill="#115785" font-weight="800" text-anchor="start">05</text>
+<text x="102" y="1727" font-size="24" fill="#192739" font-weight="700" text-anchor="start">SETTINGS　音声・演出・更新</text>
+<rect x="45" y="1746" width="300" height="55" rx="7" fill="#115785"/>
+<text x="195" y="1780" font-size="19" fill="white" font-weight="600" text-anchor="middle">音声・演出</text>
+<path d="M354 1773h24m-8 -8l8 8 -8 8" stroke="#637d91" stroke-width="2.6" fill="none"/>
+<rect x="389" y="1746" width="300" height="55" rx="7" fill="#f3f6fa"/>
+<text x="539" y="1780" font-size="19" fill="#152b3e" font-weight="600" text-anchor="middle">音声切替／試聴／3D</text>
+<path d="M698 1773h24m-8 -8l8 8 -8 8" stroke="#637d91" stroke-width="2.6" fill="none"/>
+<rect x="733" y="1746" width="300" height="55" rx="7" fill="#e7f4f4"/>
+<text x="883" y="1780" font-size="19" fill="#152b3e" font-weight="600" text-anchor="middle">設定画面内で完了</text>
+<rect x="45" y="1815" width="300" height="55" rx="7" fill="#115785"/>
+<text x="195" y="1849" font-size="19" fill="white" font-weight="600" text-anchor="middle">USB から更新</text>
+<path d="M354 1842h24m-8 -8l8 8 -8 8" stroke="#637d91" stroke-width="2.6" fill="none"/>
+<rect x="389" y="1815" width="300" height="55" rx="7" fill="#f3f6fa"/>
+<text x="539" y="1849" font-size="19" fill="#152b3e" font-weight="600" text-anchor="middle">ファイル選択 → 検証</text>
+<path d="M698 1842h24m-8 -8l8 8 -8 8" stroke="#637d91" stroke-width="2.6" fill="none"/>
+<rect x="733" y="1815" width="300" height="55" rx="7" fill="#e7f4f4"/>
+<text x="883" y="1849" font-size="19" fill="#152b3e" font-weight="600" text-anchor="middle">確認 → 更新</text>
+<rect x="45" y="1884" width="300" height="55" rx="7" fill="#115785"/>
+<text x="195" y="1918" font-size="19" fill="white" font-weight="600" text-anchor="middle">前のバージョンに戻す</text>
+<path d="M354 1911h24m-8 -8l8 8 -8 8" stroke="#637d91" stroke-width="2.6" fill="none"/>
+<rect x="389" y="1884" width="300" height="55" rx="7" fill="#f3f6fa"/>
+<text x="539" y="1918" font-size="19" fill="#152b3e" font-weight="600" text-anchor="middle">バックアップを確認</text>
+<path d="M698 1911h24m-8 -8l8 8 -8 8" stroke="#637d91" stroke-width="2.6" fill="none"/>
+<rect x="733" y="1884" width="300" height="55" rx="7" fill="#e7f4f4"/>
+<text x="883" y="1918" font-size="19" fill="#152b3e" font-weight="600" text-anchor="middle">確認 → 復元</text>
+<text x="48" y="1987" font-size="17" fill="#435870" font-weight="500" text-anchor="start">更新一覧から戻ると「USB から更新」へ。復元には有効な直前のバックアップが必要です。</text>
+<rect x="22" y="2026" width="1036" height="529" rx="13" fill="white"/>
+<text x="48" y="2067" font-size="22" fill="#115785" font-weight="800" text-anchor="start">06</text>
+<text x="102" y="2067" font-size="24" fill="#192739" font-weight="700" text-anchor="start">LIVE DATA　データ・接続・記録</text>
+<rect x="45" y="2086" width="300" height="55" rx="7" fill="#115785"/>
+<text x="195" y="2120" font-size="19" fill="white" font-weight="600" text-anchor="middle">DID 開始／停止</text>
+<path d="M354 2113h24m-8 -8l8 8 -8 8" stroke="#637d91" stroke-width="2.6" fill="none"/>
+<rect x="389" y="2086" width="300" height="55" rx="7" fill="#f3f6fa"/>
+<text x="539" y="2120" font-size="19" fill="#152b3e" font-weight="600" text-anchor="middle">計測を切り替え</text>
+<path d="M698 2113h24m-8 -8l8 8 -8 8" stroke="#637d91" stroke-width="2.6" fill="none"/>
+<rect x="733" y="2086" width="300" height="55" rx="7" fill="#e7f4f4"/>
+<text x="883" y="2120" font-size="19" fill="#152b3e" font-weight="600" text-anchor="middle">受信状況を確認</text>
+<rect x="45" y="2155" width="300" height="55" rx="7" fill="#115785"/>
+<text x="195" y="2189" font-size="19" fill="white" font-weight="600" text-anchor="middle">接続設定</text>
+<path d="M354 2182h24m-8 -8l8 8 -8 8" stroke="#637d91" stroke-width="2.6" fill="none"/>
+<rect x="389" y="2155" width="300" height="55" rx="7" fill="#f3f6fa"/>
+<text x="539" y="2189" font-size="19" fill="#152b3e" font-weight="600" text-anchor="middle">経路・再試行など</text>
+<path d="M698 2182h24m-8 -8l8 8 -8 8" stroke="#637d91" stroke-width="2.6" fill="none"/>
+<rect x="733" y="2155" width="300" height="55" rx="7" fill="#e7f4f4"/>
+<text x="883" y="2189" font-size="19" fill="#152b3e" font-weight="600" text-anchor="middle">戻る → 接続設定の行</text>
+<rect x="45" y="2224" width="300" height="55" rx="7" fill="#115785"/>
+<text x="195" y="2258" font-size="19" fill="white" font-weight="600" text-anchor="middle">追加データ／MAIN</text>
+<path d="M354 2251h24m-8 -8l8 8 -8 8" stroke="#637d91" stroke-width="2.6" fill="none"/>
+<rect x="389" y="2224" width="300" height="55" rx="7" fill="#f3f6fa"/>
+<text x="539" y="2258" font-size="19" fill="#152b3e" font-weight="600" text-anchor="middle">表示項目を切り替え</text>
+<path d="M698 2251h24m-8 -8l8 8 -8 8" stroke="#637d91" stroke-width="2.6" fill="none"/>
+<rect x="733" y="2224" width="300" height="55" rx="7" fill="#e7f4f4"/>
+<text x="883" y="2258" font-size="19" fill="#152b3e" font-weight="600" text-anchor="middle">同じ画面で確認</text>
+<rect x="45" y="2293" width="300" height="55" rx="7" fill="#115785"/>
+<text x="195" y="2327" font-size="19" fill="white" font-weight="600" text-anchor="middle">DID 一覧</text>
+<path d="M354 2320h24m-8 -8l8 8 -8 8" stroke="#637d91" stroke-width="2.6" fill="none"/>
+<rect x="389" y="2293" width="300" height="55" rx="7" fill="#f3f6fa"/>
+<text x="539" y="2327" font-size="19" fill="#152b3e" font-weight="600" text-anchor="middle">項目を参照</text>
+<path d="M698 2320h24m-8 -8l8 8 -8 8" stroke="#637d91" stroke-width="2.6" fill="none"/>
+<rect x="733" y="2293" width="300" height="55" rx="7" fill="#e7f4f4"/>
+<text x="883" y="2327" font-size="19" fill="#152b3e" font-weight="600" text-anchor="middle">戻る → DID 一覧の行</text>
+<rect x="45" y="2362" width="300" height="55" rx="7" fill="#115785"/>
+<text x="195" y="2396" font-size="19" fill="white" font-weight="600" text-anchor="middle">USBログ保存</text>
+<path d="M354 2389h24m-8 -8l8 8 -8 8" stroke="#637d91" stroke-width="2.6" fill="none"/>
+<rect x="389" y="2362" width="300" height="55" rx="7" fill="#f3f6fa"/>
+<text x="539" y="2396" font-size="19" fill="#152b3e" font-weight="600" text-anchor="middle">保存先を確認</text>
+<path d="M698 2389h24m-8 -8l8 8 -8 8" stroke="#637d91" stroke-width="2.6" fill="none"/>
+<rect x="733" y="2362" width="300" height="55" rx="7" fill="#e7f4f4"/>
+<text x="883" y="2396" font-size="19" fill="#152b3e" font-weight="600" text-anchor="middle">結果を画面で確認</text>
+<rect x="45" y="2431" width="300" height="55" rx="7" fill="#115785"/>
+<text x="195" y="2465" font-size="19" fill="white" font-weight="600" text-anchor="middle">上段の3つのボタン</text>
+<path d="M354 2458h24m-8 -8l8 8 -8 8" stroke="#637d91" stroke-width="2.6" fill="none"/>
+<rect x="389" y="2431" width="300" height="55" rx="7" fill="#f3f6fa"/>
+<text x="539" y="2465" font-size="19" fill="#152b3e" font-weight="600" text-anchor="middle">CDS・HUD / METER・INPUT</text>
+<path d="M698 2458h24m-8 -8l8 8 -8 8" stroke="#637d91" stroke-width="2.6" fill="none"/>
+<rect x="733" y="2431" width="300" height="55" rx="7" fill="#e7f4f4"/>
+<text x="883" y="2465" font-size="19" fill="#152b3e" font-weight="600" text-anchor="middle">各画面から戻る</text>
+<text x="48" y="2534" font-size="17" fill="#435870" font-weight="500" text-anchor="start">「追加データ」と「CDS 82」は別の操作です。標準版の HUD / METER はプレビューです。</text></svg>

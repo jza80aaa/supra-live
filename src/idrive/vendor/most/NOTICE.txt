@@ -1,0 +1,12 @@
+MOST service subset from NBTFoundry/manager, MPL-2.0.
+https://github.com/NBTFoundry/manager/tree/8118af4329821fc48aa1ebc32581ff1c56edb650
+Included source in this directory. See LICENSES/MPL-2.0.txt.
+Supra Live adaptations: src/glue.cpp and local controller_feed.hpp, log.h and util.h.
+The standalone reader does not open a controller feed or a general application messaging bridge.
+
+R10 update: The adaptation list above describes R9. Only the DSI client
+and its required headers remain here (seven identical upstream files
+and the existing local log.h). The R9 generic service, controller, glue,
+subscription and wire layers are no longer compiled or shipped here.
+The read-only adapter in idrive/src/most_diagnostic.cpp and most_frames.hpp
+uses the R9 protocol contracts, with MPL-2.0 notices retained.

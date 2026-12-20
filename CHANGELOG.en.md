@@ -2,9 +2,13 @@
 
 [日本語](CHANGELOG.md) · **English** · [Project overview](README.en.md)
 
-## v0.8.4 (first public release in preparation)
+## v0.8.4 (initial release)
 
-This version will serve as the baseline for future releases. The features and test results below cover the standard edition for QNX ARM.
+Supra Live is an unofficial fan app offered free of charge in Japan. It is not a Toyota Motor Corporation product and is not endorsed, approved or sponsored by Toyota Motor Corporation.
+
+The custom SUPRA / LIVE wordmark appears in the header and at startup. The startup screen identifies the project as an “UNOFFICIAL FAN APP”.
+
+This version serves as the baseline for future releases. The features and test results below cover the standard edition for QNX ARM.
 
 ### Features in the first version
 
@@ -18,7 +22,7 @@ This version will serve as the baseline for future releases. The features and te
 
 - DRIVE offers a center gauge for one prominent reading, synchronized graphs for comparing three trends, and two large gauges for tracking two needles.
 - SYSTEM covers nine areas — engine, valves and cams, cooling, intake and boost, lubrication and oil, fuel and combustion, electrical and vehicle data, chassis and tires, and rear differential.
-- Use the touchscreen or the vehicle controller. You can set caution and warning thresholds, choose whether high or low readings trigger an alert, and turn spoken alerts on or off. Missing readings are excluded from alert checks.
+- Use the touchscreen or vehicle controller. Enable any of six readings from DRIVE MENU → 警告設定. You can set caution and warning thresholds, choose whether high or low readings trigger an alert, and turn spoken alerts on or off. Missing readings are excluded from alert checks.
 - The app can announce screen names in English, preview the startup audio, and play a 3D introduction when you open a system detail screen.
 
 #### USB updates and recovery
@@ -26,20 +30,15 @@ This version will serve as the baseline for future releases. The features and te
 - The updater checks the signature, contents, and version before installation. Normal updates reject corrupted files, the currently installed build, and older versions.
 - If the previous version’s backup is available, you can restore it from SETTINGS.
 
-### Public and private materials
+### Installation and included files
 
-**The project overview, development history, and test results are currently public in Japanese and English.** We plan to provide the following files with the first release under the `v0.8.4` tag.
+**iDrive Installer v0.4.8 (Windows x64)** is a separate download in this release. It starts with no package selected. Use the signed QNX ZIP for v0.8.4. The PC mock verified installation, upgrade from the previous build and restoration.
 
-| Planned file | Contents |
-| --- | --- |
-| `SupraLive-v0.8.4.update` | Signed app update for systems that already support USB updates |
-| `SupraLive-v0.8.4-source.zip` | Source required by the MPL-2.0 and other applicable licenses, including complete modified files covered by those licenses as used in the release |
-| `THIRD-PARTY-NOTICES.txt` and release notes | Third-party copyright and license notices and instructions for obtaining the corresponding source |
-| `SHA256SUMS` | Checksums for verifying downloaded files |
+[First installation and USB updates](docs/guide.en.md) · [Screen navigation and warning setup](docs/navigation.en.md)
 
-The file-by-file review includes the DSI client used for MOST connections and the code that sends diagnostic requests and receives responses. The final source list is still under review.
+For the first installation, select `Supra-Live-v0.8.4-QNX.zip` in the separate Windows installer. Use `SupraLive-v0.8.4.update` for systems that already support USB updates. The internal build is R11.
 
-We plan to keep original rendering, display settings, and audio code private except where licenses require disclosure. Release packages will exclude the private development repository’s history, private signing keys, credentials, personal settings, and vehicle logs.
+The installer source is in `SupraLive-Installer-v0.4.8-source.zip`. The [MOST and QNX startup sources](src/README.md) are included in `SupraLive-v0.8.4-source.zip`. See `THIRD-PARTY-NOTICES.txt` for notices and `SHA256SUMS` for checksums. The [overview](README.en.md) describes what remains private.
 
 ### PC test results
 
@@ -47,7 +46,7 @@ We plan to keep original rendering, display settings, and audio code private exc
 | --- | --- |
 | Diagnostic data | Processed 266 simulated responses, tested a batch of five readings, and resumed reading after a disconnect and re-registration. |
 | Communication changes | Of 16 simulated requests, 15 produced the same results as before. The remaining case correctly discarded an oversized response. |
-| Display and controls | All 34 screens matched the previous implementation after normalizing version labels. Tests covered 50,000 simulated input and focus transitions. |
+| Display and controls | Compared 34 screens. All pixels outside the version and logo areas matched the previous build. Tests covered 50,000 simulated input and focus transitions. |
 | Asset decoding | Two decoding methods produced matching panels, text, 34 screens, and two auxiliary previews. The standard edition retains the existing method. |
 | USB updates | Updated between development builds, restored the previous build, and updated again. Corrupted files and the currently installed build were rejected. |
 

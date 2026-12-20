@@ -1,0 +1,220 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 2589" width="1080" height="2589" font-family="Segoe UI, Yu Gothic UI, Meiryo, sans-serif"><title>Supra Live v0.8.4 · Screen navigation</title><rect width="1080" height="2589" fill="#eef2f7"/><rect width="1080" height="100" fill="#111e31"/><rect width="10" height="100" fill="#ec2445"/>
+<text x="37" y="62" font-size="34" fill="#ffffff" font-weight="800" text-anchor="start">SUPRA LIVE</text>
+<text x="316" y="62" font-size="24" fill="#aac6db" font-weight="500" text-anchor="start">v0.8.4</text>
+<text x="1042" y="62" font-size="29" fill="#ffffff" font-weight="700" text-anchor="end">Screen navigation</text>
+<rect x="22" y="119" width="1036" height="391" rx="13" fill="white"/>
+<text x="48" y="160" font-size="22" fill="#115785" font-weight="800" text-anchor="start">01</text>
+<text x="102" y="160" font-size="24" fill="#192739" font-weight="700" text-anchor="start">Start and exit</text>
+<rect x="45" y="179" width="300" height="55" rx="7" fill="#115785"/>
+<text x="195" y="213" font-size="19" fill="white" font-weight="600" text-anchor="middle">Vehicle information</text>
+<path d="M354 206h24m-8 -8l8 8 -8 8" stroke="#637d91" stroke-width="2.6" fill="none"/>
+<rect x="389" y="179" width="300" height="55" rx="7" fill="#f3f6fa"/>
+<text x="539" y="213" font-size="19" fill="#152b3e" font-weight="600" text-anchor="middle">Open Supra Live</text>
+<path d="M698 206h24m-8 -8l8 8 -8 8" stroke="#637d91" stroke-width="2.6" fill="none"/>
+<rect x="733" y="179" width="300" height="55" rx="7" fill="#e7f4f4"/>
+<text x="883" y="213" font-size="19" fill="#152b3e" font-weight="600" text-anchor="middle">DRIVE view</text>
+<rect x="45" y="248" width="300" height="55" rx="7" fill="#115785"/>
+<text x="195" y="282" font-size="19" fill="white" font-weight="600" text-anchor="middle">Top bar</text>
+<path d="M354 275h24m-8 -8l8 8 -8 8" stroke="#637d91" stroke-width="2.6" fill="none"/>
+<rect x="389" y="248" width="300" height="55" rx="7" fill="#f3f6fa"/>
+<text x="539" y="282" font-size="19" fill="#152b3e" font-weight="600" text-anchor="middle">Turn, then PUSH</text>
+<path d="M698 275h24m-8 -8l8 8 -8 8" stroke="#637d91" stroke-width="2.6" fill="none"/>
+<rect x="733" y="248" width="300" height="55" rx="7" fill="#e7f4f4"/>
+<text x="883" y="282" font-size="19" fill="#152b3e" font-weight="600" text-anchor="middle">Selected screen</text>
+<rect x="45" y="317" width="300" height="55" rx="7" fill="#115785"/>
+<text x="195" y="351" font-size="19" fill="white" font-weight="600" text-anchor="middle">EXIT in the top bar</text>
+<path d="M354 344h24m-8 -8l8 8 -8 8" stroke="#637d91" stroke-width="2.6" fill="none"/>
+<rect x="389" y="317" width="300" height="55" rx="7" fill="#f3f6fa"/>
+<text x="539" y="351" font-size="19" fill="#152b3e" font-weight="600" text-anchor="middle">Tap or PUSH</text>
+<path d="M698 344h24m-8 -8l8 8 -8 8" stroke="#637d91" stroke-width="2.6" fill="none"/>
+<rect x="733" y="317" width="300" height="55" rx="7" fill="#e7f4f4"/>
+<text x="883" y="351" font-size="19" fill="#152b3e" font-weight="600" text-anchor="middle">Leave the app</text>
+<rect x="45" y="386" width="300" height="55" rx="7" fill="#115785"/>
+<text x="195" y="420" font-size="17" fill="white" font-weight="600" text-anchor="middle">Main page, top focused</text>
+<path d="M354 413h24m-8 -8l8 8 -8 8" stroke="#637d91" stroke-width="2.6" fill="none"/>
+<rect x="389" y="386" width="300" height="55" rx="7" fill="#f3f6fa"/>
+<text x="539" y="420" font-size="19" fill="#152b3e" font-weight="600" text-anchor="middle">Mapped BACK *</text>
+<path d="M698 413h24m-8 -8l8 8 -8 8" stroke="#637d91" stroke-width="2.6" fill="none"/>
+<rect x="733" y="386" width="300" height="55" rx="7" fill="#e7f4f4"/>
+<text x="883" y="420" font-size="19" fill="#152b3e" font-weight="600" text-anchor="middle">Leave the app</text>
+<text x="48" y="489" font-size="17" fill="#435870" font-weight="500" text-anchor="start">* Requires direct input and no extra view. On-screen Back behaves differently.</text>
+<rect x="22" y="528" width="1036" height="460" rx="13" fill="white"/>
+<text x="48" y="569" font-size="22" fill="#115785" font-weight="800" text-anchor="start">02</text>
+<text x="102" y="569" font-size="24" fill="#192739" font-weight="700" text-anchor="start">DRIVE · Layout and gauges</text>
+<rect x="45" y="588" width="300" height="55" rx="7" fill="#115785"/>
+<text x="195" y="622" font-size="19" fill="white" font-weight="600" text-anchor="middle">DRIVE view</text>
+<path d="M354 615h24m-8 -8l8 8 -8 8" stroke="#637d91" stroke-width="2.6" fill="none"/>
+<rect x="389" y="588" width="300" height="55" rx="7" fill="#f3f6fa"/>
+<text x="539" y="622" font-size="19" fill="#152b3e" font-weight="600" text-anchor="middle">PUSH or tap DRIVE</text>
+<path d="M698 615h24m-8 -8l8 8 -8 8" stroke="#637d91" stroke-width="2.6" fill="none"/>
+<rect x="733" y="588" width="300" height="55" rx="7" fill="#e7f4f4"/>
+<text x="883" y="622" font-size="19" fill="#152b3e" font-weight="600" text-anchor="middle">DRIVE MENU</text>
+<rect x="45" y="657" width="300" height="55" rx="7" fill="#115785"/>
+<text x="195" y="691" font-size="19" fill="white" font-weight="600" text-anchor="middle">DRIVE view</text>
+<path d="M354 684h24m-8 -8l8 8 -8 8" stroke="#637d91" stroke-width="2.6" fill="none"/>
+<rect x="389" y="657" width="300" height="55" rx="7" fill="#f3f6fa"/>
+<text x="539" y="691" font-size="19" fill="#152b3e" font-weight="600" text-anchor="middle">Mapped OPTION</text>
+<path d="M698 684h24m-8 -8l8 8 -8 8" stroke="#637d91" stroke-width="2.6" fill="none"/>
+<rect x="733" y="657" width="300" height="55" rx="7" fill="#e7f4f4"/>
+<text x="883" y="691" font-size="19" fill="#152b3e" font-weight="600" text-anchor="middle">Toggle menu</text>
+<rect x="45" y="726" width="300" height="55" rx="7" fill="#115785"/>
+<text x="195" y="760" font-size="19" fill="white" font-weight="600" text-anchor="middle">Change layout</text>
+<path d="M354 753h24m-8 -8l8 8 -8 8" stroke="#637d91" stroke-width="2.6" fill="none"/>
+<rect x="389" y="726" width="300" height="55" rx="7" fill="#f3f6fa"/>
+<text x="539" y="760" font-size="19" fill="#152b3e" font-weight="600" text-anchor="middle">Choose A, B or C</text>
+<path d="M698 753h24m-8 -8l8 8 -8 8" stroke="#637d91" stroke-width="2.6" fill="none"/>
+<rect x="733" y="726" width="300" height="55" rx="7" fill="#e7f4f4"/>
+<text x="883" y="760" font-size="19" fill="#152b3e" font-weight="600" text-anchor="middle">Back to DRIVE MENU</text>
+<rect x="45" y="795" width="300" height="55" rx="7" fill="#115785"/>
+<text x="195" y="829" font-size="19" fill="white" font-weight="600" text-anchor="middle">Change a reading</text>
+<path d="M354 822h24m-8 -8l8 8 -8 8" stroke="#637d91" stroke-width="2.6" fill="none"/>
+<rect x="389" y="795" width="300" height="55" rx="7" fill="#f3f6fa"/>
+<text x="539" y="829" font-size="17" fill="#152b3e" font-weight="600" text-anchor="middle">Choose slot, then item</text>
+<path d="M698 822h24m-8 -8l8 8 -8 8" stroke="#637d91" stroke-width="2.6" fill="none"/>
+<rect x="733" y="795" width="300" height="55" rx="7" fill="#e7f4f4"/>
+<text x="883" y="829" font-size="19" fill="#152b3e" font-weight="600" text-anchor="middle">Back to slot list</text>
+<rect x="45" y="864" width="300" height="55" rx="7" fill="#115785"/>
+<text x="195" y="898" font-size="19" fill="white" font-weight="600" text-anchor="middle">Tap a gauge</text>
+<path d="M354 891h24m-8 -8l8 8 -8 8" stroke="#637d91" stroke-width="2.6" fill="none"/>
+<rect x="389" y="864" width="300" height="55" rx="7" fill="#f3f6fa"/>
+<text x="539" y="898" font-size="19" fill="#152b3e" font-weight="600" text-anchor="middle">Choose or cancel</text>
+<path d="M698 891h24m-8 -8l8 8 -8 8" stroke="#637d91" stroke-width="2.6" fill="none"/>
+<rect x="733" y="864" width="300" height="55" rx="7" fill="#e7f4f4"/>
+<text x="883" y="898" font-size="19" fill="#152b3e" font-weight="600" text-anchor="middle">Back to DRIVE</text>
+<text x="48" y="967" font-size="17" fill="#435870" font-weight="500" text-anchor="start">Close the menu to resume DRIVE. Undo in slot selection reverses the last change.</text>
+<rect x="22" y="1006" width="1036" height="322" rx="13" fill="white"/>
+<text x="48" y="1047" font-size="22" fill="#b03243" font-weight="800" text-anchor="start">03</text>
+<text x="102" y="1047" font-size="24" fill="#192739" font-weight="700" text-anchor="start">WARNINGS · Thresholds</text>
+<rect x="45" y="1066" width="300" height="55" rx="7" fill="#b03243"/>
+<text x="195" y="1100" font-size="19" fill="white" font-weight="600" text-anchor="middle">DRIVE MENU</text>
+<path d="M354 1093h24m-8 -8l8 8 -8 8" stroke="#637d91" stroke-width="2.6" fill="none"/>
+<rect x="389" y="1066" width="300" height="55" rx="7" fill="#f3f6fa"/>
+<text x="539" y="1100" font-size="19" fill="#152b3e" font-weight="600" text-anchor="middle">Warning settings</text>
+<path d="M698 1093h24m-8 -8l8 8 -8 8" stroke="#637d91" stroke-width="2.6" fill="none"/>
+<rect x="733" y="1066" width="300" height="55" rx="7" fill="#e7f4f4"/>
+<text x="883" y="1100" font-size="19" fill="#152b3e" font-weight="600" text-anchor="middle">6 readings and voice</text>
+<rect x="45" y="1135" width="300" height="55" rx="7" fill="#b03243"/>
+<text x="195" y="1169" font-size="19" fill="white" font-weight="600" text-anchor="middle">Select a reading</text>
+<path d="M354 1162h24m-8 -8l8 8 -8 8" stroke="#637d91" stroke-width="2.6" fill="none"/>
+<rect x="389" y="1135" width="300" height="55" rx="7" fill="#f3f6fa"/>
+<text x="539" y="1169" font-size="17" fill="#152b3e" font-weight="600" text-anchor="middle">Enable, direction, limits</text>
+<path d="M698 1162h24m-8 -8l8 8 -8 8" stroke="#637d91" stroke-width="2.6" fill="none"/>
+<rect x="733" y="1135" width="300" height="55" rx="7" fill="#e7f4f4"/>
+<text x="883" y="1169" font-size="17" fill="#152b3e" font-weight="600" text-anchor="middle">Save to return to list</text>
+<rect x="45" y="1204" width="300" height="55" rx="7" fill="#b03243"/>
+<text x="195" y="1238" font-size="19" fill="white" font-weight="600" text-anchor="middle">Back from list</text>
+<path d="M354 1231h24m-8 -8l8 8 -8 8" stroke="#637d91" stroke-width="2.6" fill="none"/>
+<rect x="389" y="1204" width="300" height="55" rx="7" fill="#f3f6fa"/>
+<text x="539" y="1238" font-size="19" fill="#152b3e" font-weight="600" text-anchor="middle">DRIVE MENU → Close</text>
+<path d="M698 1231h24m-8 -8l8 8 -8 8" stroke="#637d91" stroke-width="2.6" fill="none"/>
+<rect x="733" y="1204" width="300" height="55" rx="7" fill="#e7f4f4"/>
+<text x="883" y="1238" font-size="19" fill="#152b3e" font-weight="600" text-anchor="middle">Resume on fresh data</text>
+<text x="48" y="1307" font-size="17" fill="#435870" font-weight="500" text-anchor="start">Only normal DRIVE checks thresholds. Muting alerts leaves the visual warning active.</text>
+<rect x="22" y="1346" width="1036" height="322" rx="13" fill="white"/>
+<text x="48" y="1387" font-size="22" fill="#115785" font-weight="800" text-anchor="start">04</text>
+<text x="102" y="1387" font-size="24" fill="#192739" font-weight="700" text-anchor="start">SYSTEM · Details and order</text>
+<rect x="45" y="1406" width="300" height="55" rx="7" fill="#115785"/>
+<text x="195" y="1440" font-size="19" fill="white" font-weight="600" text-anchor="middle">System list</text>
+<path d="M354 1433h24m-8 -8l8 8 -8 8" stroke="#637d91" stroke-width="2.6" fill="none"/>
+<rect x="389" y="1406" width="300" height="55" rx="7" fill="#f3f6fa"/>
+<text x="539" y="1440" font-size="19" fill="#152b3e" font-weight="600" text-anchor="middle">Select one of nine</text>
+<path d="M698 1433h24m-8 -8l8 8 -8 8" stroke="#637d91" stroke-width="2.6" fill="none"/>
+<rect x="733" y="1406" width="300" height="55" rx="7" fill="#e7f4f4"/>
+<text x="883" y="1440" font-size="19" fill="#152b3e" font-weight="600" text-anchor="middle">Four detail tabs</text>
+<rect x="45" y="1475" width="300" height="55" rx="7" fill="#115785"/>
+<text x="195" y="1509" font-size="19" fill="white" font-weight="600" text-anchor="middle">Other detail tab</text>
+<path d="M354 1502h24m-8 -8l8 8 -8 8" stroke="#637d91" stroke-width="2.6" fill="none"/>
+<rect x="389" y="1475" width="300" height="55" rx="7" fill="#f3f6fa"/>
+<text x="539" y="1509" font-size="19" fill="#152b3e" font-weight="600" text-anchor="middle">Back → Diagram</text>
+<path d="M698 1502h24m-8 -8l8 8 -8 8" stroke="#637d91" stroke-width="2.6" fill="none"/>
+<rect x="733" y="1475" width="300" height="55" rx="7" fill="#e7f4f4"/>
+<text x="883" y="1509" font-size="19" fill="#152b3e" font-weight="600" text-anchor="middle">Back → System list</text>
+<rect x="45" y="1544" width="300" height="55" rx="7" fill="#115785"/>
+<text x="195" y="1578" font-size="19" fill="white" font-weight="600" text-anchor="middle">Reorder menu</text>
+<path d="M354 1571h24m-8 -8l8 8 -8 8" stroke="#637d91" stroke-width="2.6" fill="none"/>
+<rect x="389" y="1544" width="300" height="55" rx="7" fill="#f3f6fa"/>
+<text x="539" y="1578" font-size="19" fill="#152b3e" font-weight="600" text-anchor="middle">Select two systems</text>
+<path d="M698 1571h24m-8 -8l8 8 -8 8" stroke="#637d91" stroke-width="2.6" fill="none"/>
+<rect x="733" y="1544" width="300" height="55" rx="7" fill="#e7f4f4"/>
+<text x="883" y="1578" font-size="19" fill="#152b3e" font-weight="600" text-anchor="middle">Swap positions</text>
+<text x="48" y="1647" font-size="17" fill="#435870" font-weight="500" text-anchor="start">Undo the last swap or restore the original order from the reorder screen.</text>
+<rect x="22" y="1686" width="1036" height="322" rx="13" fill="white"/>
+<text x="48" y="1727" font-size="22" fill="#115785" font-weight="800" text-anchor="start">05</text>
+<text x="102" y="1727" font-size="24" fill="#192739" font-weight="700" text-anchor="start">SETTINGS · Audio and updates</text>
+<rect x="45" y="1746" width="300" height="55" rx="7" fill="#115785"/>
+<text x="195" y="1780" font-size="19" fill="white" font-weight="600" text-anchor="middle">Audio and effects</text>
+<path d="M354 1773h24m-8 -8l8 8 -8 8" stroke="#637d91" stroke-width="2.6" fill="none"/>
+<rect x="389" y="1746" width="300" height="55" rx="7" fill="#f3f6fa"/>
+<text x="539" y="1780" font-size="19" fill="#152b3e" font-weight="600" text-anchor="middle">Voice, sample or 3D</text>
+<path d="M698 1773h24m-8 -8l8 8 -8 8" stroke="#637d91" stroke-width="2.6" fill="none"/>
+<rect x="733" y="1746" width="300" height="55" rx="7" fill="#e7f4f4"/>
+<text x="883" y="1780" font-size="19" fill="#152b3e" font-weight="600" text-anchor="middle">Stay in SETTINGS</text>
+<rect x="45" y="1815" width="300" height="55" rx="7" fill="#115785"/>
+<text x="195" y="1849" font-size="19" fill="white" font-weight="600" text-anchor="middle">USB update</text>
+<path d="M354 1842h24m-8 -8l8 8 -8 8" stroke="#637d91" stroke-width="2.6" fill="none"/>
+<rect x="389" y="1815" width="300" height="55" rx="7" fill="#f3f6fa"/>
+<text x="539" y="1849" font-size="17" fill="#152b3e" font-weight="600" text-anchor="middle">Select file and verify</text>
+<path d="M698 1842h24m-8 -8l8 8 -8 8" stroke="#637d91" stroke-width="2.6" fill="none"/>
+<rect x="733" y="1815" width="300" height="55" rx="7" fill="#e7f4f4"/>
+<text x="883" y="1849" font-size="19" fill="#152b3e" font-weight="600" text-anchor="middle">Confirm and update</text>
+<rect x="45" y="1884" width="300" height="55" rx="7" fill="#115785"/>
+<text x="195" y="1918" font-size="19" fill="white" font-weight="600" text-anchor="middle">Previous version</text>
+<path d="M354 1911h24m-8 -8l8 8 -8 8" stroke="#637d91" stroke-width="2.6" fill="none"/>
+<rect x="389" y="1884" width="300" height="55" rx="7" fill="#f3f6fa"/>
+<text x="539" y="1918" font-size="19" fill="#152b3e" font-weight="600" text-anchor="middle">Check backup</text>
+<path d="M698 1911h24m-8 -8l8 8 -8 8" stroke="#637d91" stroke-width="2.6" fill="none"/>
+<rect x="733" y="1884" width="300" height="55" rx="7" fill="#e7f4f4"/>
+<text x="883" y="1918" font-size="19" fill="#152b3e" font-weight="600" text-anchor="middle">Confirm and restore</text>
+<text x="48" y="1987" font-size="17" fill="#435870" font-weight="500" text-anchor="start">Back from the file list returns to USB update. Restore requires a valid backup.</text>
+<rect x="22" y="2026" width="1036" height="529" rx="13" fill="white"/>
+<text x="48" y="2067" font-size="22" fill="#115785" font-weight="800" text-anchor="start">06</text>
+<text x="102" y="2067" font-size="24" fill="#192739" font-weight="700" text-anchor="start">LIVE DATA · Data and diagnostics</text>
+<rect x="45" y="2086" width="300" height="55" rx="7" fill="#115785"/>
+<text x="195" y="2120" font-size="19" fill="white" font-weight="600" text-anchor="middle">DID start / stop</text>
+<path d="M354 2113h24m-8 -8l8 8 -8 8" stroke="#637d91" stroke-width="2.6" fill="none"/>
+<rect x="389" y="2086" width="300" height="55" rx="7" fill="#f3f6fa"/>
+<text x="539" y="2120" font-size="19" fill="#152b3e" font-weight="600" text-anchor="middle">Toggle acquisition</text>
+<path d="M698 2113h24m-8 -8l8 8 -8 8" stroke="#637d91" stroke-width="2.6" fill="none"/>
+<rect x="733" y="2086" width="300" height="55" rx="7" fill="#e7f4f4"/>
+<text x="883" y="2120" font-size="19" fill="#152b3e" font-weight="600" text-anchor="middle">Check reception</text>
+<rect x="45" y="2155" width="300" height="55" rx="7" fill="#115785"/>
+<text x="195" y="2189" font-size="19" fill="white" font-weight="600" text-anchor="middle">Connection settings</text>
+<path d="M354 2182h24m-8 -8l8 8 -8 8" stroke="#637d91" stroke-width="2.6" fill="none"/>
+<rect x="389" y="2155" width="300" height="55" rx="7" fill="#f3f6fa"/>
+<text x="539" y="2189" font-size="19" fill="#152b3e" font-weight="600" text-anchor="middle">Route and retries</text>
+<path d="M698 2182h24m-8 -8l8 8 -8 8" stroke="#637d91" stroke-width="2.6" fill="none"/>
+<rect x="733" y="2155" width="300" height="55" rx="7" fill="#e7f4f4"/>
+<text x="883" y="2189" font-size="17" fill="#152b3e" font-weight="600" text-anchor="middle">Back to connection row</text>
+<rect x="45" y="2224" width="300" height="55" rx="7" fill="#115785"/>
+<text x="195" y="2258" font-size="19" fill="white" font-weight="600" text-anchor="middle">More data / MAIN</text>
+<path d="M354 2251h24m-8 -8l8 8 -8 8" stroke="#637d91" stroke-width="2.6" fill="none"/>
+<rect x="389" y="2224" width="300" height="55" rx="7" fill="#f3f6fa"/>
+<text x="539" y="2258" font-size="19" fill="#152b3e" font-weight="600" text-anchor="middle">Toggle the data set</text>
+<path d="M698 2251h24m-8 -8l8 8 -8 8" stroke="#637d91" stroke-width="2.6" fill="none"/>
+<rect x="733" y="2224" width="300" height="55" rx="7" fill="#e7f4f4"/>
+<text x="883" y="2258" font-size="19" fill="#152b3e" font-weight="600" text-anchor="middle">Stay on this screen</text>
+<rect x="45" y="2293" width="300" height="55" rx="7" fill="#115785"/>
+<text x="195" y="2327" font-size="19" fill="white" font-weight="600" text-anchor="middle">DID list</text>
+<path d="M354 2320h24m-8 -8l8 8 -8 8" stroke="#637d91" stroke-width="2.6" fill="none"/>
+<rect x="389" y="2293" width="300" height="55" rx="7" fill="#f3f6fa"/>
+<text x="539" y="2327" font-size="19" fill="#152b3e" font-weight="600" text-anchor="middle">Browse entries</text>
+<path d="M698 2320h24m-8 -8l8 8 -8 8" stroke="#637d91" stroke-width="2.6" fill="none"/>
+<rect x="733" y="2293" width="300" height="55" rx="7" fill="#e7f4f4"/>
+<text x="883" y="2327" font-size="19" fill="#152b3e" font-weight="600" text-anchor="middle">Back to DID list row</text>
+<rect x="45" y="2362" width="300" height="55" rx="7" fill="#115785"/>
+<text x="195" y="2396" font-size="19" fill="white" font-weight="600" text-anchor="middle">Save USB log</text>
+<path d="M354 2389h24m-8 -8l8 8 -8 8" stroke="#637d91" stroke-width="2.6" fill="none"/>
+<rect x="389" y="2362" width="300" height="55" rx="7" fill="#f3f6fa"/>
+<text x="539" y="2396" font-size="19" fill="#152b3e" font-weight="600" text-anchor="middle">Check destination</text>
+<path d="M698 2389h24m-8 -8l8 8 -8 8" stroke="#637d91" stroke-width="2.6" fill="none"/>
+<rect x="733" y="2362" width="300" height="55" rx="7" fill="#e7f4f4"/>
+<text x="883" y="2396" font-size="19" fill="#152b3e" font-weight="600" text-anchor="middle">Read result on screen</text>
+<rect x="45" y="2431" width="300" height="55" rx="7" fill="#115785"/>
+<text x="195" y="2465" font-size="19" fill="white" font-weight="600" text-anchor="middle">Three upper buttons</text>
+<path d="M354 2458h24m-8 -8l8 8 -8 8" stroke="#637d91" stroke-width="2.6" fill="none"/>
+<rect x="389" y="2431" width="300" height="55" rx="7" fill="#f3f6fa"/>
+<text x="539" y="2465" font-size="17" fill="#152b3e" font-weight="600" text-anchor="middle">CDS, HUD / METER, INPUT</text>
+<path d="M698 2458h24m-8 -8l8 8 -8 8" stroke="#637d91" stroke-width="2.6" fill="none"/>
+<rect x="733" y="2431" width="300" height="55" rx="7" fill="#e7f4f4"/>
+<text x="883" y="2465" font-size="19" fill="#152b3e" font-weight="600" text-anchor="middle">Return to LIVE DATA</text>
+<text x="48" y="2534" font-size="17" fill="#435870" font-weight="500" text-anchor="start">More data and CDS 82 are separate controls. HUD / METER is a preview in this edition.</text></svg>
