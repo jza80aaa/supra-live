@@ -1,8 +1,8 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 2589" width="1080" height="2589" font-family="Segoe UI, Yu Gothic UI, Meiryo, sans-serif"><title>Supra Live v0.8.4 · Screen navigation</title><rect width="1080" height="2589" fill="#eef2f7"/><rect width="1080" height="100" fill="#111e31"/><rect width="10" height="100" fill="#ec2445"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 2589" width="1080" height="2589" font-family="Segoe UI, Yu Gothic UI, Meiryo, sans-serif"><title>Supra Live v0.8.5 · Screen navigation</title><rect width="1080" height="2589" fill="#eef2f7"/><rect width="1080" height="100" fill="#111e31"/><rect width="10" height="100" fill="#ec2445"/>
 <text x="37" y="62" font-size="34" fill="#ffffff" font-weight="800" text-anchor="start">SUPRA LIVE</text>
-<text x="316" y="62" font-size="24" fill="#aac6db" font-weight="500" text-anchor="start">v0.8.4</text>
+<text x="316" y="62" font-size="24" fill="#aac6db" font-weight="500" text-anchor="start">v0.8.5</text>
 <text x="1042" y="62" font-size="29" fill="#ffffff" font-weight="700" text-anchor="end">Screen navigation</text>
-<rect x="22" y="119" width="1036" height="391" rx="13" fill="white"/>
+<rect x="22" y="119" width="1036" height="460" rx="13" fill="white"/>
 <text x="48" y="160" font-size="22" fill="#115785" font-weight="800" text-anchor="start">01</text>
 <text x="102" y="160" font-size="24" fill="#192739" font-weight="700" text-anchor="start">Start and exit</text>
 <rect x="45" y="179" width="300" height="55" rx="7" fill="#115785"/>
@@ -22,65 +22,65 @@
 <rect x="733" y="248" width="300" height="55" rx="7" fill="#e7f4f4"/>
 <text x="883" y="282" font-size="19" fill="#152b3e" font-weight="600" text-anchor="middle">Selected screen</text>
 <rect x="45" y="317" width="300" height="55" rx="7" fill="#115785"/>
-<text x="195" y="351" font-size="19" fill="white" font-weight="600" text-anchor="middle">EXIT in the top bar</text>
+<text x="195" y="351" font-size="17" fill="white" font-weight="600" text-anchor="middle">First item of main list</text>
 <path d="M354 344h24m-8 -8l8 8 -8 8" stroke="#637d91" stroke-width="2.6" fill="none"/>
 <rect x="389" y="317" width="300" height="55" rx="7" fill="#f3f6fa"/>
-<text x="539" y="351" font-size="19" fill="#152b3e" font-weight="600" text-anchor="middle">Tap or PUSH</text>
+<text x="539" y="351" font-size="19" fill="#152b3e" font-weight="600" text-anchor="middle">One step left</text>
 <path d="M698 344h24m-8 -8l8 8 -8 8" stroke="#637d91" stroke-width="2.6" fill="none"/>
 <rect x="733" y="317" width="300" height="55" rx="7" fill="#e7f4f4"/>
-<text x="883" y="351" font-size="19" fill="#152b3e" font-weight="600" text-anchor="middle">Leave the app</text>
+<text x="883" y="351" font-size="19" fill="#152b3e" font-weight="600" text-anchor="middle">Top bar</text>
 <rect x="45" y="386" width="300" height="55" rx="7" fill="#115785"/>
-<text x="195" y="420" font-size="17" fill="white" font-weight="600" text-anchor="middle">Main page, top focused</text>
+<text x="195" y="420" font-size="19" fill="white" font-weight="600" text-anchor="middle">First submenu item</text>
 <path d="M354 413h24m-8 -8l8 8 -8 8" stroke="#637d91" stroke-width="2.6" fill="none"/>
 <rect x="389" y="386" width="300" height="55" rx="7" fill="#f3f6fa"/>
-<text x="539" y="420" font-size="19" fill="#152b3e" font-weight="600" text-anchor="middle">Mapped BACK *</text>
+<text x="539" y="420" font-size="19" fill="#152b3e" font-weight="600" text-anchor="middle">Left → Back → PUSH</text>
 <path d="M698 413h24m-8 -8l8 8 -8 8" stroke="#637d91" stroke-width="2.6" fill="none"/>
 <rect x="733" y="386" width="300" height="55" rx="7" fill="#e7f4f4"/>
-<text x="883" y="420" font-size="19" fill="#152b3e" font-weight="600" text-anchor="middle">Leave the app</text>
-<text x="48" y="489" font-size="17" fill="#435870" font-weight="500" text-anchor="start">* Requires direct input and no extra view. On-screen Back behaves differently.</text>
-<rect x="22" y="528" width="1036" height="460" rx="13" fill="white"/>
-<text x="48" y="569" font-size="22" fill="#115785" font-weight="800" text-anchor="start">02</text>
-<text x="102" y="569" font-size="24" fill="#192739" font-weight="700" text-anchor="start">DRIVE · Layout and gauges</text>
-<rect x="45" y="588" width="300" height="55" rx="7" fill="#115785"/>
-<text x="195" y="622" font-size="19" fill="white" font-weight="600" text-anchor="middle">DRIVE view</text>
-<path d="M354 615h24m-8 -8l8 8 -8 8" stroke="#637d91" stroke-width="2.6" fill="none"/>
-<rect x="389" y="588" width="300" height="55" rx="7" fill="#f3f6fa"/>
-<text x="539" y="622" font-size="19" fill="#152b3e" font-weight="600" text-anchor="middle">PUSH or tap DRIVE</text>
-<path d="M698 615h24m-8 -8l8 8 -8 8" stroke="#637d91" stroke-width="2.6" fill="none"/>
-<rect x="733" y="588" width="300" height="55" rx="7" fill="#e7f4f4"/>
-<text x="883" y="622" font-size="19" fill="#152b3e" font-weight="600" text-anchor="middle">DRIVE MENU</text>
+<text x="883" y="420" font-size="19" fill="#152b3e" font-weight="600" text-anchor="middle">Previous screen</text>
+<rect x="45" y="455" width="300" height="55" rx="7" fill="#115785"/>
+<text x="195" y="489" font-size="19" fill="white" font-weight="600" text-anchor="middle">EXIT in the top bar</text>
+<path d="M354 482h24m-8 -8l8 8 -8 8" stroke="#637d91" stroke-width="2.6" fill="none"/>
+<rect x="389" y="455" width="300" height="55" rx="7" fill="#f3f6fa"/>
+<text x="539" y="489" font-size="19" fill="#152b3e" font-weight="600" text-anchor="middle">PUSH</text>
+<path d="M698 482h24m-8 -8l8 8 -8 8" stroke="#637d91" stroke-width="2.6" fill="none"/>
+<rect x="733" y="455" width="300" height="55" rx="7" fill="#e7f4f4"/>
+<text x="883" y="489" font-size="19" fill="#152b3e" font-weight="600" text-anchor="middle">Leave the app</text>
+<text x="48" y="558" font-size="17" fill="#435870" font-weight="500" text-anchor="start">Touch is unsupported. BACK, OPTION and tilt may also activate the factory interface.</text>
+<rect x="22" y="597" width="1036" height="391" rx="13" fill="white"/>
+<text x="48" y="638" font-size="22" fill="#115785" font-weight="800" text-anchor="start">02</text>
+<text x="102" y="638" font-size="24" fill="#192739" font-weight="700" text-anchor="start">DRIVE · Layout and gauges</text>
 <rect x="45" y="657" width="300" height="55" rx="7" fill="#115785"/>
-<text x="195" y="691" font-size="19" fill="white" font-weight="600" text-anchor="middle">DRIVE view</text>
+<text x="195" y="691" font-size="19" fill="white" font-weight="600" text-anchor="middle">Select DRIVE again</text>
 <path d="M354 684h24m-8 -8l8 8 -8 8" stroke="#637d91" stroke-width="2.6" fill="none"/>
 <rect x="389" y="657" width="300" height="55" rx="7" fill="#f3f6fa"/>
-<text x="539" y="691" font-size="19" fill="#152b3e" font-weight="600" text-anchor="middle">Mapped OPTION</text>
+<text x="539" y="691" font-size="19" fill="#152b3e" font-weight="600" text-anchor="middle">PUSH</text>
 <path d="M698 684h24m-8 -8l8 8 -8 8" stroke="#637d91" stroke-width="2.6" fill="none"/>
 <rect x="733" y="657" width="300" height="55" rx="7" fill="#e7f4f4"/>
-<text x="883" y="691" font-size="19" fill="#152b3e" font-weight="600" text-anchor="middle">Toggle menu</text>
+<text x="883" y="691" font-size="19" fill="#152b3e" font-weight="600" text-anchor="middle">Return to gauges</text>
 <rect x="45" y="726" width="300" height="55" rx="7" fill="#115785"/>
-<text x="195" y="760" font-size="19" fill="white" font-weight="600" text-anchor="middle">Change layout</text>
+<text x="195" y="760" font-size="19" fill="white" font-weight="600" text-anchor="middle">DRIVE view</text>
 <path d="M354 753h24m-8 -8l8 8 -8 8" stroke="#637d91" stroke-width="2.6" fill="none"/>
 <rect x="389" y="726" width="300" height="55" rx="7" fill="#f3f6fa"/>
-<text x="539" y="760" font-size="19" fill="#152b3e" font-weight="600" text-anchor="middle">Choose A, B or C</text>
+<text x="539" y="760" font-size="19" fill="#152b3e" font-weight="600" text-anchor="middle">PUSH</text>
 <path d="M698 753h24m-8 -8l8 8 -8 8" stroke="#637d91" stroke-width="2.6" fill="none"/>
 <rect x="733" y="726" width="300" height="55" rx="7" fill="#e7f4f4"/>
-<text x="883" y="760" font-size="19" fill="#152b3e" font-weight="600" text-anchor="middle">Back to DRIVE MENU</text>
+<text x="883" y="760" font-size="19" fill="#152b3e" font-weight="600" text-anchor="middle">DRIVE MENU</text>
 <rect x="45" y="795" width="300" height="55" rx="7" fill="#115785"/>
-<text x="195" y="829" font-size="19" fill="white" font-weight="600" text-anchor="middle">Change a reading</text>
+<text x="195" y="829" font-size="19" fill="white" font-weight="600" text-anchor="middle">Change layout</text>
 <path d="M354 822h24m-8 -8l8 8 -8 8" stroke="#637d91" stroke-width="2.6" fill="none"/>
 <rect x="389" y="795" width="300" height="55" rx="7" fill="#f3f6fa"/>
-<text x="539" y="829" font-size="17" fill="#152b3e" font-weight="600" text-anchor="middle">Choose slot, then item</text>
+<text x="539" y="829" font-size="19" fill="#152b3e" font-weight="600" text-anchor="middle">Choose A, B or C</text>
 <path d="M698 822h24m-8 -8l8 8 -8 8" stroke="#637d91" stroke-width="2.6" fill="none"/>
 <rect x="733" y="795" width="300" height="55" rx="7" fill="#e7f4f4"/>
-<text x="883" y="829" font-size="19" fill="#152b3e" font-weight="600" text-anchor="middle">Back to slot list</text>
+<text x="883" y="829" font-size="19" fill="#152b3e" font-weight="600" text-anchor="middle">Back to DRIVE MENU</text>
 <rect x="45" y="864" width="300" height="55" rx="7" fill="#115785"/>
-<text x="195" y="898" font-size="19" fill="white" font-weight="600" text-anchor="middle">Tap a gauge</text>
+<text x="195" y="898" font-size="19" fill="white" font-weight="600" text-anchor="middle">Change a reading</text>
 <path d="M354 891h24m-8 -8l8 8 -8 8" stroke="#637d91" stroke-width="2.6" fill="none"/>
 <rect x="389" y="864" width="300" height="55" rx="7" fill="#f3f6fa"/>
-<text x="539" y="898" font-size="19" fill="#152b3e" font-weight="600" text-anchor="middle">Choose or cancel</text>
+<text x="539" y="898" font-size="17" fill="#152b3e" font-weight="600" text-anchor="middle">Choose slot, then item</text>
 <path d="M698 891h24m-8 -8l8 8 -8 8" stroke="#637d91" stroke-width="2.6" fill="none"/>
 <rect x="733" y="864" width="300" height="55" rx="7" fill="#e7f4f4"/>
-<text x="883" y="898" font-size="19" fill="#152b3e" font-weight="600" text-anchor="middle">Back to DRIVE</text>
+<text x="883" y="898" font-size="19" fill="#152b3e" font-weight="600" text-anchor="middle">Back to slot list</text>
 <text x="48" y="967" font-size="17" fill="#435870" font-weight="500" text-anchor="start">Close the menu to resume DRIVE. Undo in slot selection reverses the last change.</text>
 <rect x="22" y="1006" width="1036" height="322" rx="13" fill="white"/>
 <text x="48" y="1047" font-size="22" fill="#b03243" font-weight="800" text-anchor="start">03</text>
@@ -210,7 +210,7 @@
 <rect x="733" y="2362" width="300" height="55" rx="7" fill="#e7f4f4"/>
 <text x="883" y="2396" font-size="19" fill="#152b3e" font-weight="600" text-anchor="middle">Read result on screen</text>
 <rect x="45" y="2431" width="300" height="55" rx="7" fill="#115785"/>
-<text x="195" y="2465" font-size="19" fill="white" font-weight="600" text-anchor="middle">Three upper buttons</text>
+<text x="195" y="2465" font-size="19" fill="white" font-weight="600" text-anchor="middle">Last three items</text>
 <path d="M354 2458h24m-8 -8l8 8 -8 8" stroke="#637d91" stroke-width="2.6" fill="none"/>
 <rect x="389" y="2431" width="300" height="55" rx="7" fill="#f3f6fa"/>
 <text x="539" y="2465" font-size="17" fill="#152b3e" font-weight="600" text-anchor="middle">CDS, HUD / METER, INPUT</text>

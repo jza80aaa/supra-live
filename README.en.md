@@ -1,10 +1,10 @@
-# Supra Live v0.8.4
+# Supra Live v0.8.5
 
 [日本語](README.md) · **English** · [First installation](docs/guide.en.md) · [Navigation map](docs/navigation.en.md) · [Release history](CHANGELOG.en.md)
 
 > Supra Live is an unofficial fan app offered free of charge in Japan. It is not a Toyota Motor Corporation product and is not endorsed, approved or sponsored by Toyota Motor Corporation.
 
-Supra Live displays engine speed, boost, oil temperature, and other vehicle data on the Toyota Supra’s center screen. v0.8.4 is the first release of the standard edition for QNX ARM.
+Supra Live displays engine speed, boost, oil temperature, and other vehicle data on the Toyota Supra’s center screen. In v0.8.5, turn the factory dial and press PUSH to navigate, confirm, go back and exit.
 
 ![SUPRA / LIVE · Startup](images/startup.png)
 
@@ -12,13 +12,19 @@ Supra Live displays engine speed, boost, oil temperature, and other vehicle data
 
 ![Twin gauges](images/twin.png)
 
-*All screens use simulated PC data. Connection status and readings do not represent a real vehicle. R11 in the upper left is the internal build number.*
+*All screens use simulated PC data. Connection status and readings do not represent a real vehicle. R13 in the upper left is the internal build number.*
+
+## Using the dial
+
+Open Supra Live under Vehicle Information. Turn to select an item and press the dial (PUSH) to confirm. Press on the DRIVE gauges to open DRIVE MENU. Turn left from the first item of a main list to reach the top bar. In a submenu, select 戻る (Back) and press PUSH. To quit, select EXIT and press PUSH.
+
+Touch is unsupported. Tilt, BACK and OPTION can still activate the factory interface. If the installed version cannot reach USB update, use the Windows installer and the QNX ZIP.
 
 ## Installation
 
 > **Before the first installation, enable SSH separately on the head unit.** iDrive Installer connects to an existing SSH service. Use a wired OBD-II to Ethernet (ENET) cable or a Wi-Fi ENET adapter that supports Windows PC access. Installation and recovery have not been verified in a vehicle.
 
-**For a first installation, download both ZIPs from [v0.8.4](https://github.com/jza80aaa/supra-live/releases/tag/v0.8.4).** Extract only `SupraLive-Installer-v0.4.8-Windows-x64.zip`. Start the installer and select `Supra-Live-v0.8.4-QNX.zip` while it is still zipped.
+**For a first installation, download both ZIPs from [v0.8.5](https://github.com/jza80aaa/supra-live/releases/tag/v0.8.5).** Extract only `SupraLive-Installer-v0.4.11-Windows-x64.zip`. Start the installer and select `Supra-Live-v0.8.5-QNX.zip` while it is still zipped.
 
 See the [connection options, third-party SSH tools and installation steps](docs/guide.en.md). Existing installations with USB update support can update from SETTINGS in Supra Live. Do not use the factory updater.
 
@@ -47,13 +53,13 @@ Use **DRIVE → DRIVE MENU → 警告設定** to set yellow and red thresholds f
 
 ## Release files and source availability
 
-Choose the appropriate attachment for v0.8.4 on [GitHub Releases](https://github.com/jza80aaa/supra-live/releases).
+Choose the appropriate attachment for v0.8.5 on [GitHub Releases](https://github.com/jza80aaa/supra-live/releases).
 
 | Category | Contents |
 | --- | --- |
-| App | PC package `Supra-Live-v0.8.4-QNX.zip` and USB update `SupraLive-v0.8.4.update` |
-| Windows x64 | `SupraLive-Installer-v0.4.8-Windows-x64.zip` · Installer source `SupraLive-Installer-v0.4.8-source.zip` |
-| Public source | [MOST and QNX startup sources](src/README.md) and `SupraLive-v0.8.4-source.zip` with modified files and the MPL text |
+| App | PC package `Supra-Live-v0.8.5-QNX.zip` and USB update `SupraLive-v0.8.5.update` |
+| Windows x64 | `SupraLive-Installer-v0.4.11-Windows-x64.zip` · Installer source `SupraLive-Installer-v0.4.11-source.zip` |
+| Public source | [MOST and QNX startup sources](src/README.md) and `SupraLive-v0.8.5-source.zip` with modified files and the MPL text |
 | Documentation | [Notices](THIRD-PARTY-NOTICES.md), `THIRD-PARTY-NOTICES.txt`, `SHA256SUMS`, and bilingual instructions |
 | Private | Original rendering and audio code outside disclosure requirements, internal development history, private keys, credentials, personal settings, and vehicle logs |
 

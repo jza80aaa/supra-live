@@ -2,6 +2,14 @@
 
 [日本語](CHANGELOG.md) · **English** · [Project overview](README.en.md)
 
+## v0.8.5 · Dial navigation
+
+- Select and confirm with the factory dial through MOST. Open DRIVE MENU with PUSH and reach USB update or EXIT without needing BACK or OPTION.
+- The app retains the factory Vehicle Information entry. No separate launcher is required. The test builds' bottom shortcut strip and input counters are absent.
+- Touch is unsupported. Tilt, BACK and OPTION can still trigger the factory interface.
+- The [corresponding source](src/README.md) includes the controller mapping and key definitions. Original display and audio code remains private.
+- PC simulations covered navigation and USB lists with 0–32 files. In-car testing uses build R13. Compatibility with other setups and in-car recovery remain unverified.
+
 ## v0.8.4 (initial release)
 
 Supra Live is an unofficial fan app offered free of charge in Japan. It is not a Toyota Motor Corporation product and is not endorsed, approved or sponsored by Toyota Motor Corporation.

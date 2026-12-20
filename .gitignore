@@ -86,3 +86,8 @@
 !/src/nbt-toolchain/README.md
 !/src/nbt-toolchain/qnx/crt/crt1.S
 !/images/installer.png
+!/images/graph.png
+!/images/live.png
+!/images/settings.png
+!/src/idrive/src/physical.hpp
+!/src/idrive/src/rotary.hpp

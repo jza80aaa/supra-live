@@ -1,4 +1,4 @@
-# Supra Live v0.8.4｜初期インストール・USB更新
+# Supra Live v0.8.5｜初期インストール・USB更新
 
 **日本語** · [English](guide.en.md) · [概要](../README.md)
 
@@ -7,6 +7,10 @@
 **初回はWindows PCから導入します。** USB用の `.update` は、すでにSupra LiveのUSB更新機能を使える車載機用です。純正のシステム更新画面では使用しません。
 
 > 対象は QNX ARM・1280×480 の開発試験環境です。NBTevo_T22181I はインストーラーで試験導入扱いです。純正画面が起動しなくなるおそれがあり、実車での互換性、導入、復旧は未検証です。停車中に操作し、安定した電源とPCから元の状態へ戻す手段を確保できない場合は中止してください。[免責事項](../LICENSES/DISCLAIMER.md)
+
+## v0.8.4 から更新する場合
+
+SETTINGS → USB から更新 を開ける場合は第3節のUSB手順を使います。旧版で選択できない場合はWindowsインストーラーと v0.8.5 の車載用ZIPを使用します。下記の接続準備と第2節の手順に沿って、既存の Supra Live（#243）に対するバージョンアップであることと、新旧の版を確認してください。対象や操作が異なる場合は中止し、PCのバックアップを保管してください。事前のアンインストールは不要です。
 
 ## 接続の準備
 
@@ -34,31 +38,33 @@
 
 ## 1. ファイルを選ぶ
 
-**初回導入には [v0.8.4 のリリースページ](https://github.com/jza80aaa/supra-live/releases/tag/v0.8.4) から2つのZIPをダウンロードします。** `SupraLive-Installer-v0.4.8-Windows-x64.zip` だけを展開し、起動したインストーラーで `Supra-Live-v0.8.4-QNX.zip` を展開せずに選択します。
+**初回導入には [v0.8.5 のリリースページ](https://github.com/jza80aaa/supra-live/releases/tag/v0.8.5) から2つのZIPをダウンロードします。** `SupraLive-Installer-v0.4.11-Windows-x64.zip` だけを展開し、起動したインストーラーで `Supra-Live-v0.8.5-QNX.zip` を展開せずに選択します。
 
 | 用途 | 必要なファイル |
 | --- | --- |
-| 初回導入 | `SupraLive-Installer-v0.4.8-Windows-x64.zip` と `Supra-Live-v0.8.4-QNX.zip` |
-| USB更新 | `SupraLive-v0.8.4.update` |
+| 初回導入 | `SupraLive-Installer-v0.4.11-Windows-x64.zip` と `Supra-Live-v0.8.5-QNX.zip` |
+| USB更新 | `SupraLive-v0.8.5.update` |
 | 照合 | 同じリリースの `SHA256SUMS` と各ファイルのSHA-256を照合 |
 
 配布元を確認し、Windowsのダウンロード先で使うファイルのSHA-256を照合します。値が違う場合は作業を止めます。
 
 ~~~powershell
-Get-FileHash -Algorithm SHA256 -LiteralPath .\SupraLive-Installer-v0.4.8-Windows-x64.zip
-Get-FileHash -Algorithm SHA256 -LiteralPath .\Supra-Live-v0.8.4-QNX.zip
-Get-FileHash -Algorithm SHA256 -LiteralPath .\SupraLive-v0.8.4.update
+Get-FileHash -Algorithm SHA256 -LiteralPath .\SupraLive-Installer-v0.4.11-Windows-x64.zip
+Get-FileHash -Algorithm SHA256 -LiteralPath .\Supra-Live-v0.8.5-QNX.zip
+Get-FileHash -Algorithm SHA256 -LiteralPath .\SupraLive-v0.8.5.update
 ~~~
+
+共通インストーラーは Supra Live（#243）と DID Check（#244）に対応します。今回は Supra Live の車載用ZIPだけを選択してください。DID Check 本体は同梱していません。
 
 ## 2. 初回インストール
 
 Windows x64 と .NET Framework 4.8 を使用します。Windows用EXEにはコード署名がありません。インストーラー内の「署名確認済」は車載アプリの検証結果です。配布元や照合値を確認できない場合は中止してください。
 
-![アプリ未選択のインストーラー v0.4.8](../images/installer.png)
+![アプリ未選択のインストーラー v0.4.11](../images/installer.png)
 
 1. **環境を確認**　車載機を純正ホームに戻し、停車中に接続と電源が安定していることを確認します。車載機を再起動した場合は、SSHが引き続き利用できるか確認します。
 2. **インストーラーだけを展開**　単体版のZIPを「すべて展開」し、`SupraLive-Installer.exe` を起動します。DLLとlicensesフォルダーを同じ場所に保ちます。アプリのQNX ZIPは展開しません。
-3. **アプリを選ぶ**　「アプリを選ぶ」またはドラッグ＆ドロップでQNX ZIPを指定します。表示が「Supra Live v0.8.4-r11 署名確認済」、`ID6FullSupraLive`、登録番号 `#243` であることを確認します。「PC だけで動作確認」で接続前に確認できます。
+3. **アプリを選ぶ**　「アプリを選ぶ」またはドラッグ＆ドロップでQNX ZIPを指定します。表示が「Supra Live v0.8.5-r13 署名確認済」、`ID6FullSupraLive`、登録番号 `#243` であることを確認します。「PC だけで動作確認」で接続前に確認できます。
 4. **接続を確認**　自分の接続情報を入力し「接続して導入・更新」を選択します。初回はホスト鍵を信頼できる記録と照合してください。照合できない場合や、署名・接続先・権限・互換性・容量のいずれかの確認に失敗した場合は中止します。
 5. **変更内容を確認**　未導入の対象なら「新規インストール」と4ファイルの追加が表示されます。更新や別の内容が表示されたら中止してください。試験導入の警告を確認し、復旧可能な場合だけ実行します。インストーラーが変更前にPCへアプリ単位のバックアップを作成して読み戻します。車載機全体のバックアップではありません。
 6. **完了を確認**　「車載ファイルの最終照合完了」「新規インストール 完了」を確認し、バックアップを保管してください。自動再起動はありません。対象機の手順に沿って純正画面へ戻り、車両情報メニューに Supra Live が表示されるか確認します。表示されない場合、再適用を繰り返さず、ログを保管してください。
@@ -66,10 +72,12 @@ Windows x64 と .NET Framework 4.8 を使用します。Windows用EXEにはコ�
 ## 3. 導入済みの場合のUSB更新
 
 1. USBメモリのルートに対象の `.update` を1つだけ置き、アプリの SETTINGS → USB から更新 を開きます。
-2. 対象ファイルを選んでPUSHし、検証後に現在の版と更新対象を確認します。v0.8.4 の内部ビルドは R11 です。同一ビルドと旧版は通常の更新では拒否されます。
+2. 対象ファイルを選んでPUSHし、検証後に現在の版と更新対象を確認します。v0.8.5 の内部ビルドは R13 です。同一ビルドと旧版は通常の更新では拒否されます。
 3. 内容が正しければ30秒以内に再度PUSHします。確認中にダイヤルを回すと取り消せます。書き込み中は電源を切らず、USBメモリを抜かないでください。
 4. 完了後、停車状態で版番号、受信状況、音声、純正画面への復帰を確認します。直前のバックアップが有効でアプリを操作できる場合は、SETTINGS → 前のバージョンに戻す から復元できます。初回PC導入前の状態に戻すにはPC側のバックアップが必要です。
 
 ## 4. 起動したら
+
+純正「車両情報」→ Supra Live で起動します。回転で選択、PUSHで決定します。DRIVE表示中のPUSHでメニューが開きます。終了は上部のEXITを使います。タッチは対象外です。BACK・OPTION・倒し込みは純正画面に作用する場合があります。
 
 DRIVE で表示を選び、LIVE DATA で受信状況を確認します。未取得を表す横線はゼロではありません。USBログには接続情報が含まれる場合があります。公開前に内容を確認してください。表示値や警告は参考情報です。車両本来の警告を優先してください。

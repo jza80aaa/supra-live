@@ -1,4 +1,4 @@
-# Supra Live v0.8.4 · 権利表示 / Notices
+# Supra Live v0.8.5 · 権利表示 / Notices
 
 Supra Live は日本国内向けに無償で提供する非公式のファンアプリです。トヨタ自動車株式会社の公式製品ではなく、同社の公認・承認・協賛を受けていません。
 
@@ -21,8 +21,14 @@ Notices for the standard QNX ARM edition. Each component has its own terms. Hist
 
 Artwork, audio, and trademarks are separate from the code licenses. No blanket permission for reuse of these assets is implied.
 
-## Windows版 iDrive Installer v0.4.8 / Windows installer
+## ダイヤル入力 / Dial input
 
-[GitHub Releases](https://github.com/jza80aaa/supra-live/releases/tag/v0.8.4) の `SupraLive-Installer-v0.4.8-source.zip` に C# 19件、ファイル操作用のCソース、QNX起動コード、ビルド手順、MPL-2.0本文を収録しています。Windows実行用ZIPにはID6 AppsのMIT通知、libssh2・zlibの条件と免責事項が含まれます。
+MOSTのコントローラー通知の解釈に NBTFoundry/manager の controller_feed.cpp と ccs.cpp を参考にした実装を含みます。[対応するソース](src/README.md) と [変更・由来の記録](src/idrive/vendor/most/NOTICE.txt) を収録しています。App Manager のインストールは不要です。
 
-The installer source archive `SupraLive-Installer-v0.4.8-source.zip` includes the 19 C# files, C helper, QNX startup source, build instructions, and MPL-2.0 text. The Windows package includes the ID6 Apps, libssh2 and zlib license notices.
+The controller status mapping adapts [NBTFoundry/manager](https://github.com/NBTFoundry/manager/tree/7dfa4c8e9fca2f3275bf7f27f15bab9d4e3cbc34) under MPL-2.0. See [source and changes](src/README.md). App Manager is not required.
+
+## Windows版 iDrive Installer v0.4.11 / Windows installer
+
+[GitHub Releases](https://github.com/jza80aaa/supra-live/releases/tag/v0.8.5) の `SupraLive-Installer-v0.4.11-source.zip` に C# 19件、ファイル操作用のCソース、QNX起動コード、ビルド手順、MPL-2.0本文を収録しています。Windows実行用ZIPにはID6 AppsのMIT通知、libssh2・zlibの条件と免責事項が含まれます。
+
+The installer source archive `SupraLive-Installer-v0.4.11-source.zip` includes the 19 C# files, C helper, QNX startup source, build instructions, and MPL-2.0 text. The Windows package includes the ID6 Apps, libssh2 and zlib license notices.

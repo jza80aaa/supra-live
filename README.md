@@ -1,10 +1,10 @@
-# Supra Live v0.8.4
+# Supra Live v0.8.5
 
 **日本語** · [English](README.en.md) · [初期インストール](docs/guide.md) · [画面遷移図](docs/navigation.md) · [リリース履歴](CHANGELOG.md)
 
 > Supra Live は日本国内向けに無償で提供する非公式のファンアプリです。トヨタ自動車株式会社の公式製品ではなく、同社の公認・承認・協賛を受けていません。
 
-スープラのセンターディスプレイに、エンジン回転数、ブースト圧、油温などの車両データを表示するアプリです。v0.8.4 は QNX ARM 向け標準版の初回リリースです。
+スープラのセンターディスプレイに、エンジン回転数、ブースト圧、油温などの車両データを表示するアプリです。v0.8.5 では、純正ダイヤルの回転とPUSHで画面の選択・決定・戻る・終了を操作できます。
 
 ![SUPRA / LIVE の起動画面](images/startup.png)
 
@@ -12,13 +12,19 @@
 
 ![大型2連メーター](images/twin.png)
 
-*画面はPC上の模擬表示です。通信状態と数値は実車での計測結果ではありません。画面左上の R11 は内部ビルド番号です。*
+*画面はPC上の模擬表示です。通信状態と数値は実車での計測結果ではありません。画面左上の R13 は内部ビルド番号です。*
+
+## ダイヤルでの操作
+
+純正の「車両情報」から Supra Live を起動します。回して項目を選び、ダイヤルを押して（PUSH）決定します。DRIVE のメーター表示中に PUSH すると DRIVE MENU が開きます。メインの一覧の先頭で左へ回すと上部タブに戻ります。下層では「戻る」を選んで PUSH、終了するときは上部の EXIT を選んで PUSH します。
+
+タッチ操作はサポート対象外です。倒し込みや BACK・OPTION は純正画面にも作用することがあります。旧版でUSB更新画面を開けない場合は、PCから車載用ZIPで更新してください。
 
 ## 導入方法
 
 > **初回導入の前に、車載機側のSSHを別途有効にしてください。** iDrive Installer にSSHの有効化機能はありません。PCとの接続には、OBD-II端子用の有線ENETケーブルまたはWindows PCから通信できるWi-Fi ENET対応OBDアダプターを使います。実車での導入・復旧は未検証です。
 
-**初回導入には [v0.8.4 のリリースページ](https://github.com/jza80aaa/supra-live/releases/tag/v0.8.4) から2つのZIPをダウンロードします。** `SupraLive-Installer-v0.4.8-Windows-x64.zip` だけを展開し、起動したインストーラーで `Supra-Live-v0.8.4-QNX.zip` を展開せずに選択します。
+**初回導入には [v0.8.5 のリリースページ](https://github.com/jza80aaa/supra-live/releases/tag/v0.8.5) から2つのZIPをダウンロードします。** `SupraLive-Installer-v0.4.11-Windows-x64.zip` だけを展開し、起動したインストーラーで `Supra-Live-v0.8.5-QNX.zip` を展開せずに選択します。
 
 [接続機器の選び方、SSH用の外部ソフト候補、導入手順](docs/guide.md) をご確認ください。既存のSupra LiveにUSB更新機能がある場合は、アプリの SETTINGS から更新できます。純正システムの更新機能は使いません。
 
@@ -47,13 +53,13 @@ MOST経由の診断は表示に必要な値を読み取ります。ECUの設定�
 
 ## 配布ファイルと公開範囲
 
-[GitHub Releases](https://github.com/jza80aaa/supra-live/releases) の v0.8.4 で、用途に合う添付ファイルを選択してください。
+[GitHub Releases](https://github.com/jza80aaa/supra-live/releases) の v0.8.5 で、用途に合う添付ファイルを選択してください。
 
 | 区分 | 内容 |
 | --- | --- |
-| アプリ | PC用 `Supra-Live-v0.8.4-QNX.zip` とUSB用 `SupraLive-v0.8.4.update` |
-| Windows x64 | `SupraLive-Installer-v0.4.8-Windows-x64.zip` と対応ソース `SupraLive-Installer-v0.4.8-source.zip` |
-| 公開ソース | [MOST関連の実装とQNX起動コード](src/README.md) と `SupraLive-v0.8.4-source.zip`。対象ファイルの変更を含むソースとMPL本文 |
+| アプリ | PC用 `Supra-Live-v0.8.5-QNX.zip` とUSB用 `SupraLive-v0.8.5.update` |
+| Windows x64 | `SupraLive-Installer-v0.4.11-Windows-x64.zip` と対応ソース `SupraLive-Installer-v0.4.11-source.zip` |
+| 公開ソース | [MOST関連の実装とQNX起動コード](src/README.md) と `SupraLive-v0.8.5-source.zip`。対象ファイルの変更を含むソースとMPL本文 |
 | 配布資料 | [権利表示](THIRD-PARTY-NOTICES.md)、`THIRD-PARTY-NOTICES.txt`、照合用 `SHA256SUMS`、日英の操作説明 |
 | 非公開 | 提供対象外の独自描画・音声処理などの実装、内部の開発履歴、秘密鍵、認証情報、個人設定、実車ログ |
 

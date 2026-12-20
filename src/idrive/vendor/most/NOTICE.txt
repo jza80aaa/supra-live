@@ -10,3 +10,9 @@ and the existing local log.h). The R9 generic service, controller, glue,
 subscription and wire layers are no longer compiled or shipped here.
 The read-only adapter in idrive/src/most_diagnostic.cpp and most_frames.hpp
 uses the R9 protocol contracts, with MPL-2.0 notices retained.
+
+0.8.5 R12 native: idrive/src/rotary.hpp adapts the controller status mapping from
+NBTFoundry/manager src/most/controller_feed.cpp and src/most/ccs.cpp, MPL-2.0.
+https://github.com/NBTFoundry/manager/tree/7dfa4c8e9fca2f3275bf7f27f15bab9d4e3cbc34
+No Manager service, SDK reader, system shim or boot change. Source-level
+attribution is retained for the native input adapter. See LICENSES/MPL-2.0.txt.

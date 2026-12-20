@@ -1,8 +1,8 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 2589" width="1080" height="2589" font-family="Segoe UI, Yu Gothic UI, Meiryo, sans-serif"><title>Supra Live v0.8.4 · 画面遷移図</title><rect width="1080" height="2589" fill="#eef2f7"/><rect width="1080" height="100" fill="#111e31"/><rect width="10" height="100" fill="#ec2445"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 2589" width="1080" height="2589" font-family="Segoe UI, Yu Gothic UI, Meiryo, sans-serif"><title>Supra Live v0.8.5 · 画面遷移図</title><rect width="1080" height="2589" fill="#eef2f7"/><rect width="1080" height="100" fill="#111e31"/><rect width="10" height="100" fill="#ec2445"/>
 <text x="37" y="62" font-size="34" fill="#ffffff" font-weight="800" text-anchor="start">SUPRA LIVE</text>
-<text x="316" y="62" font-size="24" fill="#aac6db" font-weight="500" text-anchor="start">v0.8.4</text>
+<text x="316" y="62" font-size="24" fill="#aac6db" font-weight="500" text-anchor="start">v0.8.5</text>
 <text x="1042" y="62" font-size="29" fill="#ffffff" font-weight="700" text-anchor="end">画面遷移図</text>
-<rect x="22" y="119" width="1036" height="391" rx="13" fill="white"/>
+<rect x="22" y="119" width="1036" height="460" rx="13" fill="white"/>
 <text x="48" y="160" font-size="22" fill="#115785" font-weight="800" text-anchor="start">01</text>
 <text x="102" y="160" font-size="24" fill="#192739" font-weight="700" text-anchor="start">起動と終了</text>
 <rect x="45" y="179" width="300" height="55" rx="7" fill="#115785"/>
@@ -22,65 +22,65 @@
 <rect x="733" y="248" width="300" height="55" rx="7" fill="#e7f4f4"/>
 <text x="883" y="282" font-size="19" fill="#152b3e" font-weight="600" text-anchor="middle">選択した画面</text>
 <rect x="45" y="317" width="300" height="55" rx="7" fill="#115785"/>
-<text x="195" y="351" font-size="19" fill="white" font-weight="600" text-anchor="middle">上部の EXIT</text>
+<text x="195" y="351" font-size="19" fill="white" font-weight="600" text-anchor="middle">一覧の先頭</text>
 <path d="M354 344h24m-8 -8l8 8 -8 8" stroke="#637d91" stroke-width="2.6" fill="none"/>
 <rect x="389" y="317" width="300" height="55" rx="7" fill="#f3f6fa"/>
-<text x="539" y="351" font-size="19" fill="#152b3e" font-weight="600" text-anchor="middle">タップまたは PUSH</text>
+<text x="539" y="351" font-size="19" fill="#152b3e" font-weight="600" text-anchor="middle">左に1目盛り回す</text>
 <path d="M698 344h24m-8 -8l8 8 -8 8" stroke="#637d91" stroke-width="2.6" fill="none"/>
 <rect x="733" y="317" width="300" height="55" rx="7" fill="#e7f4f4"/>
-<text x="883" y="351" font-size="19" fill="#152b3e" font-weight="600" text-anchor="middle">アプリを終了</text>
+<text x="883" y="351" font-size="19" fill="#152b3e" font-weight="600" text-anchor="middle">上部タブへ</text>
 <rect x="45" y="386" width="300" height="55" rx="7" fill="#115785"/>
-<text x="195" y="420" font-size="19" fill="white" font-weight="600" text-anchor="middle">上部選択中の基本画面</text>
+<text x="195" y="420" font-size="19" fill="white" font-weight="600" text-anchor="middle">下層の先頭</text>
 <path d="M354 413h24m-8 -8l8 8 -8 8" stroke="#637d91" stroke-width="2.6" fill="none"/>
 <rect x="389" y="386" width="300" height="55" rx="7" fill="#f3f6fa"/>
-<text x="539" y="420" font-size="19" fill="#152b3e" font-weight="600" text-anchor="middle">割当済み BACK ※</text>
+<text x="539" y="420" font-size="19" fill="#152b3e" font-weight="600" text-anchor="middle">左へ → 戻る → PUSH</text>
 <path d="M698 413h24m-8 -8l8 8 -8 8" stroke="#637d91" stroke-width="2.6" fill="none"/>
 <rect x="733" y="386" width="300" height="55" rx="7" fill="#e7f4f4"/>
-<text x="883" y="420" font-size="19" fill="#152b3e" font-weight="600" text-anchor="middle">アプリを終了</text>
-<text x="48" y="489" font-size="17" fill="#435870" font-weight="500" text-anchor="start">※ ボタン入力を受信し、追加表示が閉じている場合。画面内の「戻る」とは動作が異なります。</text>
-<rect x="22" y="528" width="1036" height="460" rx="13" fill="white"/>
-<text x="48" y="569" font-size="22" fill="#115785" font-weight="800" text-anchor="start">02</text>
-<text x="102" y="569" font-size="24" fill="#192739" font-weight="700" text-anchor="start">DRIVE　表示を変える</text>
-<rect x="45" y="588" width="300" height="55" rx="7" fill="#115785"/>
-<text x="195" y="622" font-size="19" fill="white" font-weight="600" text-anchor="middle">通常表示の DRIVE</text>
-<path d="M354 615h24m-8 -8l8 8 -8 8" stroke="#637d91" stroke-width="2.6" fill="none"/>
-<rect x="389" y="588" width="300" height="55" rx="7" fill="#f3f6fa"/>
-<text x="539" y="622" font-size="19" fill="#152b3e" font-weight="600" text-anchor="middle">PUSH または再タップ</text>
-<path d="M698 615h24m-8 -8l8 8 -8 8" stroke="#637d91" stroke-width="2.6" fill="none"/>
-<rect x="733" y="588" width="300" height="55" rx="7" fill="#e7f4f4"/>
-<text x="883" y="622" font-size="19" fill="#152b3e" font-weight="600" text-anchor="middle">DRIVE MENU</text>
+<text x="883" y="420" font-size="19" fill="#152b3e" font-weight="600" text-anchor="middle">前の画面へ</text>
+<rect x="45" y="455" width="300" height="55" rx="7" fill="#115785"/>
+<text x="195" y="489" font-size="19" fill="white" font-weight="600" text-anchor="middle">上部の EXIT</text>
+<path d="M354 482h24m-8 -8l8 8 -8 8" stroke="#637d91" stroke-width="2.6" fill="none"/>
+<rect x="389" y="455" width="300" height="55" rx="7" fill="#f3f6fa"/>
+<text x="539" y="489" font-size="19" fill="#152b3e" font-weight="600" text-anchor="middle">PUSH</text>
+<path d="M698 482h24m-8 -8l8 8 -8 8" stroke="#637d91" stroke-width="2.6" fill="none"/>
+<rect x="733" y="455" width="300" height="55" rx="7" fill="#e7f4f4"/>
+<text x="883" y="489" font-size="19" fill="#152b3e" font-weight="600" text-anchor="middle">アプリを終了</text>
+<text x="48" y="558" font-size="17" fill="#435870" font-weight="500" text-anchor="start">タッチは対象外です。BACK、OPTION、倒し込みで純正画面が反応することがあります。</text>
+<rect x="22" y="597" width="1036" height="391" rx="13" fill="white"/>
+<text x="48" y="638" font-size="22" fill="#115785" font-weight="800" text-anchor="start">02</text>
+<text x="102" y="638" font-size="24" fill="#192739" font-weight="700" text-anchor="start">DRIVE　表示を変える</text>
 <rect x="45" y="657" width="300" height="55" rx="7" fill="#115785"/>
-<text x="195" y="691" font-size="19" fill="white" font-weight="600" text-anchor="middle">通常表示の DRIVE</text>
+<text x="195" y="691" font-size="19" fill="white" font-weight="600" text-anchor="middle">別の画面から DRIVE</text>
 <path d="M354 684h24m-8 -8l8 8 -8 8" stroke="#637d91" stroke-width="2.6" fill="none"/>
 <rect x="389" y="657" width="300" height="55" rx="7" fill="#f3f6fa"/>
-<text x="539" y="691" font-size="19" fill="#152b3e" font-weight="600" text-anchor="middle">割当済み OPTION</text>
+<text x="539" y="691" font-size="19" fill="#152b3e" font-weight="600" text-anchor="middle">PUSH</text>
 <path d="M698 684h24m-8 -8l8 8 -8 8" stroke="#637d91" stroke-width="2.6" fill="none"/>
 <rect x="733" y="657" width="300" height="55" rx="7" fill="#e7f4f4"/>
-<text x="883" y="691" font-size="19" fill="#152b3e" font-weight="600" text-anchor="middle">メニュー開閉</text>
+<text x="883" y="691" font-size="19" fill="#152b3e" font-weight="600" text-anchor="middle">メーターに戻る</text>
 <rect x="45" y="726" width="300" height="55" rx="7" fill="#115785"/>
-<text x="195" y="760" font-size="19" fill="white" font-weight="600" text-anchor="middle">レイアウト変更</text>
+<text x="195" y="760" font-size="19" fill="white" font-weight="600" text-anchor="middle">通常表示の DRIVE</text>
 <path d="M354 753h24m-8 -8l8 8 -8 8" stroke="#637d91" stroke-width="2.6" fill="none"/>
 <rect x="389" y="726" width="300" height="55" rx="7" fill="#f3f6fa"/>
-<text x="539" y="760" font-size="19" fill="#152b3e" font-weight="600" text-anchor="middle">A・B・C から選択</text>
+<text x="539" y="760" font-size="19" fill="#152b3e" font-weight="600" text-anchor="middle">PUSH</text>
 <path d="M698 753h24m-8 -8l8 8 -8 8" stroke="#637d91" stroke-width="2.6" fill="none"/>
 <rect x="733" y="726" width="300" height="55" rx="7" fill="#e7f4f4"/>
-<text x="883" y="760" font-size="19" fill="#152b3e" font-weight="600" text-anchor="middle">DRIVE MENU に戻る</text>
+<text x="883" y="760" font-size="19" fill="#152b3e" font-weight="600" text-anchor="middle">DRIVE MENU</text>
 <rect x="45" y="795" width="300" height="55" rx="7" fill="#115785"/>
-<text x="195" y="829" font-size="19" fill="white" font-weight="600" text-anchor="middle">メーター項目変更</text>
+<text x="195" y="829" font-size="19" fill="white" font-weight="600" text-anchor="middle">レイアウト変更</text>
 <path d="M354 822h24m-8 -8l8 8 -8 8" stroke="#637d91" stroke-width="2.6" fill="none"/>
 <rect x="389" y="795" width="300" height="55" rx="7" fill="#f3f6fa"/>
-<text x="539" y="829" font-size="19" fill="#152b3e" font-weight="600" text-anchor="middle">枠を選択 → 項目選択</text>
+<text x="539" y="829" font-size="19" fill="#152b3e" font-weight="600" text-anchor="middle">A・B・C から選択</text>
 <path d="M698 822h24m-8 -8l8 8 -8 8" stroke="#637d91" stroke-width="2.6" fill="none"/>
 <rect x="733" y="795" width="300" height="55" rx="7" fill="#e7f4f4"/>
-<text x="883" y="829" font-size="19" fill="#152b3e" font-weight="600" text-anchor="middle">枠選択に戻る</text>
+<text x="883" y="829" font-size="19" fill="#152b3e" font-weight="600" text-anchor="middle">DRIVE MENU に戻る</text>
 <rect x="45" y="864" width="300" height="55" rx="7" fill="#115785"/>
-<text x="195" y="898" font-size="19" fill="white" font-weight="600" text-anchor="middle">メーターを直接タップ</text>
+<text x="195" y="898" font-size="19" fill="white" font-weight="600" text-anchor="middle">メーター項目変更</text>
 <path d="M354 891h24m-8 -8l8 8 -8 8" stroke="#637d91" stroke-width="2.6" fill="none"/>
 <rect x="389" y="864" width="300" height="55" rx="7" fill="#f3f6fa"/>
-<text x="539" y="898" font-size="19" fill="#152b3e" font-weight="600" text-anchor="middle">項目を選択／取消</text>
+<text x="539" y="898" font-size="19" fill="#152b3e" font-weight="600" text-anchor="middle">枠を選択 → 項目選択</text>
 <path d="M698 891h24m-8 -8l8 8 -8 8" stroke="#637d91" stroke-width="2.6" fill="none"/>
 <rect x="733" y="864" width="300" height="55" rx="7" fill="#e7f4f4"/>
-<text x="883" y="898" font-size="19" fill="#152b3e" font-weight="600" text-anchor="middle">通常表示に戻る</text>
+<text x="883" y="898" font-size="19" fill="#152b3e" font-weight="600" text-anchor="middle">枠選択に戻る</text>
 <text x="48" y="967" font-size="17" fill="#435870" font-weight="500" text-anchor="start">メニューの「閉じる」で通常表示へ。枠選択の「1つ戻す」は直前の項目変更を取り消します。</text>
 <rect x="22" y="1006" width="1036" height="322" rx="13" fill="white"/>
 <text x="48" y="1047" font-size="22" fill="#b03243" font-weight="800" text-anchor="start">03</text>
@@ -210,7 +210,7 @@
 <rect x="733" y="2362" width="300" height="55" rx="7" fill="#e7f4f4"/>
 <text x="883" y="2396" font-size="19" fill="#152b3e" font-weight="600" text-anchor="middle">結果を画面で確認</text>
 <rect x="45" y="2431" width="300" height="55" rx="7" fill="#115785"/>
-<text x="195" y="2465" font-size="19" fill="white" font-weight="600" text-anchor="middle">上段の3つのボタン</text>
+<text x="195" y="2465" font-size="19" fill="white" font-weight="600" text-anchor="middle">末尾の3項目</text>
 <path d="M354 2458h24m-8 -8l8 8 -8 8" stroke="#637d91" stroke-width="2.6" fill="none"/>
 <rect x="389" y="2431" width="300" height="55" rx="7" fill="#f3f6fa"/>
 <text x="539" y="2465" font-size="19" fill="#152b3e" font-weight="600" text-anchor="middle">CDS・HUD / METER・INPUT</text>
