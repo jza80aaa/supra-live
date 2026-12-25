@@ -1,0 +1,47 @@
+name: Mac installer beta
+on:
+  push:
+    branches: [mac-installer-preview]
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  build:
+    strategy:
+      fail-fast: false
+      matrix:
+        runner: [macos-15, macos-15-intel]
+    runs-on: ${{ matrix.runner }}
+    timeout-minutes: 20
+    defaults:
+      run:
+        working-directory: macos
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-dotnet@v5
+        with:
+          dotnet-version: '10.0.x'
+      - name: Check published Supra Live test input
+        run: |
+          curl --proto '=https' --proto-redir '=https' -fsSL --retry 2 -o live.zip https://github.com/jza80aaa/supra-live/releases/download/v0.8.6/Supra-Live-v0.8.6-QNX.zip
+          echo "c5e5acd6ba47f98b8e582c23d2dac06e390f8ffad2d750dd96eaec387eec7363  live.zip" | shasum -a 256 -c -
+          curl --proto '=https' --proto-redir '=https' -fsSL --retry 2 -o installer.zip https://github.com/jza80aaa/supra-live/releases/download/v0.8.6/SupraLive-Installer-v0.4.14-Windows-x64.zip
+      - name: Build and test locally on the runner
+        env:
+          HOMEBREW_NO_AUTO_UPDATE: '1'
+        run: |
+          brew list --versions libssh2 >/dev/null || brew install libssh2
+          python3 -m venv "$RUNNER_TEMP/ci-env"
+          source "$RUNNER_TEMP/ci-env/bin/activate"
+          python3 -m pip install 'paramiko>=3.5,<6'
+          python3 build.py installer.zip live.zip
+      - uses: actions/upload-artifact@v7
+        with:
+          name: installer-${{ matrix.runner }}
+          if-no-files-found: error
+          retention-days: 7
+          path: |
+            macos/out/*/*.zip
+            macos/out/*/*.sha256
