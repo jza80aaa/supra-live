@@ -1,4 +1,4 @@
-# Supra Live v0.8.5 | First installation and USB updates
+# Supra Live v0.8.6 | First installation and USB updates
 
 [日本語](guide.md) · **English** · [Overview](../README.en.md)
 
@@ -8,13 +8,9 @@
 
 > This build targets a QNX ARM development environment at 1280×480. The installer treats NBTevo_T22181I as experimental. The factory interface may fail to start. Compatibility, installation, and recovery have not been verified in a vehicle. Work only while parked. Stop unless stable power and a known PC recovery method are available. [Disclaimer](../LICENSES/DISCLAIMER.md)
 
-## Upgrading from v0.8.4
-
-If you can open SETTINGS → USB から更新, use the USB instructions below. If the old menu does not respond, use the Windows installer with the v0.8.5 QNX ZIP. Follow the connection and verification steps below. Expect an update for the existing Supra Live entry #243 and check the installed and target versions before confirming. Stop on an unexpected target or operation. Keep the PC backup. Uninstalling first is unnecessary.
-
 ## Preparing the connection
 
-**Enable SSH on the vehicle’s head unit separately before using iDrive Installer.** Its SSH 接続 button connects to an existing SSH service. It cannot enable SSH or change the head unit’s SSH settings. Use only a vehicle you own or have permission to manage. You need authorized credentials and write access to the destination folder.
+**Enable SSH on the vehicle’s head unit separately before using iDrive Installer.** Install connects to an existing SSH service. It cannot enable SSH or change the head unit’s SSH settings. Use only a vehicle you own or have permission to manage. You need authorized credentials and write access to the destination folder.
 
 ### Choose one connection between the PC and the vehicle
 
@@ -36,48 +32,39 @@ Neither tool is bundled. Their use with Supra Live has not been verified in a ve
 
 **For USB updates from an existing installation**, the connection hardware and SSH setup above are unnecessary.
 
-## 1. Choose the files
+## 1. Choose the update method
 
-**For a first installation, download both ZIPs from [v0.8.5](https://github.com/jza80aaa/supra-live/releases/tag/v0.8.5).** Extract only `SupraLive-Installer-v0.4.11-Windows-x64.zip`. Start the installer and select `Supra-Live-v0.8.5-QNX.zip` while it is still zipped.
+Download the files from [v0.8.6](https://github.com/jza80aaa/supra-live/releases/tag/v0.8.6). Use **one** method.
 
-| Purpose | Files |
+| Situation | Files |
 | --- | --- |
-| First installation | `SupraLive-Installer-v0.4.11-Windows-x64.zip` and `Supra-Live-v0.8.5-QNX.zip` |
-| USB update | `SupraLive-v0.8.5.update` |
-| Verification | `SHA256SUMS` from the same release covers the installer and app files. |
+| First installation or inaccessible menu | `SupraLive-Installer-v0.4.14-Windows-x64.zip` and `Supra-Live-v0.8.6-QNX.zip` |
+| Updating from v0.8.5 in Supra Live | `SupraLive-v0.8.6.update` |
 
-Verify the origin and SHA-256 of each file you use. Run the applicable command in the download directory and stop if the result differs.
+Compare each download with SHA256SUMS using PowerShell. Stop on a mismatch. Source archives are for developers.
 
 ~~~powershell
-Get-FileHash -Algorithm SHA256 -LiteralPath .\SupraLive-Installer-v0.4.11-Windows-x64.zip
-Get-FileHash -Algorithm SHA256 -LiteralPath .\Supra-Live-v0.8.5-QNX.zip
-Get-FileHash -Algorithm SHA256 -LiteralPath .\SupraLive-v0.8.5.update
+Get-FileHash -Algorithm SHA256 -LiteralPath .\Supra-Live-v0.8.6-QNX.zip
 ~~~
 
-This installer supports Supra Live (#243) and DID Check (#244). Select only the Supra Live QNX ZIP for this update. The DID Check app is distributed separately.
+## 2. Windows installation
 
-## 2. First installation
+Windows x64 and .NET Framework 4.8 are required. The EXE is unsigned. The signature shown in the installer applies to the QNX package.
 
-Windows x64 and .NET Framework 4.8 are required. The EXE is not signed with Windows Authenticode. The signature check in the installer applies to the QNX app. Stop if the download origin or checksum cannot be confirmed.
+![Installer with connection details omitted](../images/installer-en.png)
 
-![Installer v0.4.11 with no app selected](../images/installer.png)
+1. Park, return to the factory interface and close both apps. Ensure you have stable power, authorized SSH and a recovery plan. Extract only the Windows ZIP. Keep both DLLs and the licenses directory with SupraLive-Installer.exe.
+2. Choose the language at the top right. Choose the unopened vehicle ZIP. Confirm **Supra Live v0.8.6-r10**, signature verification and **#243**. This installer also recognizes DID Check (#244), distributed separately.
+3. Check the preset address and username for your unit and enter the password. Saving connection details is optional and tied to the Windows user. The screenshot omits connection fields. Check the host key against a trusted record.
+4. Select **Install** for both a first installation and an update. Review the proposed action and target. Cancel if they differ from what you expect. Wait for verification to finish and keep the automatic app backup. The uninstall button removes the selected app.
+5. Version 0.4.14 has **no manual restore button**. An app backup is not a full system image. Check Vehicle Information for Supra Live. If missing, preserve the log and stop.
 
-1. **Check prerequisites.** While parked, return to the factory home screen and confirm stable power and connectivity. If the head unit has restarted, check that SSH is still available.
-2. **Extract only the standalone installer.** Use Extract All, then run `SupraLive-Installer.exe`. Keep the DLLs and licenses folder alongside the EXE. Leave the QNX application ZIP intact.
-3. **Select the app.** Choose アプリを選ぶ or drag the QNX ZIP into the installer. Check for “Supra Live v0.8.5-r13 署名確認済”, `ID6FullSupraLive`, and registration number `#243`. PC だけで動作確認 lets you check locally before connecting.
-4. **Verify the connection.** Enter your own connection details and choose 接続して導入・更新. Compare the host key against a trusted record. Stop if you cannot verify it or any signature, target, permission, compatibility, or storage check fails.
-5. **Review changes.** For a first installation, expect 新規インストール and four additions. Stop if an upgrade or an unexpected change appears. Read the experimental installation warning and proceed only if recovery is possible. The installer creates and reads back an app-level backup on the PC before writing. It is not a full head unit image.
-6. **Verify completion.** Look for 車載ファイルの最終照合完了 and 新規インストール 完了. Keep the backup. The installer does not reboot automatically. Follow the approved procedure for your unit to return to the factory interface and check for Supra Live under vehicle information. If it is absent, retain the log and avoid repeated installations.
+## 3. USB update from v0.8.5
 
-## 3. USB update for an existing installation
-
-1. Put only the intended `.update` at the root of the USB drive. Open SETTINGS → USB から更新 in Supra Live.
-2. Select the file and press PUSH. After verification, check the current and target versions. The internal build of v0.8.5 is R13. Normal updates reject older and identical builds.
-3. Press PUSH again within 30 seconds to confirm, or turn the dial to cancel while awaiting confirmation. Keep power connected and leave the drive inserted while writing.
-4. While parked, check the version, reception, audio, and return to the factory interface. If the app is accessible and a valid previous backup exists, use SETTINGS → 前のバージョンに戻す. Returning to the state before the first PC installation requires the PC backup.
+1. Put only the intended .update file at the USB root. Open SETTINGS → USB から更新 in Supra Live.
+2. Choose v0.8.6 and press PUSH. After verification confirm R10, then press again within 30 seconds. Turn the dial to cancel before writing. Leave power and USB connected until completion.
+3. The same build and older builds are rejected. If a valid backup exists and the app is accessible, use SETTINGS → 前のバージョンに戻す to restore the previous version.
 
 ## 4. First launch
 
-Open Supra Live under Vehicle Information. Turn to select, press to confirm. Press on DRIVE to open the menu. Select EXIT to quit. Touch is unsupported. BACK, OPTION and tilt may activate the factory interface.
-
-Select a layout in DRIVE and check reception in LIVE DATA. A missing value is not zero. USB reports can include connection details. Inspect them before sharing. Readings and alerts are informational. Follow the vehicle’s own warnings.
+Open Vehicle Information → Supra Live. Choose the interface language and check LIVE DATA. Diagnostic reads start automatically using the saved route. Select DID Stop to stop them for this session. Only AUTO can change routes. Check the values, audio and EXIT while parked. USB logs may contain connection information.

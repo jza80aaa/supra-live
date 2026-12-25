@@ -2,6 +2,18 @@
 
 [日本語](CHANGELOG.md) · **English** · [Project overview](README.en.md)
 
+## v0.8.6 · Smoother rendering, expanded 3D views, CHRONO and languages
+
+- Smooth needle motion using elapsed time at standard diagnostic rates. Connect consecutive 100 ms graph samples and preserve gaps in missing data.
+- Reuse DRIVE backgrounds and dial markings, reduce buffer copies and streamline the rendering of CHRONO gears and pistons.
+- Expand SYSTEM’s 3D views with signal-driven illustrations of inline-six piston motion and coolant flow.
+- Choose Japanese, English or German on first launch. Save settings, units, favorite readings and warning thresholds.
+- Add DRIVE D (CHRONO) and peak reset. Confirm a layout to return directly to the gauges.
+- Start diagnosis automatically on the saved route. Only AUTO can fall back to MOST. LIVE DATA now has six controls. The separate DID and CDS lists have been removed.
+- Extend touch targets. Physical touch delivery is unverified. The experimental steering wheel roller switch defaults to off and requires a stationary test.
+- The common Windows installer v0.4.14 supports three languages, optional encrypted connection settings and automatic backups. It has no manual restore button.
+- [Installation](docs/guide.en.md) · [Navigation](docs/navigation.en.md) · [Source scope](src/README.md)
+
 ## v0.8.5 · Dial navigation
 
 - Select and confirm with the factory dial through MOST. Open DRIVE MENU with PUSH and reach USB update or EXIT without needing BACK or OPTION.

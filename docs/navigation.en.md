@@ -6,67 +6,103 @@
 
 ![Six routes for startup, display layouts, alerts, systems, settings, and live data](navigation.en.svg)
 
+
+
 ## 01　Start and exit
 
-Open Supra Live under Vehicle Information. In DRIVE, turn to move between tabs and press PUSH to select one. Returning to DRIVE from another tab shows the gauges. Press again to open DRIVE MENU.
+Choose the language on first launch. Turn to select a tab and press to confirm. Select EXIT to quit.
 
-At the first item in SYSTEM, SETTINGS or LIVE DATA, turn left one step to return to the top bar. In a submenu, turn left from the first item to highlight 戻る and press PUSH. This also works in an empty USB list. Select EXIT in the top bar and press PUSH to quit.
+Action | Selection | Result
+--- | --- | ---
+Vehicle information | Supra Live | First launch language
+First frame | Diagnostics start | Saved route
+Top bar | EXIT → PUSH | Factory interface
 
-Touch is unsupported. Avoid relying on tilt, OPTION or BACK. These can also activate the factory interface.
+![Start and exit · language](../images/language.png)
 
-## 02　DRIVE and layout changes
+## 02　DRIVE · Layout and readings
 
-![DRIVE MENU](../images/drive-menu.png)
+A is the center gauge, B shows synchronized graphs, C has twin gauges and D is CHRONO. Confirm to go directly to the selected layout. Cancel to return to the menu. A–C support favorites and editing.
 
-- In normal DRIVE view, press PUSH to open DRIVE MENU. Choose 閉じる to return to the gauges.
-- レイアウト変更 offers A (center gauge), B (synchronized graphs), and C (twin gauges). Selecting a layout returns to the menu. Reset affects all three layouts.
-- メーター項目変更 lets you select a slot and a reading, then returns to slot selection. 1つ戻す undoes the last change.
+Action | Selection | Result
+--- | --- | ---
+Gauges | PUSH | DRIVE MENU
+Change layout | Confirm A / B / C / D | Selected gauges
+Change reading | Slot → reading | Back to slots
+Reset peaks | PUSH | Clear peaks and history
 
-![DRIVE B · GRAPH](../images/graph.png)
+![DRIVE · Layout and readings · drive-menu](../images/drive-menu.png)
 
-## 03　Warnings
+![DRIVE · Layout and readings · layouts](../images/layouts.png)
 
-Open **DRIVE → DRIVE MENU → 警告設定**. Enable boost, lambda, high-pressure fuel rail, oil temperature, coolant temperature, and intake air temperature individually. All six start disabled. The final row toggles spoken alerts.
+![DRIVE · Layout and readings · center](../images/center.png)
 
-![Six readings and spoken alerts](../images/warnings.png)
+![DRIVE · Layout and readings · graph](../images/graph.png)
 
-1. Select a reading and set 警告 to ON. Choose 以上 for values at or above the threshold or 以下 for values at or below it.
-2. Select the yellow and red thresholds. Press PUSH, turn to adjust, then press PUSH again. Red must be higher than yellow for rising values and lower for falling values.
-3. 設定を保存 saves the settings and returns to the same row. Invalid threshold order keeps the editor open. Back ends an active adjustment. Back from the editor discards unsaved changes. Settings last until the app exits.
-4. Choose 戻る, then 閉じる. Checks run only in normal DRIVE, pause in menus and editors, and resume on fresh readings. Missing values are ignored.
+![DRIVE · Layout and readings · twin](../images/twin.png)
 
-![Editing the yellow threshold](../images/edit-warning.png)
+![DRIVE · Layout and readings · chrono](../images/chrono.png)
 
-### Yellow warning and red critical alert
+## 03　WARNINGS · Thresholds
 
-The simulated boost example uses 1.15 bar(g) for yellow and 1.65 bar(g) for red, with the comparison set to 以上. **The values illustrate the feature and are not recommendations for a vehicle.**
+All six alerts start off. Enable a reading, select the direction and thresholds and save. For rising values set red above yellow. For falling values set red below yellow. The example uses 1.15 and 1.65 bar(g) only for illustration. Equal levels alternate every 2.5 seconds. Muting voice alerts keeps visual warnings active.
 
-![Yellow warning](../images/caution.png)
+Action | Selection | Result
+--- | --- | ---
+DRIVE MENU | Warning settings | 6 readings and voice
+Choose reading | Enable, direction, limits | Save → list
+Back | DRIVE MENU → Close | Gauges
 
-At 1.30 bar(g) a yellow warning appears. At 1.77 bar(g) it changes to red. The highest active severity takes priority. Muting voice alerts leaves the visual warning active. Repetition of the same spoken alert is suppressed.
+![WARNINGS · Thresholds · warnings](../images/warnings.png)
 
-![Red critical alert](../images/critical.png)
+![WARNINGS · Thresholds · edit-warning](../images/edit-warning.png)
 
-## 04　SYSTEM
+![WARNINGS · Thresholds · caution](../images/caution.png)
 
-Choose one of nine systems and switch between Diagram, List, Additional, and Pending. Back from another detail tab returns to Diagram. Back again returns to the system list. Select two systems to swap their positions. You can undo the last swap or restore the original order.
+![WARNINGS · Thresholds · critical](../images/critical.png)
 
-![SYSTEM overview](../images/system.png)
+## 04　SYSTEM · Diagrams and lists
 
-![Cooling system illustration](../images/cooling.png)
+Configure the 3D introductions in SETTINGS. Vehicle signals animate the pistons and coolant flow in the diagrams. Piston positions and flow are schematic. Dashes indicate unavailable values.
 
-Dashes indicate missing low-temperature circuit data. Other readings are simulated on a PC.
+Action | Selection | Result
+--- | --- | ---
+Select a system | PUSH | Diagram
+Diagram | PUSH | List
+List | PUSH | Diagram
+Reorder | Choose two systems | Swap positions
 
-## 05　SETTINGS
+![SYSTEM · Diagrams and lists · system](../images/system.png)
 
-Five actions cover English menu prompts, startup audio preview, 3D introductions, USB updates, and restoring the previous version. Select an update from the file list or confirm the previous backup from SETTINGS. [Read the instructions](guide.en.md)
+![SYSTEM · Diagrams and lists · engine](../images/engine.png)
 
-![SETTINGS](../images/settings.png)
+![SYSTEM · Diagrams and lists · cooling](../images/cooling.png)
 
-## 06　LIVE DATA
+## 05　SETTINGS · Preferences and updates
 
-- The lower row provides DID start/stop, connection settings, More data/MAIN, the DID list, and USB log export. Leaving connection settings or the DID list returns focus to its original row.
-- CDS 82 in the top row shows additional reception status. Press PUSH to return. HUD / METER is a preview in the standard edition. INPUT provides input testing and assignment. Choose the on-screen Back action to return from either screen.
-- Turn left from the first lower control to return to the top bar. Inspect USB reports for connection details before sharing.
+Layout, readings, warnings, voice and unit preferences are saved. Changing display units leaves internal warning comparisons unchanged.
 
-![LIVE DATA](../images/live.png)
+Action | Selection | Result
+--- | --- | ---
+Display / Language | JA / EN / DE | Change language
+Units | Preset or individual | Update display
+USB update | Select → verify | Confirm → install
+Previous version | Check backup | Confirm → restore
+
+![SETTINGS · Preferences and updates · settings](../images/settings.png)
+
+![SETTINGS · Preferences and updates · units](../images/units.png)
+
+## 06　LIVE DATA · Connection and logs
+
+The saved route starts automatically. A manual stop is respected for the session. Only AUTO can switch routes. There are no separate DID or CDS list pages. The experimental steering wheel roller control defaults to off for stationary testing. Conflicts with factory functions remain unverified.
+
+Action | Selection | Result
+--- | --- | ---
+DID start / stop | PUSH | Toggle acquisition
+Connection settings | Route and retry | Back to connection row
+Main / more data | PUSH | Switch data set
+USB log | Save | View result
+HUD / METER or input | PUSH | View → Back
+
+![LIVE DATA · Connection and logs · live](../images/live.png)

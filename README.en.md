@@ -1,65 +1,65 @@
-# Supra Live v0.8.5
+# Supra Live v0.8.6
 
 [日本語](README.md) · **English** · [First installation](docs/guide.en.md) · [Navigation map](docs/navigation.en.md) · [Release history](CHANGELOG.en.md)
 
 > Supra Live is an unofficial fan app offered free of charge in Japan. It is not a Toyota Motor Corporation product and is not endorsed, approved or sponsored by Toyota Motor Corporation.
 
-Supra Live displays engine speed, boost, oil temperature, and other vehicle data on the Toyota Supra’s center screen. In v0.8.5, turn the factory dial and press PUSH to navigate, confirm, go back and exit.
+Supra Live displays live vehicle data on the Toyota Supra center screen. This release adds a fourth layout, CHRONO, and keeps your preferred readings, warning settings, language and units between sessions.
 
-![SUPRA / LIVE · Startup](images/startup.png)
+![DRIVE D · CHRONO](images/chrono.png)
 
-[Watch the startup sequence](images/startup.mp4) · 3.2 seconds, PC render, silent. The wordmark and “UNOFFICIAL FAN APP” use original lettering.
+## Smooth gauges at standard diagnostic rates
 
-![Twin gauges](images/twin.png)
+The needles move smoothly between readings without requiring high-speed diagnostics. The graph connects consecutive valid samples and leaves gaps where data is missing. Interpolation affects only the animation. Numeric readouts, alerts, peaks and USB logs use the underlying readings.
 
-*All screens use simulated PC data. Connection status and readings do not represent a real vehicle. R13 in the upper left is the internal build number.*
+The renderer reuses dial markings and backgrounds, copies changed areas in DRIVE, and reduces the work needed to draw CHRONO gears and pistons.
+
+## Expanded 3D views in SYSTEM
+
+After the 3D introduction for each system, animated diagrams illustrate how the inline-six pistons move and how coolant circulates. Vehicle signals drive these illustrations. They do not show measured piston positions or flow rates.
+
+## Getting started
+
+- **Existing v0.8.5 installation** — Put `SupraLive-v0.8.6.update` at the root of a USB drive. Select SETTINGS → USB update in Supra Live. Use the PC method if the app menu is inaccessible.
+- **First installation** — From [v0.8.6](https://github.com/jza80aaa/supra-live/releases/tag/v0.8.6), extract `SupraLive-Installer-v0.4.14-Windows-x64.zip` and select `Supra-Live-v0.8.6-QNX.zip` unopened. The Windows installer also supports DID Check, distributed separately. Windows EXE signing is not provided. Head unit SSH must already be enabled. Read the [installation guide](docs/guide.en.md) before connecting.
+- **First launch** — Open Vehicle Information → Supra Live. Select Japanese, English or German before the intro. Voice prompts remain in English. Diagnostic reads start automatically. Stop them from LIVE DATA if needed.
+
+![Language selection](images/language.png)
 
 ## Using the dial
 
-Open Supra Live under Vehicle Information. Turn to select an item and press the dial (PUSH) to confirm. Press on the DRIVE gauges to open DRIVE MENU. Turn left from the first item of a main list to reach the top bar. In a submenu, select 戻る (Back) and press PUSH. To quit, select EXIT and press PUSH.
+Turn to select and press to confirm. Press on DRIVE to open its menu. Select a layout to return directly to the gauges. Use Back within submenus, then EXIT on the top bar to quit. Touch targets are available in the app, but the head unit may not deliver taps. Tilt, BACK and OPTION may also trigger the factory interface.
 
-Touch is unsupported. Tilt, BACK and OPTION can still activate the factory interface. If the installed version cannot reach USB update, use the Windows installer and the QNX ZIP.
+![Four DRIVE layouts](images/layouts.png)
 
-## Installation
-
-> **Before the first installation, enable SSH separately on the head unit.** iDrive Installer connects to an existing SSH service. Use a wired OBD-II to Ethernet (ENET) cable or a Wi-Fi ENET adapter that supports Windows PC access. Installation and recovery have not been verified in a vehicle.
-
-**For a first installation, download both ZIPs from [v0.8.5](https://github.com/jza80aaa/supra-live/releases/tag/v0.8.5).** Extract only `SupraLive-Installer-v0.4.11-Windows-x64.zip`. Start the installer and select `Supra-Live-v0.8.5-QNX.zip` while it is still zipped.
-
-See the [connection options, third-party SSH tools and installation steps](docs/guide.en.md). Existing installations with USB update support can update from SETTINGS in Supra Live. Do not use the factory updater.
-
-> Check the target, power supply and backup. Operate only while parked and prioritize the vehicle’s own warnings.
-
-## Four screens
-
-| Screen | Main functions |
+| Screen | Functions |
 | --- | --- |
-| DRIVE | Center gauge, synchronized graphs, twin gauges, reading selection, and warnings |
-| SYSTEM | Nine system views, including engine, cooling, turbocharging, and chassis, with adjustable menu order |
-| SETTINGS | English prompts, startup audio preview, 3D introductions, USB updates, and recovery |
-| LIVE DATA | Start and stop diagnostics, connection settings, reception status, DID list, USB logs, and input checks |
+| DRIVE | Center, graphs, twin gauges and CHRONO. Change readings on A–C. Set alerts and reset peaks. |
+| SYSTEM | Explore nine systems, animations and lists of readings. |
+| SETTINGS | Voice, intro, language, units, USB update and previous version. |
+| LIVE DATA | Start or stop diagnostics, select a connection, switch data sets, export logs, preview HUD / METER and check input. |
 
-![Center gauge](images/center.png)
+![Inline-six diagram](images/engine.png)
 
-MOST diagnostic requests read values for display. They do not change ECU settings or clear fault codes. HUD / METER previews layouts on the center screen in this edition.
+## Visual and spoken warnings
 
-## Warnings
+Open DRIVE MENU → Warning settings. Set yellow and red thresholds for boost, lambda, fuel rail pressure and oil, coolant and intake temperatures. All six are off by default. Muting spoken alerts leaves the visual warnings active. [Screen map and examples](docs/navigation.en.md)
 
-Use **DRIVE → DRIVE MENU → 警告設定** to set yellow and red thresholds for boost, lambda, fuel rail pressure, oil temperature, coolant temperature, and intake air temperature. All six start disabled. Checks run during normal DRIVE display. Muting spoken alerts leaves the visual warning active.
+![Simulated warning](images/critical.png)
 
-![Critical boost alert example](images/critical.png)
+[Watch the silent PC-rendered intro](images/startup.mp4). All illustrations use synthetic data. R10 is the internal build number. The standard edition previews HUD graphics on the center screen only.
 
-[See warning setup, screen navigation, and cooling circuit examples](docs/navigation.en.md)
+> QNX ARM, 1280×480. In-car operation and recovery remain unverified for this release. Operate only while parked and follow the vehicle’s own warnings.
 
 ## Release files and source availability
 
-Choose the appropriate attachment for v0.8.5 on [GitHub Releases](https://github.com/jza80aaa/supra-live/releases).
+Choose the appropriate attachment for v0.8.6 on [GitHub Releases](https://github.com/jza80aaa/supra-live/releases).
 
 | Category | Contents |
 | --- | --- |
-| App | PC package `Supra-Live-v0.8.5-QNX.zip` and USB update `SupraLive-v0.8.5.update` |
-| Windows x64 | `SupraLive-Installer-v0.4.11-Windows-x64.zip` · Installer source `SupraLive-Installer-v0.4.11-source.zip` |
-| Public source | [MOST and QNX startup sources](src/README.md) and `SupraLive-v0.8.5-source.zip` with modified files and the MPL text |
+| App | PC package `Supra-Live-v0.8.6-QNX.zip` and USB update `SupraLive-v0.8.6.update` |
+| Windows x64 | `SupraLive-Installer-v0.4.14-Windows-x64.zip` · Installer source `SupraLive-Installer-v0.4.14-source.zip` |
+| Public source | [MOST and QNX startup sources](src/README.md) and `SupraLive-v0.8.6-source.zip` with modified files and the MPL text |
 | Documentation | [Notices](THIRD-PARTY-NOTICES.md), `THIRD-PARTY-NOTICES.txt`, `SHA256SUMS`, and bilingual instructions |
 | Private | Original rendering and audio code outside disclosure requirements, internal development history, private keys, credentials, personal settings, and vehicle logs |
 

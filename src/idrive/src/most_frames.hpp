@@ -41,9 +41,10 @@ inline bool destination(const Byte* p,size_t n,uint16_t& result){
     return true;
 }
 
+constexpr size_t maxRead=1+2*15, packetLimit=45+maxRead;
 struct Query {
     Byte target;
-    Byte uds[11];
+    Byte uds[maxRead];
     size_t length;
     bool set(Byte ecu,const Byte* data,size_t n){
         if(!data || n<3 || n>sizeof uds || n%2==0 || *data!=0x22) return false;
@@ -53,7 +54,7 @@ struct Query {
         return true;
     }
     // Separate offsets for the DSI client, MOST header and diagnosis payload.
-    size_t encode(Byte (&bytes)[56],uint32_t client,uint16_t from,uint16_t to) const {
+    size_t encode(Byte (&bytes)[packetLimit],uint32_t client,uint16_t from,uint16_t to) const {
         memset(bytes,0,sizeof bytes);
         store(bytes,client,4);
         Byte* header=bytes+4;

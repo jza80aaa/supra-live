@@ -1,6 +1,7 @@
 // SPDX-License-Identifier: MPL-2.0
 // Dashboard queries remain read-only. Controller input uses status notifications only.
 #include "rotary.hpp"
+#include "wheel_hold.hpp"
 #include "most_frames.hpp"
 #include "nbt/most.h"
 #include "nbt/dsi.h"
@@ -120,6 +121,8 @@ struct State {
     Segments segments;
     Exchange exchange;
     Rotary rotary;
+    WheelHold wheel;
+    bool wheelRegistered=false;
     bool ready() const {
         return started && connected && registered && !lost && node;
     }
@@ -130,6 +133,7 @@ struct State {
     void reset(bool up){
         interrupt();
         rotary.clear();
+        wheel.disarm();wheelRegistered=false;
         connected=up;
         answered=registered=seenGood=lost=false;
         node=self=0;
@@ -177,14 +181,19 @@ void registration(const Byte* data,size_t length){
     store(control+8,serviceKey,2);
     store(control+10,0xe501,2);
     store(control+12,0xe503,2);
+    control[4]=4;store(control+14,0x1502,2);
     // As in R9, the call result isn't an acknowledgement from the service.
     // Require a live session and a discovered destination to report readiness.
-    if(nbt_dsi_request(NBT_MOST_REQ_REGISTER_CONTROLS,control,sizeof control)<0){
+    const bool withWheel=nbt_dsi_request(NBT_MOST_REQ_REGISTER_CONTROLS,control,sizeof control)==0;
+    if(!withWheel){control[4]=3;control[14]=control[15]=0;}
+    if(!withWheel&&nbt_dsi_request(NBT_MOST_REQ_REGISTER_CONTROLS,control,sizeof control)<0){
         control[4]=1;control[10]=control[11]=0;
         if(nbt_dsi_request(NBT_MOST_REQ_REGISTER_CONTROLS,control,12)<0)return;
     }
     Guard lock;
-    if(state.connected && state.answered && state.client==id) state.registered=true;
+    if(state.connected && state.answered && state.client==id){
+        state.registered=true;state.wheelRegistered=withWheel;
+    }
 }
 
 void input(uint32_t kind,const Byte* data,uint32_t length,void*){
@@ -196,13 +205,17 @@ void input(uint32_t kind,const Byte* data,uint32_t length,void*){
         bool good=number(data)==NBT_MOST_COMM_OK;
         state.seenGood|=good;
         state.lost=state.seenGood && !good;
-        if(state.lost){state.interrupt();state.rotary.clear();}
+        if(state.lost){state.interrupt();state.rotary.clear();state.wheel.disarm();}
     }else if(kind==NBT_MOST_ATTR_REGISTRY){
         uint16_t address;
         if(destination(data,length,address) && address!=state.node){
             state.interrupt();
             state.node=address;
         }
+    }else if(kind==NBT_MOST_INFO_MESSAGE && length>=32 && data[16]==0x15&&data[17]==2){
+        uint64_t now;
+        if(state.registered&&state.wheelRegistered&&!state.lost&&clockMs(now))
+            state.wheel.receive(data,length,now);
     }else if(kind==NBT_MOST_INFO_MESSAGE && length>=32 && data[16]==0xe5){
         uint64_t now;
         if(state.registered&&!state.lost&&state.rotary.until&&clockMs(now))
@@ -213,6 +226,15 @@ void input(uint32_t kind,const Byte* data,uint32_t length,void*){
     }
 }
 } // namespace
+bool readWheel(uint64_t now,WheelHold::Mode mode,bool stopped,bool clearInput,
+               WheelHold::Action action,WheelInfo& info){
+    Guard lock;
+    const bool up=state.started&&state.connected&&state.registered&&state.wheelRegistered&&!state.lost;
+    auto& w=state.wheel;
+    if(!up)w.disarm();
+    const bool next=w.poll(now,up?mode:WheelHold::Off,stopped,clearInput,action);
+    info=w.info;info.registered=up;return next;
+}
 int readKnob(uint64_t now,bool visible,bool ready,RotaryStats& snapshot){
     Guard lock;
     auto& r=state.rotary;
@@ -252,7 +274,7 @@ extern "C" int slMostRead(uint8_t ecu,const uint8_t* request,size_t size,
     *code=0;
     Query query={};
     if(!query.set(ecu,request,size)) return Unavailable;
-    Byte packet[56];
+    Byte packet[packetLimit];
     size_t length;
     Exchange& tx=state.exchange;
     {
