@@ -3,7 +3,8 @@ import hashlib, platform, plistlib, subprocess, sys, shutil, zipfile, os
 from pathlib import Path
 
 def run(*args):
-    subprocess.run([str(a) for a in args], check=True)
+    print("Starting",str(args[0]),flush=True)
+    subprocess.run([str(a) for a in args], check=True,timeout=420)
 
 if sys.platform != 'darwin' or len(sys.argv) not in (3,4):
     sys.exit("macOS only. python3 build.py INSTALLER_ZIP LIVE_ZIP [DID_ZIP]")
@@ -25,7 +26,7 @@ resources.mkdir(exist_ok=True)
     'CFBundleVersion':'1',
     'CFBundleShortVersionString':'0.1.0',
     'CFBundlePackageType':'APPL',
-    'LSMinimumSystemVersion':'14.0',
+    'LSMinimumSystemVersion':'15.0',
     'NSHighResolutionCapable':True,
 }))
 # Use exactly the signed-off fileops helper from the published Windows release.
@@ -44,7 +45,7 @@ run('dotnet','run','--project',root/'tests/Sim.csproj','-c','Release','--',*sys.
 run('dotnet','publish',root/'core'/'Verifier.csproj','-c','Release','-r','osx-'+cpu,'-o',binary)
 helper = binDir/'Verifier'
 run('install','-m','755',binary/'Verifier',helper)
-run('xcrun','swiftc','-O','-swift-version','5','-target',platform.machine()+'-apple-macosx14.0',root/'main.swift','-o',binDir/'Preview')
+run('xcrun','swiftc','-O','-swift-version','5','-target',platform.machine()+'-apple-macosx15.0',root/'main.swift','-o',binDir/'Preview')
 def prefix(name):
     return Path(subprocess.check_output(['brew','--prefix',name],text=True).strip())
 frameworks=app/'Contents'/'Frameworks'
@@ -67,6 +68,8 @@ for lib in ['libssh2.1.dylib','libcrypto.3.dylib']:
 for path in (root/'licenses').glob('*'):
     shutil.copy(path,resources)
 openssl_license=prefix('openssl@3')/'LICENSE.txt'
+if not openssl_license.is_file():
+    openssl_license=next(path for path in prefix('openssl@3').glob('LICENSE*') if path.is_file())
 shutil.copy(openssl_license,resources/'OpenSSL-LICENSE.txt')
 for name in ['libssh2','openssl@3']:
     run('brew','list','--versions',name)

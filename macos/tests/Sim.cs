@@ -28,6 +28,20 @@ static class Tests {
         Fixture=Verifier.ReadZip(args[0]);
         var apps=args.Select(Verifier.ReadZip).ToArray();
         var folder=Directory.CreateDirectory(Path.Combine(Path.GetTempPath(),Guid.NewGuid().ToString("N"))).FullName;
+        if(File.Exists("previous.zip")){
+            var previous=Verifier.ReadZip("previous.zip");
+            var unit=new MockQnx(previous,Fixture);
+            new Target(unit,folder,Console.WriteLine,unit.Profiles,previous).Execute(Operation.Deploy,null,x=>true);
+            var current=new Target(unit,folder,Console.WriteLine,unit.Profiles,Fixture);
+            current.Execute(Operation.Deploy,null,x=>true);
+            Assert(unit.Clean && Data.Equal(Fixture.Files,unit.Current(Data.Name)),"upgrade v0.8.5 to v0.8.6");
+            int before=unit.Writes;
+            bool blocked=false;
+            try{new Target(unit,folder,Console.WriteLine,unit.Profiles,previous).Execute(Operation.Deploy,null,x=>true);}
+            catch(InvalidDataException){blocked=true;}
+            Assert(blocked && unit.Writes==before,"downgrade blocked");
+            folder=Directory.CreateDirectory(Path.Combine(folder,"pair")).FullName;
+        }
         var q=new MockQnx(apps);
         foreach(var app in apps){
             var target=new Target(q,folder,Console.WriteLine,q.Profiles,app);

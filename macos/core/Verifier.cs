@@ -31,7 +31,7 @@ static class Verifier {
                         folder=root;
                         inputs.Add(parts[1],entry);
                     } else if(!((parts.Length==1 && (name.StartsWith("README",StringComparison.Ordinal) && name.EndsWith(".md",StringComparison.Ordinal)
-                                || name=="THIRD-PARTY-NOTICES.txt")) || root=="LICENSES" || root=="notices"))
+                                || name=="guide.en.md" || name=="THIRD-PARTY-NOTICES.txt")) || root=="LICENSES" || root=="notices"))
                         throw new InvalidDataException();
                 }
                 if(inputs.Count!=4) throw new InvalidDataException();
@@ -53,7 +53,12 @@ static class Verifier {
     }
     public static int Main(string[] args) {
         L.Index=1;
-        if(args.Length==1 && args[0]=="--lib") { Console.WriteLine(Ssh.Prepare()); return 0; }
+        if(args.Length==1 && args[0]=="--lib") {
+            Data.Require(Data.Hash(Data.Embedded("fileops"))=="d7babe23c49774e386ff98b8e9f79383c56407f575e04b23f3ba01c0279bee42","Invalid helper");
+            Data.Require(Data.Hash(Data.Embedded("profiles.json"))=="79dee3b86afc712c8bdd68f2deadacd523f7f43d125a7457241510c0881b7d12","Invalid profiles");
+            Console.WriteLine("PASS embedded resources and libssh2 "+Ssh.Prepare());
+            return 0;
+        }
         if(args.Length==2 && args[0]=="--session") return Session.Run(args[1]);
         if(args.Length!=1) return 2;
         try {

@@ -28,7 +28,9 @@ jobs:
           curl --proto '=https' --proto-redir '=https' -fsSL --retry 2 -o live.zip https://github.com/jza80aaa/supra-live/releases/download/v0.8.6/Supra-Live-v0.8.6-QNX.zip
           echo "c5e5acd6ba47f98b8e582c23d2dac06e390f8ffad2d750dd96eaec387eec7363  live.zip" | shasum -a 256 -c -
           curl --proto '=https' --proto-redir '=https' -fsSL --retry 2 -o installer.zip https://github.com/jza80aaa/supra-live/releases/download/v0.8.6/SupraLive-Installer-v0.4.14-Windows-x64.zip
-      - name: Build and test locally on the runner
+          curl --proto '=https' --proto-redir '=https' -fsSL --retry 2 -o previous.zip https://github.com/jza80aaa/supra-live/releases/download/v0.8.5/Supra-Live-v0.8.5-QNX.zip
+          echo "a800b28f6a338288b729f541a8a3316596c479729e2beb0616bd71f9037753b3  previous.zip" | shasum -a 256 -c -
+      - name: Install test dependencies
         env:
           HOMEBREW_NO_AUTO_UPDATE: '1'
         run: |
@@ -36,7 +38,10 @@ jobs:
           python3 -m venv "$RUNNER_TEMP/ci-env"
           source "$RUNNER_TEMP/ci-env/bin/activate"
           python3 -m pip install 'paramiko>=3.5,<6'
-          python3 build.py installer.zip live.zip
+      - name: Build, simulate and verify
+        run: |
+          source "$RUNNER_TEMP/ci-env/bin/activate"
+          python3 -u build.py installer.zip live.zip
       - uses: actions/upload-artifact@v7
         with:
           name: installer-${{ matrix.runner }}
