@@ -28,6 +28,7 @@ resources.mkdir(exist_ok=True)
     'CFBundlePackageType':'APPL',
     'LSMinimumSystemVersion':'15.0',
     'NSHighResolutionCapable':True,
+    'NSLocalNetworkUsageDescription':'Connect to your selected head unit over SSH for compatibility checks and app management.',
 }))
 # Use exactly the signed-off fileops helper from the published Windows release.
 # The Windows executable is only read as data. Never start it.

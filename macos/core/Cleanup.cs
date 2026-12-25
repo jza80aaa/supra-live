@@ -44,16 +44,18 @@ sealed partial class Target {
         return remote.Identity+"|"+Plugins+"|"+id;
     }
     void RememberParent(string ops){
-        byte[] proof=ProtectedData.Protect(Data.Utf8.GetBytes(ParentToken(ops)),null,DataProtectionScope.CurrentUser);
+        byte[] proof=Seal.Sign(folder,Data.Utf8.GetBytes("owner-v1|"+ParentToken(ops)));
         File.WriteAllBytes(ParentReceipt,proof);
     }
     void RestoreParent(bool created,string ops){
         if(!created){
             if(!File.Exists(ParentReceipt)){log(L.M("所有記録のない共有フォルダーは保持します。","Shared folder retained. No ownership record.","Gemeinsamer Ordner bleibt ohne Eigentumsnachweis erhalten."));return;}
-            string token;
-            try{token=Data.Utf8.GetString(ProtectedData.Unprotect(File.ReadAllBytes(ParentReceipt),null,DataProtectionScope.CurrentUser));}
-            catch(CryptographicException){log(L.M("所有記録を確認できないため共有フォルダーを保持します。","Shared folder retained. Ownership unverified.","Gemeinsamer Ordner bleibt erhalten. Eigentümer unbestätigt."));return;}
-            if(token!=ParentToken(ops)){log(L.M("共有フォルダーが変更されているため保持します。","Shared folder changed and was retained.","Gemeinsamer Ordner geändert und beibehalten."));return;}
+            bool valid=false;
+            try {
+                if(new FileInfo(ParentReceipt).Length==32)
+                    valid=Seal.Verify(folder,Data.Utf8.GetBytes("owner-v1|"+ParentToken(ops)),File.ReadAllBytes(ParentReceipt));
+            } catch(IOException) { } catch(UnauthorizedAccessException) { } catch(CryptographicException) { }
+            if(!valid){log(L.M("所有記録を確認できないため共有フォルダーを保持します。","Shared folder retained. Ownership unverified.","Gemeinsamer Ordner bleibt erhalten. Eigentümer unbestätigt."));return;}
         }
         string result=Text(BaseCheck+" && cd "+Plugins+" || exit 3; "+
             "for f in * .[!.]* ..?*; do if test -e \"$f\" || test -L \"$f\"; then echo shared; exit 0; fi; done; "+

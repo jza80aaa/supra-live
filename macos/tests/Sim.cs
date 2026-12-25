@@ -42,7 +42,7 @@ static class Tests {
             Assert(blocked && unit.Writes==before,"downgrade blocked");
             folder=Directory.CreateDirectory(Path.Combine(folder,"pair")).FullName;
         }
-        var q=new MockQnx(apps);
+        var q=new MockQnx(apps){Parent=false};
         foreach(var app in apps){
             var target=new Target(q,folder,Console.WriteLine,q.Profiles,app);
             int before=q.Writes;
@@ -63,7 +63,7 @@ static class Tests {
             target.Execute(Operation.Remove,null,x=>true);
             Assert(q.Clean&&q.Current(app.Id).Count==0,"remove "+app.Id);
         }
-        Assert(q.Empty,"clean after remove");
+        Assert(q.Empty && !q.Parent,"clean after remove with verified owner receipt");
         Assert(Directory.GetFiles(folder,"*.zip").Length==apps.Length*2,"backup count");
         var bad=new MockQnx(apps){Collision=true};
         try{new Target(bad,folder,Console.WriteLine,bad.Profiles,Fixture).Execute(Operation.Deploy,null,x=>true);}
