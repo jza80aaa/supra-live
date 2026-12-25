@@ -51,8 +51,14 @@ def prefix(name):
     return Path(subprocess.check_output(['brew','--prefix',name],text=True).strip())
 frameworks=app/'Contents'/'Frameworks'
 frameworks.mkdir(exist_ok=True)
-for lib in ['libssh2.1.dylib','libcrypto.3.dylib']:
-    src=prefix('libssh2' if 'ssh2' in lib else 'openssl@3')/'lib'/lib
+todo=[prefix('libssh2')/'lib'/'libssh2.1.dylib']
+bundled=set()
+openssl_roots=set()
+while todo:
+    src=todo.pop()
+    lib=src.name
+    if lib in bundled:continue
+    bundled.add(lib)
     dst=frameworks/lib
     shutil.copyfile(src,dst)
     dst.chmod(0o755)
@@ -60,20 +66,25 @@ for lib in ['libssh2.1.dylib','libcrypto.3.dylib']:
     deps=subprocess.check_output(['otool','-L',dst],text=True).splitlines()[2:]
     for line in deps:
         dep=line.strip().split(' (')[0]
-        if dep.endswith('/libcrypto.3.dylib'):
-            run('install_name_tool','-change',dep,'@loader_path/libcrypto.3.dylib',dst)
-        elif not dep.startswith(('/usr/lib/','/System/Library/')):
+        if dep.startswith(('/usr/lib/','/System/Library/')):continue
+        linked=Path(dep)
+        if linked.name not in ('libcrypto.3.dylib','libssl.3.dylib','libcrypto.4.dylib','libssl.4.dylib'):
             raise RuntimeError('Unexpected linkage '+dep)
+        if not linked.is_absolute() or not linked.is_file():
+            raise RuntimeError('Invalid OpenSSL path '+dep)
+        openssl_roots.add(linked.resolve().parent.parent)
+        run('install_name_tool','-change',dep,'@loader_path/'+linked.name,dst)
+        todo.append(linked)
     run('otool','-L',dst)
     run('codesign','--force','--sign','-',dst)
 for path in (root/'licenses').glob('*'):
     shutil.copy(path,resources)
-openssl_license=prefix('openssl@3')/'LICENSE.txt'
-if not openssl_license.is_file():
-    openssl_license=next(path for path in prefix('openssl@3').glob('LICENSE*') if path.is_file())
+if len(openssl_roots)!=1:raise RuntimeError('Unexpected OpenSSL roots '+str(openssl_roots))
+sslroot=openssl_roots.pop()
+print('OpenSSL',sslroot)
+openssl_license=next(path for path in sslroot.glob('LICENSE*') if path.is_file())
 shutil.copy(openssl_license,resources/'OpenSSL-LICENSE.txt')
-for name in ['libssh2','openssl@3']:
-    run('brew','list','--versions',name)
+run('brew','list','--versions','libssh2')
 pack=Path.home()/'.nuget/packages'/('microsoft.netcore.app.runtime.osx-'+cpu)
 notices=list(pack.glob('10.*/*'))
 for name in ['LICENSE.TXT','THIRD-PARTY-NOTICES.TXT']:

@@ -17,7 +17,7 @@ jobs:
       run:
         working-directory: macos
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v6
         with:
           persist-credentials: false
       - uses: actions/setup-dotnet@v5
@@ -37,7 +37,7 @@ jobs:
           brew list --versions libssh2 >/dev/null || brew install libssh2
           python3 -m venv "$RUNNER_TEMP/ci-env"
           source "$RUNNER_TEMP/ci-env/bin/activate"
-          python3 -m pip install 'paramiko>=3.5,<6'
+          python3 -m pip install --prefer-binary 'paramiko>=3.5,<6'
       - name: Build, simulate and verify
         run: |
           source "$RUNNER_TEMP/ci-env/bin/activate"

@@ -17,7 +17,7 @@
 
 **Experimental. No manual tests on a physical Mac or in a vehicle.** Start with offline ZIP verification. Do not change security settings if launch is blocked. No Apple Developer ID or notarization. Only connect to an authorized, SSH-enabled head unit with the vehicle parked, stable power and a recovery plan. Confirm the SSH host key independently. Use the compatibility check before considering changes. Read the [disclaimer](licenses/DISCLAIMER.md). Backups are local, unencrypted and authenticated separately from Windows. No automatic reboot or SSH activation.
 
-The [workflow](../.github/workflows/mac-preview.yml) builds separate macOS 15+ binaries using Swift/AppKit and .NET 10 Native AOT. Run from this directory on macOS with Xcode tools, Python 3, Paramiko for tests, Homebrew libssh2 and OpenSSL 3. Use the two unmodified ZIPs from [v0.8.6](https://github.com/jza80aaa/supra-live/releases/tag/v0.8.6). The third argument is optional and enables the additional two-app checks.
+The [workflow](../.github/workflows/mac-preview.yml) builds separate macOS 15+ binaries using Swift/AppKit and .NET 10 Native AOT. Run from this directory on macOS with Xcode tools, Python 3, Paramiko for tests, Homebrew libssh2 and its OpenSSL dependency. Use the two unmodified ZIPs from [v0.8.6](https://github.com/jza80aaa/supra-live/releases/tag/v0.8.6). The third argument is optional and enables the additional two-app checks.
 
 ~~~sh
 python3 build.py SupraLive-Installer-v0.4.14-Windows-x64.zip Supra-Live-v0.8.6-QNX.zip [Supra-DID-Check-v0.4.8-QNX-r1.zip]
