@@ -1,12 +1,14 @@
 # Supra Live v0.8.6 | First installation and USB updates
 
-[日本語](guide.md) · **English** · [Overview](../README.en.md)
+[日本語](guide.md) · **English** · [Overview](../README.en.md) · [Installation reports and FAQ](faq.en.md)
 
 > Supra Live is an unofficial fan app offered free of charge in Japan. It is not a Toyota Motor Corporation product and is not endorsed, approved or sponsored by Toyota Motor Corporation.
 
 **Use a Windows PC for the first installation.** The `.update` file requires an existing installation with USB update support. Do not use the factory system updater.
 
-> This build targets a QNX ARM development environment at 1280×480. The installer treats NBTevo_T22181I as experimental. The factory interface may fail to start. Compatibility, installation, and recovery have not been verified in a vehicle. Work only while parked. Stop unless stable power and a known PC recovery method are available. [Disclaimer](../LICENSES/DISCLAIMER.md)
+> This build targets a QNX ARM development environment at 1280×480. The installer treats NBTevo_T22181I as experimental. The factory interface may fail to start. See the [in-car installation results](faq.en.md#vehicles). Compatibility with other vehicles and recovery from a failure are not guaranteed. Work only while parked. Stop unless stable power and a known PC recovery method are available. [Disclaimer](../LICENSES/DISCLAIMER.md)
+
+Before installing, check [removal and recovery limits](faq.en.md#recovery) and [what to ask your dealer before service](faq.en.md#dealer).
 
 ## Preparing the connection
 
@@ -77,10 +79,10 @@ If all three are already `aktiv`, leave them unchanged. Before making any change
 
 ## 3. USB update from v0.8.5
 
-1. Put only the intended .update file at the USB root. Open SETTINGS → USB から更新 in Supra Live.
+1. Put only the intended .update file at the USB root. In Supra Live, open SETTINGS and select the USB update option (USB から更新).
 2. Choose v0.8.6 and press PUSH. After verification confirm R10, then press again within 30 seconds. Turn the dial to cancel before writing. Leave power and USB connected until completion.
-3. The same build and older builds are rejected. If a valid backup exists and the app is accessible, use SETTINGS → 前のバージョンに戻す to restore the previous version.
+3. The same build and older builds are rejected. If a valid backup exists and the app is accessible, select SETTINGS → Restore previous version in v0.8.6.
 
 ## 4. First launch
 
-Open Vehicle Information → Supra Live. Choose the interface language and check LIVE DATA. Diagnostic reads start automatically using the saved route. Select DID Stop to stop them for this session. Only AUTO can change routes. Check the values, audio and EXIT while parked. USB logs may contain connection information.
+Open Vehicle Information → Supra Live. Choose the interface language and check LIVE DATA. Diagnostic reads start automatically using the saved route. Select Stop DID to stop them for this session. Only AUTO can change routes. Check the values, audio and EXIT while parked. USB logs may contain connection information.

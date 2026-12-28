@@ -1,6 +1,6 @@
 # Development history
 
-[日本語](CHANGELOG.md) · **English** · [Project overview](README.en.md)
+[日本語](CHANGELOG.md) · **English** · [Project overview](README.en.md) · [In-car results](docs/faq.en.md#vehicles) · [Plans for v0.8.7 (in development)](docs/faq.en.md#next)
 
 ## v0.8.6 · Smoother rendering, expanded 3D views, CHRONO and languages
 

@@ -2,6 +2,8 @@
 
 [日本語](navigation.md) · **English** · [Overview](../README.en.md) · [Installation and USB updates](guide.en.md)
 
+The app screenshots on this page are PC simulations. [In-car results](faq.en.md#vehicles) · [Control issues and abbreviations](faq.en.md#issues)
+
 [Open full-size diagram](navigation.en.svg)
 
 ![Six routes for startup, display layouts, alerts, systems, settings, and live data](navigation.en.svg)
@@ -86,8 +88,8 @@ Action | Selection | Result
 --- | --- | ---
 Display / Language | JA / EN / DE | Change language
 Units | Preset or individual | Update display
-USB update | Select → verify | Confirm → install
-Previous version | Check backup | Confirm → restore
+Update via USB | Select → verify | Confirm → install
+Restore previous version | Check backup | Confirm → restore
 
 ![SETTINGS · Preferences and updates · settings](../images/settings.png)
 

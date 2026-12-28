@@ -1,6 +1,6 @@
 # 開発履歴
 
-**日本語** · [English](CHANGELOG.en.md) · [プロジェクト概要](README.md)
+**日本語** · [English](CHANGELOG.en.md) · [プロジェクト概要](README.md) · [実車での確認範囲](docs/faq.md#vehicles) · [v0.8.7の予定（開発中）](docs/faq.md#next)
 
 ## v0.8.6（描画処理の見直し・3D表示の拡充・CHRONO・多言語対応）
 

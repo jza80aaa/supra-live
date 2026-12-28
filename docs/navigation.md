@@ -2,6 +2,8 @@
 
 **日本語** · [English](navigation.en.md) · [概要](../README.md) · [初期導入・USB更新](guide.md)
 
+このページの画面例はPCで描画した模擬表示です。[実車での確認範囲](faq.md#vehicles) · [操作上の注意と略語](faq.md#issues)
+
 [画面遷移図を拡大](navigation.svg)
 
 ![起動と終了、表示変更、警告、部位、設定、データ取得の6経路](navigation.svg)
