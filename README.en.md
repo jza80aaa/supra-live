@@ -22,6 +22,7 @@ After the 3D introduction for each system, animated diagrams illustrate how the 
 
 - **Existing v0.8.5 installation** — Put `SupraLive-v0.8.6.update` at the root of a USB drive. Select SETTINGS → USB update in Supra Live. Use the PC method if the app menu is inaccessible.
 - **First installation** — From [v0.8.6](https://github.com/jza80aaa/supra-live/releases/tag/v0.8.6), extract `SupraLive-Installer-v0.4.14-Windows-x64.zip` and select `Supra-Live-v0.8.6-QNX.zip` unopened. The Windows installer also supports DID Check, distributed separately. Windows EXE signing is not provided. Head unit SSH must already be enabled. Read the [installation guide](docs/guide.en.md) before connecting.
+- **Supra Live missing from Vehicle Information?** If installation succeeded but the app is still missing after iDrive restarts, [check the three settings under 3000 HMI](docs/guide.en.md#hmi-app-settings).
 - **First launch** — Open Vehicle Information → Supra Live. Select Japanese, English or German before the intro. Voice prompts remain in English. Diagnostic reads start automatically. Stop them from LIVE DATA if needed.
 
 ![Language selection](images/language.png)

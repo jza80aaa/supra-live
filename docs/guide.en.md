@@ -57,7 +57,23 @@ Windows x64 and .NET Framework 4.8 are required. The EXE is unsigned. The signat
 2. Choose the language at the top right. Choose the unopened vehicle ZIP. Confirm **Supra Live v0.8.6-r10**, signature verification and **#243**. This installer also recognizes DID Check (#244), distributed separately.
 3. Check the preset address and username for your unit and enter the password. Saving connection details is optional and tied to the Windows user. The screenshot omits connection fields. Check the host key against a trusted record.
 4. Select **Install** for both a first installation and an update. Review the proposed action and target. Cancel if they differ from what you expect. Wait for verification to finish and keep the automatic app backup. The uninstall button removes the selected app.
-5. Version 0.4.14 has **no manual restore button**. An app backup is not a full system image. Check Vehicle Information for Supra Live. If missing, preserve the log and stop.
+5. Version 0.4.14 has **no manual restore button**. An app backup is not a full system image. Check Vehicle Information for Supra Live. If it is missing after iDrive restarts, check the three settings below before reinstalling.
+
+<a id="hmi-app-settings"></a>
+
+### If Supra Live is missing from Vehicle Information
+
+On a stock 2022 GR Supra 3.0 (GCC specification), the installation completed successfully, but the app did not appear in iDrive. The cause was traced to the head unit’s app settings.
+
+Check **HU_NBT2 (NBT Evo) → 3000 HMI** in BimmerCode (Expert Mode) or E-Sys. The following three settings should all be `aktiv`.
+
+| Setting | Required value |
+| --- | --- |
+| `REMOTE_HMI` | `aktiv` |
+| `A4A` | `aktiv` |
+| `A4A_REMOTE_APPS` | `aktiv` |
+
+If all three are already `aktiv`, leave them unchanged. Before making any changes, back up the original coding. After any changes, restart iDrive and check **Vehicle Information → Supra Live** again.
 
 ## 3. USB update from v0.8.5
 

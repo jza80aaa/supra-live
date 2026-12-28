@@ -22,6 +22,7 @@
 
 - **v0.8.5 をお使いの方**　USBメモリの直下に `SupraLive-v0.8.6.update` を置き、Supra Live の SETTINGS → USB から更新 を開きます。メニューが操作できない場合はPCを使います。
 - **初回導入**　[v0.8.6 のリリースページ](https://github.com/jza80aaa/supra-live/releases/tag/v0.8.6) で `SupraLive-Installer-v0.4.14-Windows-x64.zip` と `Supra-Live-v0.8.6-QNX.zip` を取得します。Windows版だけを展開し、車載用ZIPはそのまま選択します。DID Checkと共通のインストーラーです。Windows用EXEは未署名です。車載機のSSHは事前に有効にしてください。[接続機器と導入手順](docs/guide.md)
+- **「車両情報」に表示されない場合**　インストールが成功しても iDrive の再起動後に Supra Live が表示されないときは、[3000 HMI の3項目](docs/guide.md#hmi-app-settings)を確認してください。
 - **初回起動**　純正「車両情報」→ Supra Live で起動します。起動演出の前に日本語・英語・ドイツ語から選びます。音声は英語です。診断データの読み取りは自動で始まり、LIVE DATA で停止できます。
 
 ![初回の言語選択](images/language.png)
