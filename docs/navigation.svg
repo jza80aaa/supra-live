@@ -1,6 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 2520" width="1080" height="2520" font-family="Segoe UI, Yu Gothic UI, Meiryo, sans-serif"><title>Supra Live v0.8.6 · 画面遷移図</title><rect width="1080" height="2520" fill="#eef2f7"/><rect width="1080" height="100" fill="#111e31"/><rect width="10" height="100" fill="#ec2445"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 3067" width="1080" height="3067" font-family="Segoe UI, Yu Gothic UI, Meiryo, sans-serif"><title>Supra Live v0.8.7 · 画面遷移図</title><rect width="1080" height="3067" fill="#eef2f7"/><rect width="1080" height="100" fill="#111e31"/><rect width="10" height="100" fill="#ec2445"/>
 <text x="37" y="62" font-size="34" fill="#ffffff" font-weight="800" text-anchor="start">SUPRA LIVE</text>
-<text x="316" y="62" font-size="24" fill="#aac6db" font-weight="500" text-anchor="start">v0.8.6</text>
+<text x="316" y="62" font-size="24" fill="#aac6db" font-weight="500" text-anchor="start">v0.8.7</text>
 <text x="1042" y="62" font-size="29" fill="#ffffff" font-weight="700" text-anchor="end">画面遷移図</text>
 <rect x="22" y="119" width="1036" height="322" rx="13" fill="white"/>
 <text x="48" y="160" font-size="22" fill="#115785" font-weight="800" text-anchor="start">01</text>
@@ -14,13 +14,13 @@
 <rect x="733" y="179" width="300" height="55" rx="7" fill="#e7f4f4"/>
 <text x="883" y="213" font-size="19" fill="#152b3e" font-weight="600" text-anchor="middle">初回の言語選択</text>
 <rect x="45" y="248" width="300" height="55" rx="7" fill="#115785"/>
-<text x="195" y="282" font-size="19" fill="white" font-weight="600" text-anchor="middle">初回の画面描画後</text>
+<text x="195" y="282" font-size="19" fill="white" font-weight="600" text-anchor="middle">起動時</text>
 <path d="M354 275h24m-8 -8l8 8 -8 8" stroke="#637d91" stroke-width="2.6" fill="none"/>
 <rect x="389" y="248" width="300" height="55" rx="7" fill="#f3f6fa"/>
 <text x="539" y="282" font-size="19" fill="#152b3e" font-weight="600" text-anchor="middle">診断を自動開始</text>
 <path d="M698 275h24m-8 -8l8 8 -8 8" stroke="#637d91" stroke-width="2.6" fill="none"/>
 <rect x="733" y="248" width="300" height="55" rx="7" fill="#e7f4f4"/>
-<text x="883" y="282" font-size="19" fill="#152b3e" font-weight="600" text-anchor="middle">保存した経路で取得</text>
+<text x="883" y="282" font-size="19" fill="#152b3e" font-weight="600" text-anchor="middle">AUTOで取得</text>
 <rect x="45" y="317" width="300" height="55" rx="7" fill="#115785"/>
 <text x="195" y="351" font-size="19" fill="white" font-weight="600" text-anchor="middle">上部タブ</text>
 <path d="M354 344h24m-8 -8l8 8 -8 8" stroke="#637d91" stroke-width="2.6" fill="none"/>
@@ -94,119 +94,171 @@
 <rect x="733" y="1066" width="300" height="55" rx="7" fill="#e7f4f4"/>
 <text x="883" y="1100" font-size="19" fill="#152b3e" font-weight="600" text-anchor="middle">メーターへ</text>
 <text x="48" y="1169" font-size="17" fill="#435870" font-weight="500" text-anchor="start">赤を優先し、同じレベルの警告は交代で表示します。</text>
-<rect x="22" y="1208" width="1036" height="391" rx="13" fill="white"/>
+<rect x="22" y="1208" width="1036" height="529" rx="13" fill="white"/>
 <text x="48" y="1249" font-size="22" fill="#115785" font-weight="800" text-anchor="start">04</text>
-<text x="102" y="1249" font-size="24" fill="#192739" font-weight="700" text-anchor="start">SYSTEM　構造と一覧</text>
+<text x="102" y="1249" font-size="24" fill="#192739" font-weight="700" text-anchor="start">TRACK　走行表示とPIT</text>
 <rect x="45" y="1268" width="300" height="55" rx="7" fill="#115785"/>
-<text x="195" y="1302" font-size="19" fill="white" font-weight="600" text-anchor="middle">9部位から選択</text>
+<text x="195" y="1302" font-size="19" fill="white" font-weight="600" text-anchor="middle">TRACK 1 / 2</text>
 <path d="M354 1295h24m-8 -8l8 8 -8 8" stroke="#637d91" stroke-width="2.6" fill="none"/>
 <rect x="389" y="1268" width="300" height="55" rx="7" fill="#f3f6fa"/>
 <text x="539" y="1302" font-size="19" fill="#152b3e" font-weight="600" text-anchor="middle">PUSH</text>
 <path d="M698 1295h24m-8 -8l8 8 -8 8" stroke="#637d91" stroke-width="2.6" fill="none"/>
 <rect x="733" y="1268" width="300" height="55" rx="7" fill="#e7f4f4"/>
-<text x="883" y="1302" font-size="19" fill="#152b3e" font-weight="600" text-anchor="middle">構造図</text>
+<text x="883" y="1302" font-size="19" fill="#152b3e" font-weight="600" text-anchor="middle">TRACK MENU</text>
 <rect x="45" y="1337" width="300" height="55" rx="7" fill="#115785"/>
-<text x="195" y="1371" font-size="19" fill="white" font-weight="600" text-anchor="middle">構造図</text>
+<text x="195" y="1371" font-size="19" fill="white" font-weight="600" text-anchor="middle">レイアウト</text>
 <path d="M354 1364h24m-8 -8l8 8 -8 8" stroke="#637d91" stroke-width="2.6" fill="none"/>
 <rect x="389" y="1337" width="300" height="55" rx="7" fill="#f3f6fa"/>
-<text x="539" y="1371" font-size="19" fill="#152b3e" font-weight="600" text-anchor="middle">PUSH</text>
+<text x="539" y="1371" font-size="19" fill="#152b3e" font-weight="600" text-anchor="middle">TRACK 1 / 2</text>
 <path d="M698 1364h24m-8 -8l8 8 -8 8" stroke="#637d91" stroke-width="2.6" fill="none"/>
 <rect x="733" y="1337" width="300" height="55" rx="7" fill="#e7f4f4"/>
-<text x="883" y="1371" font-size="19" fill="#152b3e" font-weight="600" text-anchor="middle">項目一覧</text>
+<text x="883" y="1371" font-size="19" fill="#152b3e" font-weight="600" text-anchor="middle">選択した画面へ</text>
 <rect x="45" y="1406" width="300" height="55" rx="7" fill="#115785"/>
-<text x="195" y="1440" font-size="19" fill="white" font-weight="600" text-anchor="middle">項目一覧</text>
+<text x="195" y="1440" font-size="19" fill="white" font-weight="600" text-anchor="middle">表示モード</text>
 <path d="M354 1433h24m-8 -8l8 8 -8 8" stroke="#637d91" stroke-width="2.6" fill="none"/>
 <rect x="389" y="1406" width="300" height="55" rx="7" fill="#f3f6fa"/>
-<text x="539" y="1440" font-size="19" fill="#152b3e" font-weight="600" text-anchor="middle">PUSH</text>
+<text x="539" y="1440" font-size="19" fill="#152b3e" font-weight="600" text-anchor="middle">AUTO / RACE / PIT</text>
 <path d="M698 1433h24m-8 -8l8 8 -8 8" stroke="#637d91" stroke-width="2.6" fill="none"/>
 <rect x="733" y="1406" width="300" height="55" rx="7" fill="#e7f4f4"/>
-<text x="883" y="1440" font-size="19" fill="#152b3e" font-weight="600" text-anchor="middle">構造図</text>
+<text x="883" y="1440" font-size="19" fill="#152b3e" font-weight="600" text-anchor="middle">表示を切替</text>
 <rect x="45" y="1475" width="300" height="55" rx="7" fill="#115785"/>
-<text x="195" y="1509" font-size="19" fill="white" font-weight="600" text-anchor="middle">メニューを並べ替える</text>
+<text x="195" y="1509" font-size="19" fill="white" font-weight="600" text-anchor="middle">PIT 切替時間</text>
 <path d="M354 1502h24m-8 -8l8 8 -8 8" stroke="#637d91" stroke-width="2.6" fill="none"/>
 <rect x="389" y="1475" width="300" height="55" rx="7" fill="#f3f6fa"/>
-<text x="539" y="1509" font-size="19" fill="#152b3e" font-weight="600" text-anchor="middle">2部位を選択</text>
+<text x="539" y="1509" font-size="19" fill="#152b3e" font-weight="600" text-anchor="middle">1〜60秒</text>
 <path d="M698 1502h24m-8 -8l8 8 -8 8" stroke="#637d91" stroke-width="2.6" fill="none"/>
 <rect x="733" y="1475" width="300" height="55" rx="7" fill="#e7f4f4"/>
-<text x="883" y="1509" font-size="19" fill="#152b3e" font-weight="600" text-anchor="middle">順序を交換</text>
-<text x="48" y="1578" font-size="17" fill="#435870" font-weight="500" text-anchor="start">回転で図の切替や項目の移動ができます。動きは説明用の模式表示です。</text>
-<rect x="22" y="1617" width="1036" height="391" rx="13" fill="white"/>
-<text x="48" y="1658" font-size="22" fill="#115785" font-weight="800" text-anchor="start">05</text>
-<text x="102" y="1658" font-size="24" fill="#192739" font-weight="700" text-anchor="start">SETTINGS　設定と更新</text>
-<rect x="45" y="1677" width="300" height="55" rx="7" fill="#115785"/>
-<text x="195" y="1711" font-size="19" fill="white" font-weight="600" text-anchor="middle">表示 / Language</text>
-<path d="M354 1704h24m-8 -8l8 8 -8 8" stroke="#637d91" stroke-width="2.6" fill="none"/>
-<rect x="389" y="1677" width="300" height="55" rx="7" fill="#f3f6fa"/>
-<text x="539" y="1711" font-size="19" fill="#152b3e" font-weight="600" text-anchor="middle">日本語・英語・ドイツ語</text>
-<path d="M698 1704h24m-8 -8l8 8 -8 8" stroke="#637d91" stroke-width="2.6" fill="none"/>
-<rect x="733" y="1677" width="300" height="55" rx="7" fill="#e7f4f4"/>
-<text x="883" y="1711" font-size="19" fill="#152b3e" font-weight="600" text-anchor="middle">画面の言語を変更</text>
-<rect x="45" y="1746" width="300" height="55" rx="7" fill="#115785"/>
-<text x="195" y="1780" font-size="19" fill="white" font-weight="600" text-anchor="middle">表示単位</text>
-<path d="M354 1773h24m-8 -8l8 8 -8 8" stroke="#637d91" stroke-width="2.6" fill="none"/>
-<rect x="389" y="1746" width="300" height="55" rx="7" fill="#f3f6fa"/>
-<text x="539" y="1780" font-size="19" fill="#152b3e" font-weight="600" text-anchor="middle">一括または個別</text>
-<path d="M698 1773h24m-8 -8l8 8 -8 8" stroke="#637d91" stroke-width="2.6" fill="none"/>
-<rect x="733" y="1746" width="300" height="55" rx="7" fill="#e7f4f4"/>
-<text x="883" y="1780" font-size="19" fill="#152b3e" font-weight="600" text-anchor="middle">表示に反映</text>
+<text x="883" y="1509" font-size="19" fill="#152b3e" font-weight="600" text-anchor="middle">PUSHで保存</text>
+<rect x="45" y="1544" width="300" height="55" rx="7" fill="#115785"/>
+<text x="195" y="1578" font-size="19" fill="white" font-weight="600" text-anchor="middle">計測詳細</text>
+<path d="M354 1571h24m-8 -8l8 8 -8 8" stroke="#637d91" stroke-width="2.6" fill="none"/>
+<rect x="389" y="1544" width="300" height="55" rx="7" fill="#f3f6fa"/>
+<text x="539" y="1578" font-size="19" fill="#152b3e" font-weight="600" text-anchor="middle">現在値・最高値</text>
+<path d="M698 1571h24m-8 -8l8 8 -8 8" stroke="#637d91" stroke-width="2.6" fill="none"/>
+<rect x="733" y="1544" width="300" height="55" rx="7" fill="#e7f4f4"/>
+<text x="883" y="1578" font-size="19" fill="#152b3e" font-weight="600" text-anchor="middle">戻る</text>
+<rect x="45" y="1613" width="300" height="55" rx="7" fill="#115785"/>
+<text x="195" y="1647" font-size="19" fill="white" font-weight="600" text-anchor="middle">警告設定</text>
+<path d="M354 1640h24m-8 -8l8 8 -8 8" stroke="#637d91" stroke-width="2.6" fill="none"/>
+<rect x="389" y="1613" width="300" height="55" rx="7" fill="#f3f6fa"/>
+<text x="539" y="1647" font-size="19" fill="#152b3e" font-weight="600" text-anchor="middle">7項目</text>
+<path d="M698 1640h24m-8 -8l8 8 -8 8" stroke="#637d91" stroke-width="2.6" fill="none"/>
+<rect x="733" y="1613" width="300" height="55" rx="7" fill="#e7f4f4"/>
+<text x="883" y="1647" font-size="19" fill="#152b3e" font-weight="600" text-anchor="middle">しきい値を確認</text>
+<text x="48" y="1716" font-size="17" fill="#435870" font-weight="500" text-anchor="start">TRACKの警告は初期ONです。しきい値は表示確認用です。</text>
+<rect x="22" y="1755" width="1036" height="391" rx="13" fill="white"/>
+<text x="48" y="1796" font-size="22" fill="#115785" font-weight="800" text-anchor="start">05</text>
+<text x="102" y="1796" font-size="24" fill="#192739" font-weight="700" text-anchor="start">SYSTEM　構造と一覧</text>
 <rect x="45" y="1815" width="300" height="55" rx="7" fill="#115785"/>
-<text x="195" y="1849" font-size="19" fill="white" font-weight="600" text-anchor="middle">USB から更新</text>
+<text x="195" y="1849" font-size="19" fill="white" font-weight="600" text-anchor="middle">9部位から選択</text>
 <path d="M354 1842h24m-8 -8l8 8 -8 8" stroke="#637d91" stroke-width="2.6" fill="none"/>
 <rect x="389" y="1815" width="300" height="55" rx="7" fill="#f3f6fa"/>
-<text x="539" y="1849" font-size="19" fill="#152b3e" font-weight="600" text-anchor="middle">ファイル選択 → 検証</text>
+<text x="539" y="1849" font-size="19" fill="#152b3e" font-weight="600" text-anchor="middle">PUSH</text>
 <path d="M698 1842h24m-8 -8l8 8 -8 8" stroke="#637d91" stroke-width="2.6" fill="none"/>
 <rect x="733" y="1815" width="300" height="55" rx="7" fill="#e7f4f4"/>
-<text x="883" y="1849" font-size="19" fill="#152b3e" font-weight="600" text-anchor="middle">確認 → 更新</text>
+<text x="883" y="1849" font-size="19" fill="#152b3e" font-weight="600" text-anchor="middle">構造図</text>
 <rect x="45" y="1884" width="300" height="55" rx="7" fill="#115785"/>
-<text x="195" y="1918" font-size="19" fill="white" font-weight="600" text-anchor="middle">前のバージョンに戻す</text>
+<text x="195" y="1918" font-size="19" fill="white" font-weight="600" text-anchor="middle">構造図</text>
 <path d="M354 1911h24m-8 -8l8 8 -8 8" stroke="#637d91" stroke-width="2.6" fill="none"/>
 <rect x="389" y="1884" width="300" height="55" rx="7" fill="#f3f6fa"/>
-<text x="539" y="1918" font-size="19" fill="#152b3e" font-weight="600" text-anchor="middle">バックアップ確認</text>
+<text x="539" y="1918" font-size="19" fill="#152b3e" font-weight="600" text-anchor="middle">PUSH</text>
 <path d="M698 1911h24m-8 -8l8 8 -8 8" stroke="#637d91" stroke-width="2.6" fill="none"/>
 <rect x="733" y="1884" width="300" height="55" rx="7" fill="#e7f4f4"/>
-<text x="883" y="1918" font-size="19" fill="#152b3e" font-weight="600" text-anchor="middle">確認 → 復元</text>
-<text x="48" y="1987" font-size="17" fill="#435870" font-weight="500" text-anchor="start">音声案内は英語です。復元には有効なバックアップが必要です。</text>
-<rect x="22" y="2026" width="1036" height="460" rx="13" fill="white"/>
-<text x="48" y="2067" font-size="22" fill="#115785" font-weight="800" text-anchor="start">06</text>
-<text x="102" y="2067" font-size="24" fill="#192739" font-weight="700" text-anchor="start">LIVE DATA　通信と記録</text>
-<rect x="45" y="2086" width="300" height="55" rx="7" fill="#115785"/>
-<text x="195" y="2120" font-size="19" fill="white" font-weight="600" text-anchor="middle">DID 開始／停止</text>
-<path d="M354 2113h24m-8 -8l8 8 -8 8" stroke="#637d91" stroke-width="2.6" fill="none"/>
-<rect x="389" y="2086" width="300" height="55" rx="7" fill="#f3f6fa"/>
-<text x="539" y="2120" font-size="19" fill="#152b3e" font-weight="600" text-anchor="middle">PUSH</text>
-<path d="M698 2113h24m-8 -8l8 8 -8 8" stroke="#637d91" stroke-width="2.6" fill="none"/>
-<rect x="733" y="2086" width="300" height="55" rx="7" fill="#e7f4f4"/>
-<text x="883" y="2120" font-size="19" fill="#152b3e" font-weight="600" text-anchor="middle">読み取り切替</text>
-<rect x="45" y="2155" width="300" height="55" rx="7" fill="#115785"/>
-<text x="195" y="2189" font-size="19" fill="white" font-weight="600" text-anchor="middle">接続設定</text>
-<path d="M354 2182h24m-8 -8l8 8 -8 8" stroke="#637d91" stroke-width="2.6" fill="none"/>
-<rect x="389" y="2155" width="300" height="55" rx="7" fill="#f3f6fa"/>
-<text x="539" y="2189" font-size="19" fill="#152b3e" font-weight="600" text-anchor="middle">経路・再接続</text>
-<path d="M698 2182h24m-8 -8l8 8 -8 8" stroke="#637d91" stroke-width="2.6" fill="none"/>
-<rect x="733" y="2155" width="300" height="55" rx="7" fill="#e7f4f4"/>
-<text x="883" y="2189" font-size="19" fill="#152b3e" font-weight="600" text-anchor="middle">戻る → 接続設定の行</text>
+<text x="883" y="1918" font-size="19" fill="#152b3e" font-weight="600" text-anchor="middle">項目一覧</text>
+<rect x="45" y="1953" width="300" height="55" rx="7" fill="#115785"/>
+<text x="195" y="1987" font-size="19" fill="white" font-weight="600" text-anchor="middle">項目一覧</text>
+<path d="M354 1980h24m-8 -8l8 8 -8 8" stroke="#637d91" stroke-width="2.6" fill="none"/>
+<rect x="389" y="1953" width="300" height="55" rx="7" fill="#f3f6fa"/>
+<text x="539" y="1987" font-size="19" fill="#152b3e" font-weight="600" text-anchor="middle">PUSH</text>
+<path d="M698 1980h24m-8 -8l8 8 -8 8" stroke="#637d91" stroke-width="2.6" fill="none"/>
+<rect x="733" y="1953" width="300" height="55" rx="7" fill="#e7f4f4"/>
+<text x="883" y="1987" font-size="19" fill="#152b3e" font-weight="600" text-anchor="middle">構造図</text>
+<rect x="45" y="2022" width="300" height="55" rx="7" fill="#115785"/>
+<text x="195" y="2056" font-size="19" fill="white" font-weight="600" text-anchor="middle">メニューを並べ替える</text>
+<path d="M354 2049h24m-8 -8l8 8 -8 8" stroke="#637d91" stroke-width="2.6" fill="none"/>
+<rect x="389" y="2022" width="300" height="55" rx="7" fill="#f3f6fa"/>
+<text x="539" y="2056" font-size="19" fill="#152b3e" font-weight="600" text-anchor="middle">2部位を選択</text>
+<path d="M698 2049h24m-8 -8l8 8 -8 8" stroke="#637d91" stroke-width="2.6" fill="none"/>
+<rect x="733" y="2022" width="300" height="55" rx="7" fill="#e7f4f4"/>
+<text x="883" y="2056" font-size="19" fill="#152b3e" font-weight="600" text-anchor="middle">順序を交換</text>
+<text x="48" y="2125" font-size="17" fill="#435870" font-weight="500" text-anchor="start">エンジン・冷却は主図と一覧をPUSHで切り替えます。</text>
+<rect x="22" y="2164" width="1036" height="391" rx="13" fill="white"/>
+<text x="48" y="2205" font-size="22" fill="#115785" font-weight="800" text-anchor="start">06</text>
+<text x="102" y="2205" font-size="24" fill="#192739" font-weight="700" text-anchor="start">SETTINGS　設定と更新</text>
 <rect x="45" y="2224" width="300" height="55" rx="7" fill="#115785"/>
-<text x="195" y="2258" font-size="19" fill="white" font-weight="600" text-anchor="middle">基本／追加データ</text>
+<text x="195" y="2258" font-size="19" fill="white" font-weight="600" text-anchor="middle">表示 / Language</text>
 <path d="M354 2251h24m-8 -8l8 8 -8 8" stroke="#637d91" stroke-width="2.6" fill="none"/>
 <rect x="389" y="2224" width="300" height="55" rx="7" fill="#f3f6fa"/>
-<text x="539" y="2258" font-size="19" fill="#152b3e" font-weight="600" text-anchor="middle">PUSH</text>
+<text x="539" y="2258" font-size="19" fill="#152b3e" font-weight="600" text-anchor="middle">12言語</text>
 <path d="M698 2251h24m-8 -8l8 8 -8 8" stroke="#637d91" stroke-width="2.6" fill="none"/>
 <rect x="733" y="2224" width="300" height="55" rx="7" fill="#e7f4f4"/>
-<text x="883" y="2258" font-size="19" fill="#152b3e" font-weight="600" text-anchor="middle">表示項目を切替</text>
+<text x="883" y="2258" font-size="19" fill="#152b3e" font-weight="600" text-anchor="middle">画面の言語を変更</text>
 <rect x="45" y="2293" width="300" height="55" rx="7" fill="#115785"/>
-<text x="195" y="2327" font-size="19" fill="white" font-weight="600" text-anchor="middle">USB ログ</text>
+<text x="195" y="2327" font-size="19" fill="white" font-weight="600" text-anchor="middle">表示単位</text>
 <path d="M354 2320h24m-8 -8l8 8 -8 8" stroke="#637d91" stroke-width="2.6" fill="none"/>
 <rect x="389" y="2293" width="300" height="55" rx="7" fill="#f3f6fa"/>
-<text x="539" y="2327" font-size="19" fill="#152b3e" font-weight="600" text-anchor="middle">保存</text>
+<text x="539" y="2327" font-size="19" fill="#152b3e" font-weight="600" text-anchor="middle">一括または個別</text>
 <path d="M698 2320h24m-8 -8l8 8 -8 8" stroke="#637d91" stroke-width="2.6" fill="none"/>
 <rect x="733" y="2293" width="300" height="55" rx="7" fill="#e7f4f4"/>
-<text x="883" y="2327" font-size="19" fill="#152b3e" font-weight="600" text-anchor="middle">結果表示</text>
+<text x="883" y="2327" font-size="19" fill="#152b3e" font-weight="600" text-anchor="middle">表示に反映</text>
 <rect x="45" y="2362" width="300" height="55" rx="7" fill="#115785"/>
-<text x="195" y="2396" font-size="19" fill="white" font-weight="600" text-anchor="middle">HUD / METER・入力確認</text>
+<text x="195" y="2396" font-size="19" fill="white" font-weight="600" text-anchor="middle">USB から更新</text>
 <path d="M354 2389h24m-8 -8l8 8 -8 8" stroke="#637d91" stroke-width="2.6" fill="none"/>
 <rect x="389" y="2362" width="300" height="55" rx="7" fill="#f3f6fa"/>
-<text x="539" y="2396" font-size="19" fill="#152b3e" font-weight="600" text-anchor="middle">PUSH</text>
+<text x="539" y="2396" font-size="19" fill="#152b3e" font-weight="600" text-anchor="middle">ファイル選択 → 検証</text>
 <path d="M698 2389h24m-8 -8l8 8 -8 8" stroke="#637d91" stroke-width="2.6" fill="none"/>
 <rect x="733" y="2362" width="300" height="55" rx="7" fill="#e7f4f4"/>
-<text x="883" y="2396" font-size="19" fill="#152b3e" font-weight="600" text-anchor="middle">各画面 → 戻る</text>
-<text x="48" y="2465" font-size="17" fill="#435870" font-weight="500" text-anchor="start">下段の操作は6項目です。HUD / METER はプレビューです。</text></svg>
+<text x="883" y="2396" font-size="19" fill="#152b3e" font-weight="600" text-anchor="middle">確認 → 更新</text>
+<rect x="45" y="2431" width="300" height="55" rx="7" fill="#115785"/>
+<text x="195" y="2465" font-size="19" fill="white" font-weight="600" text-anchor="middle">前のバージョンに戻す</text>
+<path d="M354 2458h24m-8 -8l8 8 -8 8" stroke="#637d91" stroke-width="2.6" fill="none"/>
+<rect x="389" y="2431" width="300" height="55" rx="7" fill="#f3f6fa"/>
+<text x="539" y="2465" font-size="19" fill="#152b3e" font-weight="600" text-anchor="middle">バックアップ確認</text>
+<path d="M698 2458h24m-8 -8l8 8 -8 8" stroke="#637d91" stroke-width="2.6" fill="none"/>
+<rect x="733" y="2431" width="300" height="55" rx="7" fill="#e7f4f4"/>
+<text x="883" y="2465" font-size="19" fill="#152b3e" font-weight="600" text-anchor="middle">確認 → 復元</text>
+<text x="48" y="2534" font-size="17" fill="#435870" font-weight="500" text-anchor="start">音声案内は英語です。復元には有効なバックアップが必要です。</text>
+<rect x="22" y="2573" width="1036" height="460" rx="13" fill="white"/>
+<text x="48" y="2614" font-size="22" fill="#115785" font-weight="800" text-anchor="start">07</text>
+<text x="102" y="2614" font-size="24" fill="#192739" font-weight="700" text-anchor="start">SETTINGS → LIVE DATA　通信と記録</text>
+<rect x="45" y="2633" width="300" height="55" rx="7" fill="#115785"/>
+<text x="195" y="2667" font-size="19" fill="white" font-weight="600" text-anchor="middle">診断開始／停止</text>
+<path d="M354 2660h24m-8 -8l8 8 -8 8" stroke="#637d91" stroke-width="2.6" fill="none"/>
+<rect x="389" y="2633" width="300" height="55" rx="7" fill="#f3f6fa"/>
+<text x="539" y="2667" font-size="19" fill="#152b3e" font-weight="600" text-anchor="middle">PUSH</text>
+<path d="M698 2660h24m-8 -8l8 8 -8 8" stroke="#637d91" stroke-width="2.6" fill="none"/>
+<rect x="733" y="2633" width="300" height="55" rx="7" fill="#e7f4f4"/>
+<text x="883" y="2667" font-size="19" fill="#152b3e" font-weight="600" text-anchor="middle">読み取り切替</text>
+<rect x="45" y="2702" width="300" height="55" rx="7" fill="#115785"/>
+<text x="195" y="2736" font-size="19" fill="white" font-weight="600" text-anchor="middle">接続設定</text>
+<path d="M354 2729h24m-8 -8l8 8 -8 8" stroke="#637d91" stroke-width="2.6" fill="none"/>
+<rect x="389" y="2702" width="300" height="55" rx="7" fill="#f3f6fa"/>
+<text x="539" y="2736" font-size="19" fill="#152b3e" font-weight="600" text-anchor="middle">経路・再接続</text>
+<path d="M698 2729h24m-8 -8l8 8 -8 8" stroke="#637d91" stroke-width="2.6" fill="none"/>
+<rect x="733" y="2702" width="300" height="55" rx="7" fill="#e7f4f4"/>
+<text x="883" y="2736" font-size="19" fill="#152b3e" font-weight="600" text-anchor="middle">戻る → 接続設定の行</text>
+<rect x="45" y="2771" width="300" height="55" rx="7" fill="#115785"/>
+<text x="195" y="2805" font-size="19" fill="white" font-weight="600" text-anchor="middle">基本／追加データ</text>
+<path d="M354 2798h24m-8 -8l8 8 -8 8" stroke="#637d91" stroke-width="2.6" fill="none"/>
+<rect x="389" y="2771" width="300" height="55" rx="7" fill="#f3f6fa"/>
+<text x="539" y="2805" font-size="19" fill="#152b3e" font-weight="600" text-anchor="middle">PUSH</text>
+<path d="M698 2798h24m-8 -8l8 8 -8 8" stroke="#637d91" stroke-width="2.6" fill="none"/>
+<rect x="733" y="2771" width="300" height="55" rx="7" fill="#e7f4f4"/>
+<text x="883" y="2805" font-size="19" fill="#152b3e" font-weight="600" text-anchor="middle">表示項目を切替</text>
+<rect x="45" y="2840" width="300" height="55" rx="7" fill="#115785"/>
+<text x="195" y="2874" font-size="19" fill="white" font-weight="600" text-anchor="middle">USB ログ</text>
+<path d="M354 2867h24m-8 -8l8 8 -8 8" stroke="#637d91" stroke-width="2.6" fill="none"/>
+<rect x="389" y="2840" width="300" height="55" rx="7" fill="#f3f6fa"/>
+<text x="539" y="2874" font-size="19" fill="#152b3e" font-weight="600" text-anchor="middle">保存</text>
+<path d="M698 2867h24m-8 -8l8 8 -8 8" stroke="#637d91" stroke-width="2.6" fill="none"/>
+<rect x="733" y="2840" width="300" height="55" rx="7" fill="#e7f4f4"/>
+<text x="883" y="2874" font-size="19" fill="#152b3e" font-weight="600" text-anchor="middle">結果表示</text>
+<rect x="45" y="2909" width="300" height="55" rx="7" fill="#115785"/>
+<text x="195" y="2943" font-size="19" fill="white" font-weight="600" text-anchor="middle">HUD / METER・入力確認</text>
+<path d="M354 2936h24m-8 -8l8 8 -8 8" stroke="#637d91" stroke-width="2.6" fill="none"/>
+<rect x="389" y="2909" width="300" height="55" rx="7" fill="#f3f6fa"/>
+<text x="539" y="2943" font-size="19" fill="#152b3e" font-weight="600" text-anchor="middle">PUSH</text>
+<path d="M698 2936h24m-8 -8l8 8 -8 8" stroke="#637d91" stroke-width="2.6" fill="none"/>
+<rect x="733" y="2909" width="300" height="55" rx="7" fill="#e7f4f4"/>
+<text x="883" y="2943" font-size="19" fill="#152b3e" font-weight="600" text-anchor="middle">各画面 → 戻る</text>
+<text x="48" y="3012" font-size="17" fill="#435870" font-weight="500" text-anchor="start">下段の操作は6項目です。HUD / METER はプレビューです。</text></svg>

@@ -1,4 +1,4 @@
-# Supra Live v0.8.6 · MOST / QNX
+# Supra Live v0.8.7 · MOST / QNX
 
 MOSTのデータ読取・ダイヤル入力とQNXの起動に使うソースを収録しています。DSIクライアントと関連ヘッダー8件、診断と入力関連5件、[QNX起動コード](nbt-toolchain/README.md)1件です。独自の描画や音声などを含むアプリ全体のビルドには使えません。
 

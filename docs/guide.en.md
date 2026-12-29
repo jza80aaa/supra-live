@@ -1,4 +1,4 @@
-# Supra Live v0.8.6 | First installation and USB updates
+# Supra Live v0.8.7 | First installation and USB updates
 
 [日本語](guide.md) · **English** · [Overview](../README.en.md) · [Installation reports and FAQ](faq.en.md)
 
@@ -34,19 +34,21 @@ Neither tool is bundled. Their use with Supra Live has not been verified in a ve
 
 **For USB updates from an existing installation**, the connection hardware and SSH setup above are unnecessary.
 
+R7 has been tested in PC simulations. In-car operation and recovery with R7 remain unverified. Installer screenshots show an earlier package. Verify v0.8.7-r7 before proceeding.
+
 ## 1. Choose the update method
 
-Download the files from [v0.8.6](https://github.com/jza80aaa/supra-live/releases/tag/v0.8.6). Use **one** method.
+Download the files from [v0.8.7](https://github.com/jza80aaa/supra-live/releases/tag/v0.8.7). Use **one** method.
 
 | Situation | Files |
 | --- | --- |
-| First installation or inaccessible menu | `SupraLive-Installer-v0.4.14-Windows-x64.zip` and `Supra-Live-v0.8.6-QNX.zip` |
-| Updating from v0.8.5 in Supra Live | `SupraLive-v0.8.6.update` |
+| First installation or inaccessible menu | `SupraLive-Installer-v0.4.14-Windows-x64.zip` and `Supra-Live-v0.8.7-QNX-r7.zip` |
+| Updating from v0.8.6 in Supra Live | `SupraLive-v0.8.7-r7.update` |
 
 Compare each download with SHA256SUMS using PowerShell. Stop on a mismatch. Source archives are for developers.
 
 ~~~powershell
-Get-FileHash -Algorithm SHA256 -LiteralPath .\Supra-Live-v0.8.6-QNX.zip
+Get-FileHash -Algorithm SHA256 -LiteralPath .\Supra-Live-v0.8.7-QNX-r7.zip
 ~~~
 
 ## 2. Windows installation
@@ -56,7 +58,7 @@ Windows x64 and .NET Framework 4.8 are required. The EXE is unsigned. The signat
 ![Installer with connection details omitted](../images/installer-en.png)
 
 1. Park, return to the factory interface and close both apps. Ensure you have stable power, authorized SSH and a recovery plan. Extract only the Windows ZIP. Keep both DLLs and the licenses directory with SupraLive-Installer.exe.
-2. Choose the language at the top right. Choose the unopened vehicle ZIP. Confirm **Supra Live v0.8.6-r10**, signature verification and **#243**. This installer also recognizes DID Check (#244), distributed separately.
+2. Choose the language at the top right. Choose the unopened vehicle ZIP. Confirm **Supra Live v0.8.7-r7**, signature verification and **#243**. This installer also recognizes DID Check (#244), distributed separately.
 3. Check the preset address and username for your unit and enter the password. Saving connection details is optional and tied to the Windows user. The screenshot omits connection fields. Check the host key against a trusted record.
 4. Select **Install** for both a first installation and an update. Review the proposed action and target. Cancel if they differ from what you expect. Wait for verification to finish and keep the automatic app backup. The uninstall button removes the selected app.
 5. Version 0.4.14 has **no manual restore button**. An app backup is not a full system image. Check Vehicle Information for Supra Live. If it is missing after iDrive restarts, check the three settings below before reinstalling.
@@ -77,12 +79,12 @@ Check **HU_NBT2 (NBT Evo) → 3000 HMI** in BimmerCode (Expert Mode) or E-Sys. T
 
 If all three are already `aktiv`, leave them unchanged. Before making any changes, back up the original coding. After any changes, restart iDrive and check **Vehicle Information → Supra Live** again.
 
-## 3. USB update from v0.8.5
+## 3. USB update from v0.8.6
 
-1. Put only the intended .update file at the USB root. In Supra Live, open SETTINGS and select the USB update option (USB から更新).
-2. Choose v0.8.6 and press PUSH. After verification confirm R10, then press again within 30 seconds. Turn the dial to cancel before writing. Leave power and USB connected until completion.
-3. The same build and older builds are rejected. If a valid backup exists and the app is accessible, select SETTINGS → Restore previous version in v0.8.6.
+1. Put only the intended .update file at the USB root. In Supra Live, open SETTINGS and select Update via USB.
+2. Choose v0.8.7 and press PUSH. After verification confirm R7, then press again within 30 seconds. Turn the dial to cancel before writing. Leave power and USB connected until completion.
+3. The same build and earlier app versions are rejected by the normal updater. If a valid backup exists and the app is accessible, select SETTINGS → Restore previous version in v0.8.7.
 
 ## 4. First launch
 
-Open Vehicle Information → Supra Live. Choose the interface language and check LIVE DATA. Diagnostic reads start automatically using the saved route. Select Stop DID to stop them for this session. Only AUTO can change routes. Check the values, audio and EXIT while parked. USB logs may contain connection information.
+Open Vehicle Information → Supra Live. Choose the interface language and check LIVE DATA. Diagnostic reads start in AUTO on every launch. Select SETTINGS → LIVE DATA → Stop diagnostics to stop them for this session. Only AUTO can change routes. Check the values, audio and EXIT while parked. USB logs may contain connection information.

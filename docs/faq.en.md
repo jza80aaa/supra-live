@@ -1,8 +1,8 @@
-# Supra Live v0.8.6 installation reports and FAQ
+# Supra Live v0.8.7 installation reports and FAQ
 
 [日本語](faq.md) · **English** · [Overview](../README.en.md) · [Installation guide](guide.en.md) · [Screen navigation](navigation.en.md)
 
-[Vehicle tests](#vehicles) · [Before installing](#install) · [Removal and recovery](#recovery) · [Dealer updates](#dealer) · [Known issues](#issues) · [Plans for v0.8.7](#next)
+[Vehicle tests](#vehicles) · [Before installing](#install) · [Removal and recovery](#recovery) · [Dealer updates](#dealer) · [Known issues](#issues) · [R7 test coverage](#r7)
 
 <a id="vehicles"></a>
 
@@ -12,6 +12,7 @@ Owners in **Japan, the United States, Australia, Italy, Saudi Arabia, the United
 
 | Vehicle and version | What was observed |
 | --- | --- |
+| v0.8.7 R7 | PC simulations. In-car operation and recovery with R7 remain unverified. |
 | Japanese-market GR Supra 3.0 development car (B58, six-speed manual) · v0.8.6 R10 with Windows installer v0.4.14 | Installation completed and Supra Live appeared in the factory Vehicle Information menu after iDrive restarted. |
 | Another Japanese-market car, exact build unconfirmed | The menu entry appeared after the first installation without NBT App Manager installed. |
 | In-car development tests of v0.8.5 | R5 and R6 displayed live readings including engine speed and fuel rail pressure. Turning the dial and pressing it to confirm worked in R12. The release build, R13, was also tested in the car. |
@@ -21,7 +22,7 @@ The development car has NBT Evo (iDrive 6), `NBTevo_T22181I`, QNX 6.5 ARM and a 
 
 ### Which images or videos show a real car?
 
-In-car recordings of startup and the gauges show an earlier development build. The app screenshots in the README and navigation guide use simulated data rendered on a PC. The [intro clip](../images/startup.mp4) shows the animation alone. It cannot tell you how long the car takes to launch the app or how fast readings arrive. Installer screenshots show the Windows interface.
+In-car recordings of startup and the gauges show an earlier development build. The app screenshots in the README and navigation guide were rendered on a PC. Some lubrication and rear differential readings reproduce previously recorded responses. The [intro clip](../images/startup.mp4) shows the animation alone. It cannot tell you how long the car takes to launch the app or how fast readings arrive. Installer screenshots show the Windows interface.
 
 <a id="install"></a>
 
@@ -29,7 +30,7 @@ In-car recordings of startup and the gauges show an earlier development build. T
 
 ### Will it work outside Japan? Which languages can I use?
 
-There are successful installations outside Japan. Check your head unit, firmware, display resolution, connection and recovery options against the [installation guide](guide.en.md). Region and language alone cannot establish compatibility. The v0.8.6 app and Windows installer v0.4.14 offer **Japanese, English and German**. Voice prompts are in English. Change units in SETTINGS.
+There are successful installations outside Japan. Check your head unit, firmware, display resolution, connection and recovery options against the [installation guide](guide.en.md). Region and language alone cannot establish compatibility. The 12 interface languages in v0.8.7 are Japanese, English, German, Italian, French, Spanish, Traditional and Simplified Chinese, Korean, Arabic, Polish and Thai. Voice prompts remain in English. Windows installer v0.4.14 offers **Japanese, English and German**. Change units in SETTINGS.
 
 ### Do I need NBT App Manager? Can I use a Mac?
 
@@ -52,7 +53,7 @@ The installer verifies the files on the head unit. Check the factory menu after 
 ### How do I uninstall with Windows?
 
 1. Park, ensure stable power and verify SSH access and your recovery plan. Close Supra Live and DID Check and return to the factory interface.
-2. Follow the [Windows setup steps](guide.en.md) to open installer v0.4.14. Select **Choose app** and pick `Supra-Live-v0.8.6-QNX.zip` without extracting it. Check the signature and verify **Supra Live #243**. DID Check is #244.
+2. Follow the [Windows setup steps](guide.en.md) to open installer v0.4.14. Select **Choose app** and pick `Supra-Live-v0.8.7-QNX-r7.zip` without extracting it. Check the signature and verify **Supra Live #243**. DID Check is #244.
 3. Select **Uninstall** and review the items listed for removal. Cancel if anything is unexpected. Maintain power until completion and retain the pre-change backup on the PC.
 
 ### Does the automatic backup guarantee recovery?
@@ -75,16 +76,15 @@ Ask the dealer what the work involves. We have not verified whether the app, SSH
 
 - **A tap makes a sound but nothing happens.** Some head units do not deliver taps to the app. Turn the dial and press to confirm. Tilt, BACK and OPTION can also trigger the factory interface. Use the app’s Back and EXIT controls.
 - **Too many readings?** While parked, try DRIVE → PUSH → Change layout → C for two large gauges. Choose individual readings in A–C. RPM is engine speed, BOOST is boost pressure, FUEL RAIL is high-side fuel pressure and λ (lambda) is the actual air–fuel ratio divided by the stoichiometric ratio.
-- **Readings are blank or stop updating.** Availability and timing vary by vehicle and connection. Treat missing data as unknown. Check the connection and whether reads have been stopped in LIVE DATA. DID means data identifier. **Stop DID** pauses diagnostic reads for the current session.
-- **HUD / METER** is a center-screen preview in the standard edition. All warning thresholds are off by default. Follow the vehicle’s own warnings and operate the app only while parked.
+- **Readings are blank or stop updating.** Availability and timing vary by vehicle and connection. Treat missing data as unknown. Check the connection and whether reads have been stopped in SETTINGS → LIVE DATA. DID means data identifier. **Stop diagnostics** pauses diagnostic reads for the current session.
+- **HUD / METER** is a center-screen preview in the standard edition. DRIVE alerts default to off. TRACK alerts default to on. Follow the vehicle’s own warnings and operate the app only while parked.
 
-<a id="next"></a>
+<a id="r7"></a>
 
-## What is planned for v0.8.7?
+## v0.8.7 R7 test coverage and limitations
 
-These changes are in development and have been tested on a PC. In-car results, final features and release timing remain unconfirmed.
+R7 has been tested in PC simulations. In-car operation and recovery with R7 remain unverified.
 
-- **12 interface languages.** Planned additions are Italian, French, Spanish, Traditional Chinese, Korean, Arabic, Simplified Chinese, Polish and Thai. Voice prompts remain in English.
-- **Connection indicators.** Show valid responses per route and distinguish waiting, stopped and retry states. Response counts differ from display frame rate and individual gauge update rates.
-- **Connection recovery.** Clear stale requests when switching SYSTEM views, adjust polling for slow responses and retry temporary disconnections when automatic recovery is enabled. Manual stops stay in effect.
-- **CHRONO gear display.** Improve handling of six-speed manual and eight-speed automatic gear notifications. Show `--` for stale or unrecognized values.
+The public v0.8.6 USB updater rejected an altered file and accepted the signed update. After two confirmations, all four installed files matched the R7 package in the simulation. Windows installer v0.4.14 also verified the R7 signature.
+
+If AUTO does not switch to PIT, select fixed PIT in TRACK MENU while parked. Tire readings are the last values received. Manual gear detection and transmission temperature conversion still need in-car validation. Warning thresholds are illustrative.

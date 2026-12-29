@@ -1,6 +1,18 @@
 # Development history
 
-[日本語](CHANGELOG.md) · **English** · [Project overview](README.en.md) · [In-car results](docs/faq.en.md#vehicles) · [Plans for v0.8.7 (in development)](docs/faq.en.md#next)
+[日本語](CHANGELOG.md) · **English** · [Project overview](README.en.md) · [In-car results](docs/faq.en.md#vehicles) · [R7 test coverage](docs/faq.en.md#r7)
+
+## v0.8.7 R7 · TRACK / PIT
+
+- **TRACK** — TRACK 1 emphasizes oil, coolant and differential temperatures plus oil pressure. TRACK 2 features an RPM bar. Press the dial in TRACK to select layouts, modes, warnings and measurement details.
+- **PIT** — In AUTO, continuous valid zero-speed readings switch the display to PIT after 15 seconds by default, adjustable from 1 to 60 seconds. See elapsed time, peaks and available tire pressures and temperatures. The display returns to RACE when the car moves.
+- **Warnings** — DRIVE alerts default to off and TRACK alerts default to on. Saved settings carry over. TRACK thresholds are illustrative. Oil pressure is absolute. Always follow the vehicle’s own warnings.
+- **Connections** — LIVE DATA has moved to **SETTINGS → LIVE DATA**. Each session starts in AUTO. Initial MOST reads and HSFZ connection setup run in parallel. Manual route and IP choices last for one session. DoIP has been removed. Hz counts valid diagnostic responses in the last second.
+- **DRIVE and SYSTEM** — Revised CHRONO gear display, transmission temperature readings and polling by screen. Lubrication shows the raw oil level sensor reading. The rear differential view adds two supply voltages.
+- **Languages** — Japanese, English, German, Italian, French, Spanish, Traditional and Simplified Chinese, Korean, Arabic, Polish and Thai. Voice prompts remain in English.
+
+
+R7 has been tested in PC simulations. In-car operation and recovery with R7 remain unverified. [GitHub Releases](https://github.com/jza80aaa/supra-live/releases/tag/v0.8.7)
 
 ## v0.8.6 · Smoother rendering, expanded 3D views, CHRONO and languages
 
